@@ -1,0 +1,70 @@
+{
+  "Walk": {
+    "previous": {
+      "wrist_BU": 0.09082054388023846,
+      "elbow_deg": 8.062981742844755,
+      "knee_deg": 14.03398081494677,
+      "foot_pitch_deg": 20.448766180287887,
+      "max_contact_xy_step_BU": 0.00016856194596310788,
+      "max_hand_step_deg": 8.642289761378601
+    },
+    "coordinated": {
+      "wrist_BU": 0.07303628321697149,
+      "elbow_deg": 7.59593631022968,
+      "knee_deg": 14.195486916391763,
+      "foot_pitch_deg": 19.559923144723445,
+      "max_contact_xy_step_BU": 0.00014233590420366677,
+      "max_hand_step_deg": 6.7572783574206525
+    }
+  },
+  "Run": {
+    "previous": {
+      "wrist_BU": 0.12759206573643933,
+      "elbow_deg": 6.736732941024316,
+      "knee_deg": 25.38159654831032,
+      "foot_pitch_deg": 24.143064276427587,
+      "max_contact_xy_step_BU": 1.6763816691104025e-05,
+      "max_hand_step_deg": 16.15824594878555
+    },
+    "coordinated": {
+      "wrist_BU": 0.08713915514059467,
+      "elbow_deg": 5.439745320910957,
+      "knee_deg": 25.417344300763844,
+      "foot_pitch_deg": 22.503580644979472,
+      "max_contact_xy_step_BU": 2.3350124345436903e-05,
+      "max_hand_step_deg": 13.985262266381675
+    }
+  },
+  "Jump": {
+    "previous": {
+      "wrist_BU": 0.39638630521640594,
+      "elbow_deg": 27.94537241392504,
+      "knee_deg": 33.158335555681234,
+      "foot_pitch_deg": 22.623356548838952,
+      "max_contact_xy_step_BU": 1.9202896962589757e-05,
+      "max_hand_step_deg": 84.7230272967589
+    },
+    "coordinated": {
+      "wrist_BU": 0.11088346119900924,
+      "elbow_deg": 6.476890140958502,
+      "knee_deg": 29.816753423965324,
+      "foot_pitch_deg": 16.127015153372135,
+      "max_contact_xy_step_BU": 1.79181676952373e-05,
+      "max_hand_step_deg": 30.501592423481362
+    }
+  },
+  "Landing": {
+    "previous": {
+      "wrist_BU": 0.3500742612596096,
+      "elbow_deg": 28.909549181002472,
+      "knee_deg": 5.083978396429601,
+      "foot_pitch_deg": 18.52542973045026
+    },
+    "coordinated": {
+      "wrist_BU": 0.10463508240846811,
+      "elbow_deg": 5.389102469611448,
+      "knee_deg": 4.698375171867627,
+      "foot_pitch_deg": 17.572135297086774
+    }
+  }
+}

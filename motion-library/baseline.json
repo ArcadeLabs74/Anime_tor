@@ -1,0 +1,2303 @@
+{
+  "02_01": {
+    "name": "CMU 02_01 | walk",
+    "frames": 83,
+    "min_sole": -1.0187239240622148e-05,
+    "warnings": []
+  },
+  "02_03": {
+    "name": "CMU 02_03 | run/jog",
+    "frames": 41,
+    "min_sole": -3.1439983558811946e-06,
+    "warnings": []
+  },
+  "02_04": {
+    "name": "CMU 02_04 | jump, balance",
+    "frames": 118,
+    "min_sole": -8.302923379233107e-05,
+    "warnings": []
+  },
+  "13_10": {
+    "name": "CMU 13_10 | jump up to grab, reach for, tiptoe",
+    "frames": 596,
+    "min_sole": -3.217498306185007e-05,
+    "warnings": [
+      [
+        23,
+        "Forward inversion on elbow r"
+      ],
+      [
+        24,
+        "Forward inversion on elbow r"
+      ],
+      [
+        25,
+        "Forward inversion on elbow r"
+      ],
+      [
+        26,
+        "Forward inversion on elbow r"
+      ],
+      [
+        27,
+        "Forward inversion on elbow r"
+      ],
+      [
+        28,
+        "Forward inversion on elbow r"
+      ],
+      [
+        29,
+        "Forward inversion on elbow r"
+      ],
+      [
+        31,
+        "Forward inversion on elbow l"
+      ],
+      [
+        32,
+        "Forward inversion on elbow l"
+      ],
+      [
+        33,
+        "Forward inversion on elbow l"
+      ],
+      [
+        34,
+        "Forward inversion on elbow r"
+      ],
+      [
+        35,
+        "Forward inversion on elbow r"
+      ],
+      [
+        36,
+        "Forward inversion on elbow r"
+      ],
+      [
+        37,
+        "Forward inversion on elbow r"
+      ],
+      [
+        38,
+        "Forward inversion on elbow r"
+      ],
+      [
+        39,
+        "Forward inversion on elbow r"
+      ],
+      [
+        40,
+        "Forward inversion on elbow r"
+      ],
+      [
+        41,
+        "Forward inversion on elbow r"
+      ],
+      [
+        42,
+        "Forward inversion on elbow r"
+      ],
+      [
+        43,
+        "Forward inversion on elbow r"
+      ],
+      [
+        44,
+        "Forward inversion on elbow r"
+      ],
+      [
+        45,
+        "Forward inversion on elbow r"
+      ],
+      [
+        46,
+        "Forward inversion on elbow r"
+      ],
+      [
+        47,
+        "Forward inversion on elbow r"
+      ],
+      [
+        48,
+        "Forward inversion on elbow r"
+      ],
+      [
+        49,
+        "Forward inversion on elbow r"
+      ],
+      [
+        50,
+        "Forward inversion on elbow r"
+      ],
+      [
+        51,
+        "Forward inversion on elbow r"
+      ],
+      [
+        52,
+        "Forward inversion on elbow r"
+      ],
+      [
+        53,
+        "Forward inversion on elbow r"
+      ],
+      [
+        54,
+        "Forward inversion on elbow r"
+      ],
+      [
+        55,
+        "Forward inversion on elbow r"
+      ],
+      [
+        56,
+        "Forward inversion on elbow r"
+      ],
+      [
+        57,
+        "Forward inversion on elbow r"
+      ],
+      [
+        58,
+        "Forward inversion on elbow r"
+      ],
+      [
+        59,
+        "Forward inversion on elbow r"
+      ],
+      [
+        60,
+        "Forward inversion on elbow r"
+      ],
+      [
+        61,
+        "Forward inversion on elbow r"
+      ],
+      [
+        62,
+        "Forward inversion on elbow r"
+      ],
+      [
+        63,
+        "Forward inversion on elbow r"
+      ],
+      [
+        64,
+        "Forward inversion on elbow r"
+      ],
+      [
+        65,
+        "Forward inversion on elbow r"
+      ],
+      [
+        66,
+        "Forward inversion on elbow r"
+      ],
+      [
+        67,
+        "Forward inversion on elbow r"
+      ],
+      [
+        68,
+        "Forward inversion on elbow r"
+      ],
+      [
+        69,
+        "Forward inversion on elbow r"
+      ],
+      [
+        70,
+        "Forward inversion on elbow r"
+      ],
+      [
+        71,
+        "Forward inversion on elbow r"
+      ],
+      [
+        72,
+        "Forward inversion on elbow r"
+      ],
+      [
+        73,
+        "Forward inversion on elbow r"
+      ],
+      [
+        74,
+        "Forward inversion on elbow r"
+      ],
+      [
+        75,
+        "Forward inversion on elbow r"
+      ],
+      [
+        76,
+        "Forward inversion on elbow r"
+      ],
+      [
+        77,
+        "Forward inversion on elbow r"
+      ],
+      [
+        78,
+        "Forward inversion on elbow r"
+      ],
+      [
+        79,
+        "Forward inversion on elbow r"
+      ],
+      [
+        80,
+        "Forward inversion on elbow l"
+      ],
+      [
+        81,
+        "Forward inversion on elbow l"
+      ],
+      [
+        82,
+        "Forward inversion on elbow l"
+      ],
+      [
+        83,
+        "Forward inversion on elbow l"
+      ],
+      [
+        84,
+        "Forward inversion on elbow l"
+      ],
+      [
+        85,
+        "Forward inversion on elbow l"
+      ],
+      [
+        86,
+        "Forward inversion on elbow l"
+      ],
+      [
+        87,
+        "Forward inversion on elbow l"
+      ],
+      [
+        88,
+        "Forward inversion on elbow l"
+      ],
+      [
+        89,
+        "Forward inversion on elbow l"
+      ],
+      [
+        90,
+        "Forward inversion on elbow l"
+      ],
+      [
+        134,
+        "Forward inversion on elbow r"
+      ],
+      [
+        135,
+        "Forward inversion on elbow r"
+      ],
+      [
+        136,
+        "Forward inversion on elbow r"
+      ],
+      [
+        137,
+        "Forward inversion on elbow r"
+      ],
+      [
+        138,
+        "Forward inversion on elbow r"
+      ],
+      [
+        139,
+        "Forward inversion on elbow r"
+      ],
+      [
+        140,
+        "Forward inversion on elbow r"
+      ],
+      [
+        141,
+        "Forward inversion on elbow r"
+      ],
+      [
+        142,
+        "Forward inversion on elbow r"
+      ],
+      [
+        143,
+        "Forward inversion on elbow r"
+      ],
+      [
+        144,
+        "Forward inversion on elbow r"
+      ],
+      [
+        147,
+        "Forward inversion on elbow r"
+      ],
+      [
+        148,
+        "Forward inversion on elbow r"
+      ],
+      [
+        149,
+        "Forward inversion on elbow r"
+      ],
+      [
+        150,
+        "Forward inversion on elbow r"
+      ],
+      [
+        151,
+        "Forward inversion on elbow r"
+      ],
+      [
+        152,
+        "Forward inversion on elbow r"
+      ],
+      [
+        184,
+        "Forward inversion on elbow l"
+      ],
+      [
+        185,
+        "Forward inversion on elbow l"
+      ],
+      [
+        186,
+        "Forward inversion on elbow l"
+      ],
+      [
+        187,
+        "Forward inversion on elbow l"
+      ],
+      [
+        192,
+        "Forward inversion on elbow r"
+      ],
+      [
+        193,
+        "Forward inversion on elbow r"
+      ],
+      [
+        194,
+        "Forward inversion on elbow r"
+      ],
+      [
+        195,
+        "Forward inversion on elbow r"
+      ],
+      [
+        196,
+        "Forward inversion on elbow r"
+      ],
+      [
+        197,
+        "Forward inversion on elbow r"
+      ],
+      [
+        198,
+        "Forward inversion on elbow r"
+      ],
+      [
+        199,
+        "Forward inversion on elbow r"
+      ],
+      [
+        200,
+        "Forward inversion on elbow r"
+      ],
+      [
+        201,
+        "Forward inversion on elbow r"
+      ],
+      [
+        202,
+        "Forward inversion on elbow r"
+      ],
+      [
+        203,
+        "Forward inversion on elbow r"
+      ],
+      [
+        204,
+        "Forward inversion on elbow r"
+      ],
+      [
+        205,
+        "Forward inversion on elbow r"
+      ],
+      [
+        206,
+        "Forward inversion on elbow r"
+      ],
+      [
+        207,
+        "Forward inversion on elbow r"
+      ],
+      [
+        208,
+        "Forward inversion on elbow r"
+      ],
+      [
+        209,
+        "Forward inversion on elbow r"
+      ],
+      [
+        210,
+        "Forward inversion on elbow r"
+      ],
+      [
+        211,
+        "Forward inversion on elbow r"
+      ],
+      [
+        212,
+        "Forward inversion on elbow r"
+      ],
+      [
+        213,
+        "Forward inversion on elbow r"
+      ],
+      [
+        214,
+        "Forward inversion on elbow r"
+      ],
+      [
+        215,
+        "Forward inversion on elbow r"
+      ],
+      [
+        216,
+        "Forward inversion on elbow r"
+      ],
+      [
+        217,
+        "Forward inversion on elbow r"
+      ],
+      [
+        218,
+        "Forward inversion on elbow r"
+      ],
+      [
+        219,
+        "Forward inversion on elbow r"
+      ],
+      [
+        220,
+        "Forward inversion on elbow r"
+      ],
+      [
+        221,
+        "Forward inversion on elbow r"
+      ],
+      [
+        222,
+        "Forward inversion on elbow r"
+      ],
+      [
+        223,
+        "Forward inversion on elbow r"
+      ],
+      [
+        224,
+        "Forward inversion on elbow r"
+      ],
+      [
+        241,
+        "Forward inversion on elbow r"
+      ],
+      [
+        242,
+        "Forward inversion on elbow r"
+      ],
+      [
+        243,
+        "Forward inversion on elbow r"
+      ],
+      [
+        244,
+        "Forward inversion on elbow r"
+      ],
+      [
+        245,
+        "Forward inversion on elbow r"
+      ],
+      [
+        246,
+        "Forward inversion on elbow r"
+      ],
+      [
+        247,
+        "Forward inversion on elbow l"
+      ],
+      [
+        248,
+        "Forward inversion on elbow l"
+      ],
+      [
+        249,
+        "Forward inversion on elbow l"
+      ],
+      [
+        250,
+        "Forward inversion on elbow l"
+      ],
+      [
+        251,
+        "Forward inversion on elbow l"
+      ],
+      [
+        252,
+        "Forward inversion on elbow l"
+      ],
+      [
+        253,
+        "Forward inversion on elbow l"
+      ],
+      [
+        254,
+        "Forward inversion on elbow l"
+      ],
+      [
+        255,
+        "Forward inversion on elbow l"
+      ],
+      [
+        256,
+        "Forward inversion on elbow l"
+      ],
+      [
+        257,
+        "Forward inversion on elbow l"
+      ],
+      [
+        258,
+        "Forward inversion on elbow l"
+      ],
+      [
+        259,
+        "Forward inversion on elbow l"
+      ],
+      [
+        260,
+        "Forward inversion on elbow l"
+      ],
+      [
+        261,
+        "Forward inversion on elbow l"
+      ],
+      [
+        262,
+        "Forward inversion on elbow l"
+      ],
+      [
+        263,
+        "Forward inversion on elbow l"
+      ],
+      [
+        264,
+        "Forward inversion on elbow l"
+      ],
+      [
+        265,
+        "Forward inversion on elbow l"
+      ],
+      [
+        266,
+        "Forward inversion on elbow l"
+      ],
+      [
+        267,
+        "Forward inversion on elbow l"
+      ],
+      [
+        268,
+        "Forward inversion on elbow l"
+      ],
+      [
+        269,
+        "Forward inversion on elbow l"
+      ],
+      [
+        270,
+        "Forward inversion on elbow l"
+      ],
+      [
+        271,
+        "Forward inversion on elbow l"
+      ],
+      [
+        272,
+        "Forward inversion on elbow l"
+      ],
+      [
+        273,
+        "Forward inversion on elbow l"
+      ],
+      [
+        274,
+        "Forward inversion on elbow l"
+      ],
+      [
+        275,
+        "Forward inversion on elbow l"
+      ],
+      [
+        276,
+        "Forward inversion on elbow l"
+      ],
+      [
+        277,
+        "Forward inversion on elbow l"
+      ],
+      [
+        278,
+        "Forward inversion on elbow l"
+      ],
+      [
+        279,
+        "Forward inversion on elbow l"
+      ],
+      [
+        280,
+        "Forward inversion on elbow l"
+      ],
+      [
+        281,
+        "Forward inversion on elbow l"
+      ],
+      [
+        282,
+        "Forward inversion on elbow l"
+      ],
+      [
+        283,
+        "Forward inversion on elbow l"
+      ],
+      [
+        293,
+        "Forward inversion on elbow r"
+      ],
+      [
+        294,
+        "Forward inversion on elbow r"
+      ],
+      [
+        295,
+        "Forward inversion on elbow r"
+      ],
+      [
+        296,
+        "Forward inversion on elbow r"
+      ],
+      [
+        299,
+        "Forward inversion on elbow l"
+      ],
+      [
+        300,
+        "Forward inversion on elbow l"
+      ],
+      [
+        301,
+        "Forward inversion on elbow l"
+      ],
+      [
+        302,
+        "Forward inversion on elbow l"
+      ],
+      [
+        303,
+        "Forward inversion on elbow l"
+      ],
+      [
+        304,
+        "Forward inversion on elbow l"
+      ],
+      [
+        305,
+        "Forward inversion on elbow l"
+      ],
+      [
+        306,
+        "Forward inversion on elbow l"
+      ],
+      [
+        307,
+        "Forward inversion on elbow l"
+      ],
+      [
+        369,
+        "Forward inversion on elbow r"
+      ],
+      [
+        370,
+        "Forward inversion on elbow r"
+      ],
+      [
+        371,
+        "Forward inversion on elbow r"
+      ],
+      [
+        372,
+        "Forward inversion on elbow r"
+      ],
+      [
+        373,
+        "Forward inversion on elbow r"
+      ],
+      [
+        374,
+        "Forward inversion on elbow r"
+      ],
+      [
+        375,
+        "Forward inversion on elbow r"
+      ],
+      [
+        376,
+        "Forward inversion on elbow r"
+      ],
+      [
+        377,
+        "Forward inversion on elbow r"
+      ],
+      [
+        378,
+        "Forward inversion on elbow r"
+      ],
+      [
+        379,
+        "Forward inversion on elbow r"
+      ],
+      [
+        380,
+        "Forward inversion on elbow r"
+      ],
+      [
+        381,
+        "Forward inversion on elbow r"
+      ],
+      [
+        382,
+        "Forward inversion on elbow r"
+      ],
+      [
+        383,
+        "Forward inversion on elbow r"
+      ],
+      [
+        384,
+        "Forward inversion on elbow r"
+      ],
+      [
+        385,
+        "Forward inversion on elbow r"
+      ],
+      [
+        386,
+        "Forward inversion on elbow r"
+      ],
+      [
+        387,
+        "Forward inversion on elbow r"
+      ],
+      [
+        388,
+        "Forward inversion on elbow r"
+      ],
+      [
+        389,
+        "Forward inversion on elbow r"
+      ],
+      [
+        390,
+        "Forward inversion on elbow r"
+      ],
+      [
+        391,
+        "Forward inversion on elbow r"
+      ],
+      [
+        392,
+        "Forward inversion on elbow r"
+      ],
+      [
+        393,
+        "Forward inversion on elbow r"
+      ],
+      [
+        394,
+        "Forward inversion on elbow r"
+      ],
+      [
+        395,
+        "Forward inversion on elbow r"
+      ],
+      [
+        396,
+        "Forward inversion on elbow r"
+      ],
+      [
+        397,
+        "Forward inversion on elbow r"
+      ],
+      [
+        398,
+        "Forward inversion on elbow r"
+      ],
+      [
+        399,
+        "Forward inversion on elbow l"
+      ],
+      [
+        400,
+        "Forward inversion on elbow l"
+      ],
+      [
+        401,
+        "Forward inversion on elbow l"
+      ],
+      [
+        402,
+        "Forward inversion on elbow l"
+      ],
+      [
+        403,
+        "Forward inversion on elbow l"
+      ],
+      [
+        404,
+        "Forward inversion on elbow r"
+      ],
+      [
+        405,
+        "Forward inversion on elbow r"
+      ],
+      [
+        406,
+        "Forward inversion on elbow r"
+      ],
+      [
+        407,
+        "Forward inversion on elbow r"
+      ],
+      [
+        408,
+        "Forward inversion on elbow r"
+      ],
+      [
+        409,
+        "Forward inversion on elbow r"
+      ],
+      [
+        410,
+        "Forward inversion on elbow r"
+      ],
+      [
+        411,
+        "Forward inversion on elbow r"
+      ],
+      [
+        412,
+        "Forward inversion on elbow r"
+      ],
+      [
+        413,
+        "Forward inversion on elbow r"
+      ],
+      [
+        414,
+        "Forward inversion on elbow r"
+      ],
+      [
+        415,
+        "Forward inversion on elbow r"
+      ],
+      [
+        416,
+        "Forward inversion on elbow r"
+      ],
+      [
+        417,
+        "Forward inversion on elbow r"
+      ],
+      [
+        418,
+        "Forward inversion on elbow r"
+      ],
+      [
+        419,
+        "Forward inversion on elbow r"
+      ],
+      [
+        459,
+        "Forward inversion on elbow l"
+      ],
+      [
+        460,
+        "Forward inversion on elbow l"
+      ],
+      [
+        461,
+        "Forward inversion on elbow l"
+      ],
+      [
+        462,
+        "Forward inversion on elbow l"
+      ],
+      [
+        463,
+        "Forward inversion on elbow l"
+      ],
+      [
+        464,
+        "Forward inversion on elbow l"
+      ],
+      [
+        465,
+        "Forward inversion on elbow l"
+      ],
+      [
+        466,
+        "Forward inversion on elbow l"
+      ],
+      [
+        467,
+        "Forward inversion on elbow l"
+      ],
+      [
+        468,
+        "Forward inversion on elbow l"
+      ],
+      [
+        469,
+        "Forward inversion on elbow l"
+      ],
+      [
+        470,
+        "Forward inversion on elbow l"
+      ],
+      [
+        471,
+        "Forward inversion on elbow l"
+      ],
+      [
+        472,
+        "Forward inversion on elbow l"
+      ],
+      [
+        473,
+        "Forward inversion on elbow l"
+      ],
+      [
+        474,
+        "Forward inversion on elbow l"
+      ],
+      [
+        475,
+        "Forward inversion on elbow l"
+      ],
+      [
+        476,
+        "Forward inversion on elbow l"
+      ],
+      [
+        477,
+        "Forward inversion on elbow l"
+      ],
+      [
+        478,
+        "Forward inversion on elbow l"
+      ],
+      [
+        479,
+        "Forward inversion on elbow l"
+      ],
+      [
+        480,
+        "Forward inversion on elbow l"
+      ],
+      [
+        481,
+        "Forward inversion on elbow l"
+      ],
+      [
+        482,
+        "Forward inversion on elbow l"
+      ],
+      [
+        483,
+        "Forward inversion on elbow l"
+      ],
+      [
+        484,
+        "Forward inversion on elbow l"
+      ],
+      [
+        485,
+        "Forward inversion on elbow l"
+      ],
+      [
+        486,
+        "Forward inversion on elbow l"
+      ],
+      [
+        487,
+        "Forward inversion on elbow l"
+      ],
+      [
+        488,
+        "Forward inversion on elbow l"
+      ],
+      [
+        489,
+        "Forward inversion on elbow l"
+      ],
+      [
+        490,
+        "Forward inversion on elbow l"
+      ],
+      [
+        491,
+        "Forward inversion on elbow l"
+      ],
+      [
+        492,
+        "Forward inversion on elbow l"
+      ],
+      [
+        493,
+        "Forward inversion on elbow l"
+      ],
+      [
+        494,
+        "Forward inversion on elbow l"
+      ],
+      [
+        495,
+        "Forward inversion on elbow l"
+      ],
+      [
+        496,
+        "Forward inversion on elbow l"
+      ],
+      [
+        497,
+        "Forward inversion on elbow l"
+      ],
+      [
+        498,
+        "Forward inversion on elbow l"
+      ],
+      [
+        499,
+        "Forward inversion on elbow l"
+      ],
+      [
+        500,
+        "Forward inversion on elbow l"
+      ],
+      [
+        501,
+        "Forward inversion on elbow l"
+      ],
+      [
+        502,
+        "Forward inversion on elbow l"
+      ],
+      [
+        503,
+        "Forward inversion on elbow l"
+      ],
+      [
+        504,
+        "Forward inversion on elbow l"
+      ],
+      [
+        505,
+        "Forward inversion on elbow l"
+      ],
+      [
+        506,
+        "Forward inversion on elbow l"
+      ],
+      [
+        507,
+        "Forward inversion on elbow l"
+      ],
+      [
+        508,
+        "Forward inversion on elbow l"
+      ],
+      [
+        548,
+        "Forward inversion on elbow r"
+      ],
+      [
+        549,
+        "Forward inversion on elbow r"
+      ],
+      [
+        550,
+        "Forward inversion on elbow r"
+      ],
+      [
+        551,
+        "Forward inversion on elbow r"
+      ],
+      [
+        552,
+        "Forward inversion on elbow r"
+      ],
+      [
+        553,
+        "Forward inversion on elbow r"
+      ],
+      [
+        554,
+        "Forward inversion on elbow r"
+      ],
+      [
+        555,
+        "Forward inversion on elbow r"
+      ],
+      [
+        556,
+        "Forward inversion on elbow r"
+      ],
+      [
+        557,
+        "Forward inversion on elbow r"
+      ],
+      [
+        558,
+        "Forward inversion on elbow r"
+      ],
+      [
+        559,
+        "Forward inversion on elbow r"
+      ],
+      [
+        560,
+        "Forward inversion on elbow r"
+      ],
+      [
+        561,
+        "Forward inversion on elbow r"
+      ],
+      [
+        562,
+        "Forward inversion on elbow r"
+      ],
+      [
+        563,
+        "Forward inversion on elbow r"
+      ],
+      [
+        564,
+        "Forward inversion on elbow r"
+      ],
+      [
+        565,
+        "Forward inversion on elbow r"
+      ],
+      [
+        566,
+        "Forward inversion on elbow r"
+      ],
+      [
+        567,
+        "Forward inversion on elbow r"
+      ],
+      [
+        568,
+        "Forward inversion on elbow r"
+      ],
+      [
+        569,
+        "Forward inversion on elbow r"
+      ],
+      [
+        570,
+        "Forward inversion on elbow r"
+      ],
+      [
+        571,
+        "Forward inversion on elbow r"
+      ],
+      [
+        572,
+        "Forward inversion on elbow r"
+      ],
+      [
+        573,
+        "Forward inversion on elbow r"
+      ],
+      [
+        574,
+        "Forward inversion on elbow r"
+      ],
+      [
+        575,
+        "Forward inversion on elbow r"
+      ],
+      [
+        576,
+        "Forward inversion on elbow r"
+      ],
+      [
+        577,
+        "Forward inversion on elbow r"
+      ],
+      [
+        578,
+        "Forward inversion on elbow r"
+      ],
+      [
+        579,
+        "Forward inversion on elbow r"
+      ],
+      [
+        580,
+        "Forward inversion on elbow r"
+      ],
+      [
+        581,
+        "Forward inversion on elbow r"
+      ],
+      [
+        582,
+        "Forward inversion on elbow r"
+      ],
+      [
+        583,
+        "Forward inversion on elbow r"
+      ],
+      [
+        584,
+        "Forward inversion on elbow r"
+      ],
+      [
+        585,
+        "Forward inversion on elbow r"
+      ],
+      [
+        586,
+        "Forward inversion on elbow r"
+      ],
+      [
+        587,
+        "Forward inversion on elbow r"
+      ],
+      [
+        588,
+        "Forward inversion on elbow r"
+      ],
+      [
+        589,
+        "Forward inversion on elbow r"
+      ],
+      [
+        590,
+        "Forward inversion on elbow r"
+      ],
+      [
+        591,
+        "Forward inversion on elbow r"
+      ],
+      [
+        592,
+        "Forward inversion on elbow r"
+      ],
+      [
+        593,
+        "Forward inversion on elbow r"
+      ],
+      [
+        594,
+        "Forward inversion on elbow r"
+      ],
+      [
+        595,
+        "Forward inversion on elbow r"
+      ],
+      [
+        596,
+        "Forward inversion on elbow r"
+      ]
+    ]
+  },
+  "13_33": {
+    "name": "CMU 13_33 | climb ladder",
+    "frames": 372,
+    "min_sole": -6.146299710962921e-06,
+    "warnings": [
+      [
+        187,
+        "Backward knee l"
+      ],
+      [
+        188,
+        "Backward knee l"
+      ],
+      [
+        189,
+        "Backward knee l"
+      ],
+      [
+        190,
+        "Backward knee l"
+      ],
+      [
+        191,
+        "Backward knee l"
+      ],
+      [
+        192,
+        "Backward knee l"
+      ],
+      [
+        193,
+        "Backward knee l"
+      ],
+      [
+        194,
+        "Backward knee l"
+      ],
+      [
+        195,
+        "Backward knee l"
+      ],
+      [
+        196,
+        "Backward knee l"
+      ],
+      [
+        197,
+        "Backward knee l"
+      ],
+      [
+        198,
+        "Backward knee l"
+      ],
+      [
+        199,
+        "Backward knee l"
+      ],
+      [
+        200,
+        "Backward knee l"
+      ],
+      [
+        201,
+        "Backward knee l"
+      ],
+      [
+        202,
+        "Backward knee l"
+      ],
+      [
+        203,
+        "Backward knee l"
+      ],
+      [
+        204,
+        "Backward knee l"
+      ],
+      [
+        205,
+        "Backward knee l"
+      ],
+      [
+        206,
+        "Backward knee l"
+      ],
+      [
+        207,
+        "Backward knee l"
+      ],
+      [
+        208,
+        "Backward knee l"
+      ],
+      [
+        209,
+        "Backward knee l"
+      ],
+      [
+        210,
+        "Backward knee l"
+      ],
+      [
+        211,
+        "Backward knee l"
+      ],
+      [
+        212,
+        "Backward knee l"
+      ],
+      [
+        213,
+        "Backward knee l"
+      ],
+      [
+        214,
+        "Backward knee l"
+      ],
+      [
+        215,
+        "Backward knee l"
+      ],
+      [
+        216,
+        "Backward knee l"
+      ],
+      [
+        217,
+        "Backward knee l"
+      ],
+      [
+        301,
+        "Forward inversion on elbow l"
+      ],
+      [
+        302,
+        "Forward inversion on elbow l"
+      ],
+      [
+        303,
+        "Forward inversion on elbow l"
+      ],
+      [
+        304,
+        "Forward inversion on elbow l"
+      ],
+      [
+        305,
+        "Forward inversion on elbow l"
+      ],
+      [
+        306,
+        "Forward inversion on elbow l"
+      ],
+      [
+        307,
+        "Forward inversion on elbow l"
+      ],
+      [
+        308,
+        "Forward inversion on elbow l"
+      ],
+      [
+        309,
+        "Forward inversion on elbow l"
+      ],
+      [
+        310,
+        "Forward inversion on elbow l"
+      ],
+      [
+        311,
+        "Forward inversion on elbow l"
+      ],
+      [
+        312,
+        "Forward inversion on elbow l"
+      ],
+      [
+        313,
+        "Forward inversion on elbow l"
+      ],
+      [
+        314,
+        "Forward inversion on elbow l"
+      ],
+      [
+        315,
+        "Forward inversion on elbow l"
+      ],
+      [
+        316,
+        "Forward inversion on elbow l"
+      ],
+      [
+        317,
+        "Forward inversion on elbow l"
+      ],
+      [
+        318,
+        "Forward inversion on elbow l"
+      ],
+      [
+        319,
+        "Forward inversion on elbow l"
+      ],
+      [
+        320,
+        "Forward inversion on elbow l"
+      ],
+      [
+        321,
+        "Forward inversion on elbow l"
+      ],
+      [
+        322,
+        "Forward inversion on elbow l"
+      ],
+      [
+        323,
+        "Forward inversion on elbow l"
+      ],
+      [
+        324,
+        "Forward inversion on elbow l"
+      ],
+      [
+        325,
+        "Forward inversion on elbow l"
+      ],
+      [
+        326,
+        "Forward inversion on elbow l"
+      ],
+      [
+        327,
+        "Forward inversion on elbow l"
+      ],
+      [
+        328,
+        "Forward inversion on elbow l"
+      ],
+      [
+        329,
+        "Forward inversion on elbow l"
+      ],
+      [
+        330,
+        "Forward inversion on elbow l"
+      ]
+    ]
+  },
+  "13_35": {
+    "name": "CMU 13_35 | climb 3 steps",
+    "frames": 298,
+    "min_sole": -5.048650564276613e-05,
+    "warnings": [
+      [
+        28,
+        "Backward knee l"
+      ],
+      [
+        29,
+        "Backward knee l"
+      ],
+      [
+        30,
+        "Backward knee l"
+      ],
+      [
+        31,
+        "Backward knee l"
+      ],
+      [
+        32,
+        "Backward knee l"
+      ],
+      [
+        33,
+        "Backward knee l"
+      ],
+      [
+        34,
+        "Backward knee l"
+      ],
+      [
+        35,
+        "Backward knee l"
+      ],
+      [
+        36,
+        "Backward knee l"
+      ],
+      [
+        37,
+        "Backward knee l"
+      ],
+      [
+        38,
+        "Backward knee l"
+      ],
+      [
+        39,
+        "Backward knee l"
+      ],
+      [
+        40,
+        "Backward knee l"
+      ],
+      [
+        41,
+        "Backward knee l"
+      ],
+      [
+        42,
+        "Backward knee l"
+      ],
+      [
+        43,
+        "Backward knee l"
+      ],
+      [
+        44,
+        "Backward knee l"
+      ],
+      [
+        45,
+        "Backward knee l"
+      ],
+      [
+        46,
+        "Backward knee l"
+      ],
+      [
+        47,
+        "Backward knee l"
+      ],
+      [
+        48,
+        "Backward knee l"
+      ],
+      [
+        49,
+        "Backward knee l"
+      ],
+      [
+        50,
+        "Backward knee l"
+      ],
+      [
+        51,
+        "Backward knee l"
+      ],
+      [
+        52,
+        "Backward knee l"
+      ],
+      [
+        53,
+        "Backward knee l"
+      ],
+      [
+        54,
+        "Backward knee l"
+      ],
+      [
+        55,
+        "Backward knee l"
+      ],
+      [
+        56,
+        "Backward knee l"
+      ],
+      [
+        57,
+        "Backward knee l"
+      ],
+      [
+        58,
+        "Backward knee l"
+      ],
+      [
+        59,
+        "Backward knee l"
+      ],
+      [
+        60,
+        "Backward knee l"
+      ],
+      [
+        61,
+        "Backward knee l"
+      ],
+      [
+        62,
+        "Backward knee l"
+      ],
+      [
+        63,
+        "Backward knee l"
+      ],
+      [
+        64,
+        "Backward knee l"
+      ],
+      [
+        65,
+        "Backward knee l"
+      ],
+      [
+        66,
+        "Backward knee l"
+      ],
+      [
+        67,
+        "Backward knee l"
+      ],
+      [
+        68,
+        "Backward knee l"
+      ],
+      [
+        69,
+        "Backward knee l"
+      ],
+      [
+        70,
+        "Backward knee l"
+      ],
+      [
+        71,
+        "Backward knee l"
+      ],
+      [
+        72,
+        "Backward knee l"
+      ],
+      [
+        73,
+        "Backward knee l"
+      ],
+      [
+        74,
+        "Backward knee l"
+      ],
+      [
+        75,
+        "Backward knee l"
+      ],
+      [
+        76,
+        "Backward knee l"
+      ],
+      [
+        77,
+        "Backward knee l"
+      ],
+      [
+        78,
+        "Backward knee l"
+      ],
+      [
+        79,
+        "Backward knee l"
+      ],
+      [
+        80,
+        "Backward knee l"
+      ],
+      [
+        81,
+        "Backward knee l"
+      ],
+      [
+        82,
+        "Backward knee l"
+      ],
+      [
+        83,
+        "Backward knee l"
+      ],
+      [
+        84,
+        "Backward knee l"
+      ],
+      [
+        85,
+        "Backward knee l"
+      ],
+      [
+        86,
+        "Backward knee l"
+      ],
+      [
+        87,
+        "Backward knee l"
+      ],
+      [
+        88,
+        "Backward knee l"
+      ],
+      [
+        89,
+        "Backward knee l"
+      ],
+      [
+        90,
+        "Backward knee l"
+      ],
+      [
+        91,
+        "Backward knee l"
+      ],
+      [
+        92,
+        "Backward knee l"
+      ],
+      [
+        93,
+        "Backward knee l"
+      ],
+      [
+        94,
+        "Backward knee l"
+      ],
+      [
+        95,
+        "Backward knee l"
+      ],
+      [
+        96,
+        "Backward knee l"
+      ],
+      [
+        97,
+        "Backward knee l"
+      ],
+      [
+        98,
+        "Backward knee l"
+      ],
+      [
+        99,
+        "Backward knee l"
+      ],
+      [
+        100,
+        "Backward knee l"
+      ],
+      [
+        101,
+        "Backward knee l"
+      ],
+      [
+        102,
+        "Backward knee l"
+      ],
+      [
+        103,
+        "Backward knee l"
+      ],
+      [
+        104,
+        "Backward knee l"
+      ],
+      [
+        105,
+        "Backward knee l"
+      ],
+      [
+        106,
+        "Backward knee l"
+      ],
+      [
+        107,
+        "Backward knee l"
+      ],
+      [
+        108,
+        "Backward knee l"
+      ],
+      [
+        109,
+        "Backward knee l"
+      ],
+      [
+        110,
+        "Backward knee l"
+      ],
+      [
+        111,
+        "Backward knee l"
+      ],
+      [
+        112,
+        "Backward knee l"
+      ],
+      [
+        113,
+        "Backward knee l"
+      ],
+      [
+        114,
+        "Backward knee l"
+      ],
+      [
+        115,
+        "Backward knee l"
+      ],
+      [
+        116,
+        "Backward knee l"
+      ],
+      [
+        117,
+        "Backward knee l"
+      ],
+      [
+        118,
+        "Backward knee l"
+      ],
+      [
+        119,
+        "Backward knee l"
+      ],
+      [
+        120,
+        "Backward knee l"
+      ],
+      [
+        121,
+        "Backward knee l"
+      ],
+      [
+        122,
+        "Backward knee l"
+      ],
+      [
+        123,
+        "Backward knee l"
+      ],
+      [
+        124,
+        "Backward knee l"
+      ],
+      [
+        125,
+        "Backward knee l"
+      ],
+      [
+        126,
+        "Backward knee l"
+      ],
+      [
+        127,
+        "Backward knee l"
+      ],
+      [
+        128,
+        "Backward knee l"
+      ],
+      [
+        129,
+        "Backward knee l"
+      ],
+      [
+        130,
+        "Backward knee l"
+      ],
+      [
+        131,
+        "Backward knee l"
+      ],
+      [
+        132,
+        "Backward knee l"
+      ],
+      [
+        133,
+        "Backward knee l"
+      ],
+      [
+        134,
+        "Backward knee l"
+      ],
+      [
+        135,
+        "Backward knee l"
+      ],
+      [
+        136,
+        "Backward knee l"
+      ],
+      [
+        137,
+        "Backward knee l"
+      ],
+      [
+        138,
+        "Backward knee l"
+      ],
+      [
+        139,
+        "Backward knee l"
+      ],
+      [
+        140,
+        "Backward knee l"
+      ],
+      [
+        141,
+        "Backward knee l"
+      ],
+      [
+        142,
+        "Backward knee l"
+      ],
+      [
+        294,
+        "Backward knee l"
+      ],
+      [
+        295,
+        "Backward knee l"
+      ],
+      [
+        296,
+        "Backward knee l"
+      ],
+      [
+        297,
+        "Backward knee l"
+      ],
+      [
+        298,
+        "Backward knee l"
+      ]
+    ]
+  },
+  "15_06": {
+    "name": "CMU 15_06 | lean forward, reach for",
+    "frames": 898,
+    "min_sole": -5.237685059000796e-07,
+    "warnings": []
+  },
+  "16_08": {
+    "name": "CMU 16_08 | run/jog, sudden stop",
+    "frames": 57,
+    "min_sole": -6.429009226849303e-05,
+    "warnings": []
+  },
+  "16_17": {
+    "name": "CMU 16_17 | walk, 90-degree left turn",
+    "frames": 127,
+    "min_sole": -1.0013580322265625e-05,
+    "warnings": [
+      [
+        85,
+        "Forward inversion on elbow l"
+      ],
+      [
+        86,
+        "Forward inversion on elbow l"
+      ],
+      [
+        87,
+        "Forward inversion on elbow l"
+      ],
+      [
+        88,
+        "Forward inversion on elbow l"
+      ],
+      [
+        89,
+        "Forward inversion on elbow l"
+      ],
+      [
+        105,
+        "Backward knee r"
+      ],
+      [
+        106,
+        "Backward knee l"
+      ],
+      [
+        107,
+        "Backward knee l"
+      ],
+      [
+        108,
+        "Backward knee l"
+      ],
+      [
+        109,
+        "Backward knee l"
+      ],
+      [
+        110,
+        "Backward knee l"
+      ],
+      [
+        111,
+        "Backward knee l"
+      ],
+      [
+        112,
+        "Backward knee l"
+      ],
+      [
+        113,
+        "Backward knee l"
+      ],
+      [
+        114,
+        "Backward knee l"
+      ],
+      [
+        115,
+        "Backward knee l"
+      ],
+      [
+        116,
+        "Backward knee l"
+      ],
+      [
+        118,
+        "Backward knee l"
+      ],
+      [
+        119,
+        "Backward knee l"
+      ],
+      [
+        120,
+        "Backward knee l"
+      ],
+      [
+        121,
+        "Backward knee l"
+      ],
+      [
+        122,
+        "Backward knee l"
+      ],
+      [
+        123,
+        "Backward knee l"
+      ],
+      [
+        124,
+        "Backward knee l"
+      ],
+      [
+        125,
+        "Backward knee l"
+      ],
+      [
+        126,
+        "Backward knee l"
+      ],
+      [
+        127,
+        "Backward knee l"
+      ]
+    ]
+  },
+  "16_33": {
+    "name": "CMU 16_33 | slow walk, stop",
+    "frames": 69,
+    "min_sole": -1.6564372344873846e-05,
+    "warnings": []
+  },
+  "49_18": {
+    "name": "CMU 49_18 | balance on one leg, outstretched arms",
+    "frames": 273,
+    "min_sole": -2.705518227230641e-06,
+    "warnings": [
+      [
+        129,
+        "Ankle r outside bend range (12.0\u00b0)"
+      ],
+      [
+        139,
+        "Ankle r outside bend range (11.6\u00b0)"
+      ],
+      [
+        140,
+        "Ankle r outside bend range (11.5\u00b0)"
+      ],
+      [
+        141,
+        "Ankle r outside bend range (11.5\u00b0)"
+      ],
+      [
+        142,
+        "Ankle r outside bend range (11.7\u00b0)"
+      ],
+      [
+        143,
+        "Ankle r outside bend range (11.5\u00b0)"
+      ],
+      [
+        145,
+        "Ankle r outside bend range (11.6\u00b0)"
+      ],
+      [
+        147,
+        "Ankle r outside bend range (11.6\u00b0)"
+      ],
+      [
+        148,
+        "Ankle r outside bend range (11.9\u00b0)"
+      ],
+      [
+        149,
+        "Ankle r outside bend range (11.7\u00b0)"
+      ],
+      [
+        150,
+        "Ankle r outside bend range (11.7\u00b0)"
+      ],
+      [
+        151,
+        "Ankle r outside bend range (11.0\u00b0)"
+      ],
+      [
+        152,
+        "Ankle r outside bend range (11.5\u00b0)"
+      ],
+      [
+        153,
+        "Ankle r outside bend range (11.7\u00b0)"
+      ],
+      [
+        154,
+        "Ankle r outside bend range (11.8\u00b0)"
+      ],
+      [
+        155,
+        "Ankle r outside bend range (11.8\u00b0)"
+      ],
+      [
+        156,
+        "Ankle r outside bend range (11.7\u00b0)"
+      ],
+      [
+        169,
+        "Ankle r outside bend range (11.8\u00b0)"
+      ],
+      [
+        170,
+        "Ankle r outside bend range (11.4\u00b0)"
+      ],
+      [
+        171,
+        "Ankle r outside bend range (11.5\u00b0)"
+      ],
+      [
+        172,
+        "Ankle r outside bend range (11.7\u00b0)"
+      ]
+    ]
+  },
+  "136_09": {
+    "name": "CMU 136_09 | Walk Crouched",
+    "frames": 280,
+    "min_sole": -6.462779856519774e-05,
+    "warnings": []
+  }
+}

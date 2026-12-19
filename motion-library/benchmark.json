@@ -1,0 +1,289 @@
+{
+  "fps": 30,
+  "blender": "5.2.2 LTS",
+  "reference": {
+    "walk": {
+      "frames": [
+        4,
+        86
+      ],
+      "knee_deg": [
+        12.68,
+        31.31,
+        71.27
+      ],
+      "elbow_deg": [
+        11.66,
+        26.27,
+        66.74
+      ],
+      "foot_pitch_deg": [
+        -81.58,
+        -19.84,
+        3.08
+      ],
+      "sha256": "cf56db43157acc3d200b3d4215523f54d354a8926bea67e1f6c8031bd335ba7e",
+      "clip": "02_01",
+      "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/002/02_01.bvh"
+    },
+    "run": {
+      "frames": [
+        4,
+        44
+      ],
+      "knee_deg": [
+        28.78,
+        46.75,
+        107.96
+      ],
+      "elbow_deg": [
+        74.89,
+        95.13,
+        115.74
+      ],
+      "foot_pitch_deg": [
+        -80.21,
+        -48.45,
+        -2.81
+      ],
+      "sha256": "6f4d38b92b041221030de2e1058903e0f7a8fa08f9c6c9efabf7df9a128011ac",
+      "clip": "02_03",
+      "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/002/02_03.bvh"
+    },
+    "jump": {
+      "peak_clearance_frame": 304,
+      "estimated_landing": 308,
+      "landing_peak_knee_deg": 37.68,
+      "frames": [
+        284,
+        320
+      ],
+      "knee_deg": [
+        20.02,
+        31.14,
+        47.15
+      ],
+      "elbow_deg": [
+        23.34,
+        35.42,
+        67.88
+      ],
+      "foot_pitch_deg": [
+        -58.16,
+        -40.24,
+        -27.9
+      ],
+      "sha256": "0cae88c2ae622232040f4ea7a8251ea9b2c02f4c9e0d88610f6f5e05368a838d",
+      "clip": "13_10",
+      "url": "https://raw.githubusercontent.com/una-dinosauria/cmu-mocap/master/data/013/13_10.bvh"
+    }
+  },
+  "actions": [
+    {
+      "frames": [
+        1,
+        65
+      ],
+      "knee_deg": [
+        39.92,
+        75.82,
+        100.39
+      ],
+      "elbow_deg": [
+        102.52,
+        118.62,
+        133.2
+      ],
+      "foot_pitch_deg": [
+        -27.29,
+        -27.29,
+        -21.58
+      ],
+      "motion": "walk",
+      "file": "Zero-Point-Locomotion.blend",
+      "action": "Walk | Grounded",
+      "quantile_mae_deg": {
+        "elbow_deg": 83.22,
+        "knee_deg": 33.62,
+        "foot_pitch_deg": 28.8
+      }
+    },
+    {
+      "frames": [
+        1,
+        65
+      ],
+      "knee_deg": [
+        22.38,
+        32.07,
+        75.53
+      ],
+      "elbow_deg": [
+        36.39,
+        36.39,
+        36.39
+      ],
+      "foot_pitch_deg": [
+        -27.29,
+        -27.29,
+        -21.58
+      ],
+      "motion": "walk",
+      "file": "Zero-Point-Locomotion.blend",
+      "action": "Walk | Locomotion",
+      "quantile_mae_deg": {
+        "elbow_deg": 21.73,
+        "knee_deg": 4.91,
+        "foot_pitch_deg": 28.8
+      }
+    },
+    {
+      "frames": [
+        1,
+        41
+      ],
+      "knee_deg": [
+        41.92,
+        72.36,
+        95.7
+      ],
+      "elbow_deg": [
+        114.87,
+        126.44,
+        135.22
+      ],
+      "foot_pitch_deg": [
+        -27.29,
+        -27.29,
+        -27.29
+      ],
+      "motion": "run",
+      "file": "Zero-Point-Run.blend",
+      "action": "Run | Draft",
+      "quantile_mae_deg": {
+        "elbow_deg": 30.26,
+        "knee_deg": 17.0,
+        "foot_pitch_deg": 32.85
+      }
+    },
+    {
+      "frames": [
+        1,
+        41
+      ],
+      "knee_deg": [
+        22.38,
+        35.77,
+        71.98
+      ],
+      "elbow_deg": [
+        71.81,
+        71.81,
+        71.81
+      ],
+      "foot_pitch_deg": [
+        -27.29,
+        -27.29,
+        -27.29
+      ],
+      "motion": "run",
+      "file": "Zero-Point-Run.blend",
+      "action": "Run | Corrected",
+      "quantile_mae_deg": {
+        "elbow_deg": 23.44,
+        "knee_deg": 17.79,
+        "foot_pitch_deg": 32.85
+      }
+    },
+    {
+      "peak_clearance_frame": 22,
+      "estimated_landing": 31,
+      "landing_peak_knee_deg": 98.14,
+      "frames": [
+        2,
+        43
+      ],
+      "knee_deg": [
+        30.0,
+        77.38,
+        105.36
+      ],
+      "elbow_deg": [
+        68.21,
+        81.66,
+        98.45
+      ],
+      "foot_pitch_deg": [
+        -27.29,
+        -27.29,
+        -18.93
+      ],
+      "motion": "jump",
+      "file": "Zero-Point-Jump.blend",
+      "action": "Jump | Gravity corrected",
+      "quantile_mae_deg": {
+        "elbow_deg": 40.56,
+        "knee_deg": 38.14,
+        "foot_pitch_deg": 17.6
+      }
+    },
+    {
+      "frames": [
+        1,
+        83
+      ],
+      "knee_deg": [
+        7.25,
+        34.18,
+        66.77
+      ],
+      "elbow_deg": [
+        11.66,
+        26.27,
+        66.74
+      ],
+      "foot_pitch_deg": [
+        -85.28,
+        -37.39,
+        -14.47
+      ],
+      "motion": "walk",
+      "file": "Zero-Point-CMU-Library-017.blend",
+      "action": "CMU 02_01 | walk",
+      "quantile_mae_deg": {
+        "elbow_deg": 0.0,
+        "knee_deg": 4.27,
+        "foot_pitch_deg": 12.93
+      }
+    },
+    {
+      "frames": [
+        1,
+        41
+      ],
+      "knee_deg": [
+        14.19,
+        52.31,
+        104.82
+      ],
+      "elbow_deg": [
+        74.89,
+        95.13,
+        115.73
+      ],
+      "foot_pitch_deg": [
+        -87.7,
+        -65.98,
+        -20.36
+      ],
+      "motion": "run",
+      "file": "Zero-Point-CMU-Library-017.blend",
+      "action": "CMU 02_03 | run/jog",
+      "quantile_mae_deg": {
+        "elbow_deg": 0.0,
+        "knee_deg": 7.76,
+        "foot_pitch_deg": 14.19
+      }
+    }
+  ]
+}

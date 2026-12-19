@@ -1,0 +1,74 @@
+{
+  "02_01": {
+    "name": "CMU 02_01 | walk",
+    "frames": 83,
+    "min_sole": -1.0187239240622148e-05,
+    "warnings": []
+  },
+  "02_03": {
+    "name": "CMU 02_03 | run/jog",
+    "frames": 41,
+    "min_sole": -3.1439983558811946e-06,
+    "warnings": []
+  },
+  "02_04": {
+    "name": "CMU 02_04 | jump, balance",
+    "frames": 118,
+    "min_sole": -8.302923379233107e-05,
+    "warnings": []
+  },
+  "13_10": {
+    "name": "CMU 13_10 | jump up to grab, reach for, tiptoe",
+    "frames": 596,
+    "min_sole": -3.217498306185007e-05,
+    "warnings": []
+  },
+  "13_33": {
+    "name": "CMU 13_33 | climb ladder",
+    "frames": 372,
+    "min_sole": -6.146299710962921e-06,
+    "warnings": []
+  },
+  "13_35": {
+    "name": "CMU 13_35 | climb 3 steps",
+    "frames": 298,
+    "min_sole": -5.048650564276613e-05,
+    "warnings": []
+  },
+  "15_06": {
+    "name": "CMU 15_06 | lean forward, reach for",
+    "frames": 898,
+    "min_sole": -5.237685059000796e-07,
+    "warnings": []
+  },
+  "16_08": {
+    "name": "CMU 16_08 | run/jog, sudden stop",
+    "frames": 57,
+    "min_sole": -6.429009226849303e-05,
+    "warnings": []
+  },
+  "16_17": {
+    "name": "CMU 16_17 | walk, 90-degree left turn",
+    "frames": 127,
+    "min_sole": -1.0013580322265625e-05,
+    "warnings": []
+  },
+  "16_33": {
+    "name": "CMU 16_33 | slow walk, stop",
+    "frames": 69,
+    "min_sole": -1.6564372344873846e-05,
+    "warnings": []
+  },
+  "49_18": {
+    "name": "CMU 49_18 | balance on one leg, outstretched arms",
+    "frames": 273,
+    "min_sole": -1.6649657936795847e-06,
+    "warnings": []
+  },
+  "136_09": {
+    "name": "CMU 136_09 | Walk Crouched",
+    "frames": 280,
+    "min_sole": -6.462779856519774e-05,
+    "warnings": []
+  }
+}

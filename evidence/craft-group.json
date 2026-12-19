@@ -1,0 +1,84 @@
+{
+  "authority": "original-files",
+  "confidence": "derived",
+  "coverage": {
+    "examined": 1,
+    "status": "complete",
+    "total": 1
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "id": "ev_333aae93d3f2200509c824cc157c87eebfa1eb8feab4378b67541a26340d1daf",
+  "limitations": [
+    {
+      "code": "truncated",
+      "message": "stopped at depth 1 or 10 functions"
+    },
+    {
+      "code": "direct_calls_only",
+      "message": "only statically resolved calls are followed; calls through pointers are not"
+    }
+  ],
+  "links": [],
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0xc78670"
+    }
+  ],
+  "operation": "native_call_graph_show",
+  "params": {
+    "address": "0xc78670",
+    "direction": "forward",
+    "max_depth": 1,
+    "max_nodes": 10
+  },
+  "result": {
+    "direction": "forward",
+    "edges": [
+      {
+        "from": "0xc78670",
+        "site": "0xc786a9",
+        "to": "0x61ccb0",
+        "to_import": null
+      },
+      {
+        "from": "0xc78670",
+        "site": "0xc786c4",
+        "to": "0x62ce60",
+        "to_import": null
+      }
+    ],
+    "levels": {
+      "1": [
+        {
+          "address": "0x61ccb0",
+          "name": "_ZN6domain4tool8fix_foot16FixFootProcessor32processAverageIntervalHorizontalERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKN4math13SizesIntervalE@plt"
+        },
+        {
+          "address": "0x62ce60",
+          "name": "_ZN6domain4tool8fix_foot16FixFootProcessor22processAverageIntervalERKN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS8_4lessISF_EENS8_9allocatorISF_EEEERKN4math13SizesIntervalE@plt"
+        }
+      ]
+    },
+    "limitations": [
+      "stopped at depth 1 or 10 functions",
+      "only statically resolved calls are followed; calls through pointers are not"
+    ],
+    "root": {
+      "address": "0xc78670",
+      "name": "_ZN6domain4tool8fix_foot16FixFootProcessor12processGroupERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKNS3_6vectorIN4math13SizesIntervalENSD_ISK_EEEE"
+    },
+    "truncated": true
+  },
+  "subject": {
+    "kind": "elf",
+    "name": "libtools.so",
+    "sha256": "56ad7cd20ad902a658dffc9ab51bc8d55f46921474bf49abc6487d3ce0e99bea"
+  },
+  "summary": "_ZN6domain4tool8fix_foot16FixFootProcessor12processGroupERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKNS3_6vectorIN4math13SizesIntervalENSD_ISK_EEEE reaches 2 functions and imports (within 1 levels)."
+}

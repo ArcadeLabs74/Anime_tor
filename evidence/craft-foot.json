@@ -1,0 +1,133 @@
+{
+  "authority": "original-files",
+  "confidence": "inferred",
+  "coverage": {
+    "status": "unknown"
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "id": "ev_39c7b1685ce6c788dda0c05d848a78b04610c56f5bb6f2c672bbb6e5dbd6779c",
+  "limitations": [
+    {
+      "code": "heuristic_hints",
+      "message": "toolchain and packer hints come from markers that can be faked or borrowed"
+    }
+  ],
+  "links": [],
+  "locations": [],
+  "operation": "core_target_triage",
+  "params": {
+    "path": null
+  },
+  "result": {
+    "architecture": "x86_64",
+    "bits": 64,
+    "dotnet_arch": null,
+    "entry_point": null,
+    "format": "elf",
+    "format_name": "ELF (Linux, Android, BSD)",
+    "kind": "shared-library",
+    "libraries": [
+      "libtool_attractor.so",
+      "libtool_ghost.so",
+      "libtool_trajectory.so",
+      "libtool_mirror_tool.so",
+      "libtool_object_watching.so",
+      "libtool_ballistic_trajectory.so",
+      "libtool_auto_physics.so",
+      "libtool_node_editor.so",
+      "libtool_python_console.so",
+      "libtool_auto_posing.so",
+      "libtool_default_fbx_synchronization.so",
+      "libtool_rigging_tool_window.so",
+      "libtool_composition.so",
+      "libtool_selection_groups.so",
+      "libtool_rigging_mode.so",
+      "libtool_fix_collisions.so",
+      "libtool_fix_foot.so",
+      "libtool_mocap.so",
+      "libtool_auto_interpolation.so",
+      "libtool_inbetweening.so",
+      "libtool_retargeting.so",
+      "libtool_collision_shape_editor.so",
+      "libtool_copiers.so",
+      "libonnxruntime.so.1",
+      "libtorchvision.so",
+      "libtorch.so",
+      "libtorch_cpu.so",
+      "libc10.so",
+      "libpresenter_lib.so",
+      "librenderer.so",
+      "libGL.so.1",
+      "libdata_source_lib.so"
+    ],
+    "next_steps": [
+      {
+        "tool": "core_overview_show",
+        "why": "a one-page summary: sections, imports, counts"
+      },
+      {
+        "tool": "native_functions_list",
+        "why": "every function we found"
+      },
+      {
+        "tool": "native_strings_find",
+        "why": "find text the program shows or uses"
+      },
+      {
+        "tool": "native_function_study",
+        "why": "a full dossier on one function (start with main or the entry point)"
+      },
+      {
+        "tool": "core_feature_find",
+        "why": "follow a word you see in the app to the code behind it"
+      },
+      {
+        "tool": "native_layout_show",
+        "why": "segments, symbols, relocations and hardening"
+      }
+    ],
+    "operating_system": "Linux",
+    "plain_english": "libtools.so is a library (code other programs load) for Linux, built for x86_64 (64-bit). It looks like it was made with Embedded Python. Its internal names were removed (stripped), so most functions will have generated names.",
+    "recommended_toolsets": [
+      "core",
+      "native",
+      "formats"
+    ],
+    "stripped": true,
+    "symbol_table_stripped": true,
+    "toolchain_hints": [
+      {
+        "category": "runtime",
+        "evidence": "Python runtime import",
+        "id": "python",
+        "label": "Embedded Python",
+        "strength": "weak"
+      },
+      {
+        "category": "framework",
+        "evidence": "links Qt",
+        "id": "qt",
+        "label": "Qt",
+        "strength": "strong"
+      },
+      {
+        "category": "compiler",
+        "evidence": ".comment: GCC: (Ubuntu 15.2.0-16ubuntu1) 15.2.0; Ubuntu clang version 21.1.8 (6ubuntu1)",
+        "id": "compiler",
+        "label": "Clang/LLVM",
+        "strength": "strong"
+      }
+    ]
+  },
+  "subject": {
+    "kind": "elf",
+    "name": "libtools.so",
+    "sha256": "56ad7cd20ad902a658dffc9ab51bc8d55f46921474bf49abc6487d3ce0e99bea"
+  },
+  "summary": "libtools.so is a library (code other programs load) for Linux, built for x86_64 (64-bit). It looks like it was made with Embedded Python. Its internal names were removed (stripped), so most functions will have generated names."
+}

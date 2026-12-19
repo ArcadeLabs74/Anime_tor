@@ -1,0 +1,294 @@
+{
+  "authority": "original-files",
+  "carries_target_content": true,
+  "confidence": "observed",
+  "coverage": {
+    "examined": 35,
+    "status": "complete",
+    "total": 35
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "id": "ev_4b1ffa2f0fa331ea88d52af4c601671dcc9f4b11d78729376e73cee0ff89f0ca",
+  "limitations": [],
+  "links": [],
+  "locations": [
+    {
+      "kind": "path",
+      "value": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so"
+    }
+  ],
+  "operation": "native_offered_symbols_list",
+  "params": {
+    "contains": "FixFootProcessor",
+    "limit": 500,
+    "offset": 0,
+    "path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so"
+  },
+  "result": {
+    "details": {},
+    "exports": [
+      {
+        "address": "0xc76db0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor28getAnimationPointsDataGlobalEv",
+        "size": 182
+      },
+      {
+        "address": "0xc6f820",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot4Core7processERKNS1_24FixFootProcessorSettingsE",
+        "size": 319
+      },
+      {
+        "address": "0xc6f960",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot4Core3runERKNS1_24FixFootProcessorSettingsE",
+        "size": 1061
+      },
+      {
+        "address": "0xc76c20",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor15getBoostPolygonERKNSt3__16vectorIN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENS3_9allocatorIS7_EEEEf",
+        "size": 392
+      },
+      {
+        "address": "0xc90640",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot20processFootFilteringERNS1_19AnimationPointsDataERKN5boost9container13stable_vectorINSt3__15tupleIJNS5_6vectorIbvvEENS7_6vectorIiNS7_9allocatorIiEEEENSB_IfNSC_IfEEEENSB_IN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENSC_ISJ_EEEENSB_INSI_IfLi4ELi1ELi0ELi4ELi1EEENSC_ISM_EEEENSB_IN4math8RotationENSC_ISQ_EEEENSB_INSI_IfLi3ELi3ELi0ELi3ELi3EEENSC_IST_EEEENSB_INSI_IfLi4ELi4ELi0ELi4ELi4EEENSC_ISW_EEEENSB_INSH_10QuaternionIfLi0EEENSC_IS10_EEEENSB_INS7_12basic_stringIcNS7_11char_traitsIcEENSC_IcEEEENSC_IS17_EEEENSB_IN6common8Vector3bENSC_IS1B_EEEEEEEvEERKNS_5scene12auto_physics14ConstSceneDataERKNSB_INS1_16FulcrumGroupDataENSC_IS1N_EEEERKNS1_17FixFootPointsDataERKNS1_24FixFootProcessorSettingsERNS1J_14CollisionCacheERNS1J_20AnimationPointsTypesERKNS1I_9collision21CollisionShapeStorageERKSE_",
+        "size": 16590
+      },
+      {
+        "address": "0xc74480",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor15getUniqueGroupsERKNSt3__13mapImNS3_6vectorINS3_3setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISC_EENS3_9allocatorISC_EEEENSF_ISH_EEEENSD_ImEENSF_INS3_4pairIKmSJ_EEEEEE",
+        "size": 2969
+      },
+      {
+        "address": "0xc75020",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor26getGlobalCoordsOnAnimationERKN5boost9container13stable_vectorINSt3__15tupleIJNS4_6vectorIbvvEENS6_6vectorIiNS6_9allocatorIiEEEENSA_IfNSB_IfEEEENSA_IN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENSB_ISI_EEEENSA_INSH_IfLi4ELi1ELi0ELi4ELi1EEENSB_ISL_EEEENSA_IN4math8RotationENSB_ISP_EEEENSA_INSH_IfLi3ELi3ELi0ELi3ELi3EEENSB_ISS_EEEENSA_INSH_IfLi4ELi4ELi0ELi4ELi4EEENSB_ISV_EEEENSA_INSG_10QuaternionIfLi0EEENSB_ISZ_EEEENSA_INS6_12basic_stringIcNS6_11char_traitsIcEENSB_IcEEEENSB_IS16_EEEENSA_IN6common8Vector3bENSB_IS1A_EEEEEEEvEERKNS_5scene12auto_physics14ConstSceneDataERKNSO_13SizesIntervalERKNS6_3setINS19_9GenericIdINS1H_5model11ModelObjectEEENS6_4lessIS1T_EENSB_IS1T_EEEE",
+        "size": 1701
+      },
+      {
+        "address": "0xc76750",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor16getSpecialPointsERNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEEmRKSF_",
+        "size": 719
+      },
+      {
+        "address": "0xc6d7b0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot4Core17interpolateToKeysERNSt3__13mapImNS4_IN6common9GenericIdINS_5scene5model11ModelObjectEEEN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENS3_4lessISA_EENS3_9allocatorINS3_4pairIKSA_SD_EEEEEENSE_ImEENSG_INSH_IKmSL_EEEEEERKSQ_RKNS3_3setISA_SF_NSG_ISA_EEEERKNS7_12auto_physics14ConstSceneDataERKNS3_6vectorIiNSG_IiEEEERKNS4_ImSW_SM_NSG_INSH_ISN_SW_EEEEEERKNS1_24FixFootProcessorSettingsE",
+        "size": 2790
+      },
+      {
+        "address": "0xc72cc0",
+        "binding": "weak",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessorD2Ev",
+        "size": 189
+      },
+      {
+        "address": "0xc77ce0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor32processAverageIntervalHorizontalERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKN4math13SizesIntervalE",
+        "size": 1730
+      },
+      {
+        "address": "0xc77500",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor21applyTranslationLocalEmRKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKN5Eigen11TranslationIfLi3EEE",
+        "size": 575
+      },
+      {
+        "address": "0xc96b90",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot19geometricFiltrationERKNSt3__13mapImNS3_IN6common9GenericIdINS_5scene5model11ModelObjectEEEN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENS2_4lessIS9_EENS2_9allocatorINS2_4pairIKS9_SC_EEEEEENSD_ImEENSF_INSG_IKmSK_EEEEEERKN5boost9container13stable_vectorINS2_5tupleIJNST_6vectorIbvvEENS2_6vectorIiNSF_IiEEEENSY_IfNSF_IfEEEENSY_ISC_NSF_ISC_EEEENSY_INSB_IfLi4ELi1ELi0ELi4ELi1EEENSF_IS15_EEEENSY_IN4math8RotationENSF_IS19_EEEENSY_INSB_IfLi3ELi3ELi0ELi3ELi3EEENSF_IS1C_EEEENSY_INSB_IfLi4ELi4ELi0ELi4ELi4EEENSF_IS1F_EEEENSY_INSA_10QuaternionIfLi0EEENSF_IS1J_EEEENSY_INS2_12basic_stringIcNS2_11char_traitsIcEENSF_IcEEEENSF_IS1Q_EEEENSY_INS4_8Vector3bENSF_IS1T_EEEEEEEvEERKNS6_12auto_physics14ConstSceneDataERKNS20_17StaticPointsTypesERKNS1_24FixFootProcessorSettingsERKNS18_13SizesIntervalE",
+        "size": 8812
+      },
+      {
+        "address": "0xc78630",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor24processRotationMoveGroupERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKN4math13SizesIntervalE",
+        "size": 60
+      },
+      {
+        "address": "0xc78c60",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor18keepKeyFramesLogicERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKNS3_6vectorIN4math13SizesIntervalENSD_ISK_EEEE",
+        "size": 67
+      },
+      {
+        "address": "0xc75ee0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor39checkRotationPointsInsideFulcrumPolygonEv",
+        "size": 2152
+      },
+      {
+        "address": "0xc76a20",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor21getLocalCoordsFromMapEmRKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEE",
+        "size": 505
+      },
+      {
+        "address": "0xc79900",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor37applyTranslationForAverageOnEachFrameERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKNS3_6vectorIN4math13SizesIntervalENSD_ISK_EEEE",
+        "size": 1319
+      },
+      {
+        "address": "0xc79e30",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor20processFootFilteringERNS_5scene12auto_physics14CollisionCacheERNS4_20AnimationPointsTypesERKNS3_9collision21CollisionShapeStorageERKNSt3__16vectorIiNSD_9allocatorIiEEEE",
+        "size": 110
+      },
+      {
+        "address": "0xc786e0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor29keepKeyFramesLogicForIntervalERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKN4math13SizesIntervalE",
+        "size": 1400
+      },
+      {
+        "address": "0xc79ea0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor15calcPrimaryDataEv",
+        "size": 689
+      },
+      {
+        "address": "0xc798f0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor18processGroupSimpleERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKNS3_6vectorIN4math13SizesIntervalENSD_ISK_EEEE",
+        "size": 5
+      },
+      {
+        "address": "0xc6e440",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot4Core22getAnimationPointsDataERKNS_5scene12auto_physics17StaticPointsTypesERKNS1_24FixFootProcessorSettingsERKNSt3__16vectorIiNSB_9allocatorIiEEEE",
+        "size": 4050
+      },
+      {
+        "address": "0xc78670",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor12processGroupERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEERKNS3_6vectorIN4math13SizesIntervalENSD_ISK_EEEE",
+        "size": 112
+      },
+      {
+        "address": "0xc783b0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor33getTranslationFromSimilarTriangleERKNSt3__16vectorIN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENS3_9allocatorIS7_EEEERKS7_SE_f",
+        "size": 385
+      },
+      {
+        "address": "0xc779e0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor22getVerticalTranslationEmRKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS3_4lessISA_EENS3_9allocatorISA_EEEE",
+        "size": 616
+      },
+      {
+        "address": "0xc756d0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor7getKeysERKNS_5scene12auto_physics14ConstSceneDataERKNSt3__13setIN6common9GenericIdINS3_5model11ModelObjectEEENS8_4lessISE_EENS8_9allocatorISE_EEEERKN4math13SizesIntervalE",
+        "size": 1472
+      },
+      {
+        "address": "0xc75c90",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessorC2ERKN5boost9container13stable_vectorINSt3__15tupleIJNS4_6vectorIbvvEENS6_6vectorIiNS6_9allocatorIiEEEENSA_IfNSB_IfEEEENSA_IN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENSB_ISI_EEEENSA_INSH_IfLi4ELi1ELi0ELi4ELi1EEENSB_ISL_EEEENSA_IN4math8RotationENSB_ISP_EEEENSA_INSH_IfLi3ELi3ELi0ELi3ELi3EEENSB_ISS_EEEENSA_INSH_IfLi4ELi4ELi0ELi4ELi4EEENSB_ISV_EEEENSA_INSG_10QuaternionIfLi0EEENSB_ISZ_EEEENSA_INS6_12basic_stringIcNS6_11char_traitsIcEENSB_IcEEEENSB_IS16_EEEENSA_IN6common8Vector3bENSB_IS1A_EEEEEEEvEERKNS_5scene12auto_physics14ConstSceneDataERKNS1I_17StaticPointsTypesERKNS1I_20AnimationPointsTypesERKNS1_17FixFootPointsDataERKNSO_13SizesIntervalERKNS1_24FixFootProcessorSettingsE",
+        "size": 584
+      },
+      {
+        "address": "0xc77740",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor20findPenetrationDepthERKN6common9GenericIdINS_5scene5model11ModelObjectEEEm",
+        "size": 657
+      },
+      {
+        "address": "0xc78540",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor22processAverageIntervalERKN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS8_4lessISF_EENS8_9allocatorISF_EEEERKN4math13SizesIntervalE",
+        "size": 227
+      },
+      {
+        "address": "0xc78cb0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor30calcInterpolationDataOnFulcrumEv",
+        "size": 1301
+      },
+      {
+        "address": "0xc793d0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor21calcInterpolationDataEv",
+        "size": 879
+      },
+      {
+        "address": "0xc76e70",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor27projectRotationCenterOnPolyERKNSt3__16vectorIN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENS3_9allocatorIS7_EEEERKS7_",
+        "size": 1667
+      },
+      {
+        "address": "0xc75c90",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessorC1ERKN5boost9container13stable_vectorINSt3__15tupleIJNS4_6vectorIbvvEENS6_6vectorIiNS6_9allocatorIiEEEENSA_IfNSB_IfEEEENSA_IN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENSB_ISI_EEEENSA_INSH_IfLi4ELi1ELi0ELi4ELi1EEENSB_ISL_EEEENSA_IN4math8RotationENSB_ISP_EEEENSA_INSH_IfLi3ELi3ELi0ELi3ELi3EEENSB_ISS_EEEENSA_INSH_IfLi4ELi4ELi0ELi4ELi4EEENSB_ISV_EEEENSA_INSG_10QuaternionIfLi0EEENSB_ISZ_EEEENSA_INS6_12basic_stringIcNS6_11char_traitsIcEENSB_IcEEEENSB_IS16_EEEENSA_IN6common8Vector3bENSB_IS1A_EEEEEEEvEERKNS_5scene12auto_physics14ConstSceneDataERKNS1I_17StaticPointsTypesERKNS1I_20AnimationPointsTypesERKNS1_17FixFootPointsDataERKNSO_13SizesIntervalERKNS1_24FixFootProcessorSettingsE",
+        "size": 584
+      },
+      {
+        "address": "0xc77c50",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool8fix_foot16FixFootProcessor39applyTranslationForIntervalWithVerticalEN5Eigen11TranslationIfLi3EEERKNSt3__13setIN6common9GenericIdINS_5scene5model11ModelObjectEEENS6_4lessISD_EENS6_9allocatorISD_EEEERKN4math13SizesIntervalE",
+        "size": 131
+      }
+    ],
+    "format": "elf",
+    "forwarded": 0,
+    "matching": 35,
+    "ordinal_only": 0,
+    "path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so",
+    "total": 21961
+  },
+  "subject": {
+    "kind": "elf",
+    "name": "libtools.so",
+    "sha256": "56ad7cd20ad902a658dffc9ab51bc8d55f46921474bf49abc6487d3ce0e99bea"
+  },
+  "summary": "21961 export(s)."
+}

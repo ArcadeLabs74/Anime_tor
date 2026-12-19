@@ -1,0 +1,567 @@
+{
+  "authority": "original-files",
+  "carries_target_content": true,
+  "confidence": "observed",
+  "coverage": {
+    "examined": 74,
+    "status": "complete",
+    "total": 74
+  },
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "linux-x86_64"
+  },
+  "id": "ev_a0f7d56ff0ebda23c0a2060bdd33f51900ca00cb6903b632f985e6768162caff",
+  "limitations": [],
+  "links": [],
+  "locations": [
+    {
+      "kind": "path",
+      "value": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so"
+    }
+  ],
+  "operation": "native_offered_symbols_list",
+  "params": {
+    "contains": "10trajectory4Core",
+    "limit": 1500,
+    "offset": 0,
+    "path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so"
+  },
+  "result": {
+    "details": {},
+    "exports": [
+      {
+        "address": "0x72b2d0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN4view4tool10trajectory10Visualizer27synchronizeTrajectoryViewerERKNS_18SynchronizeContextEPKN6domain4tool10trajectory4CoreERKNSt3__16vectorINS8_15PointTrajectoryENSC_9allocatorISE_EEEEffRNSD_INS_12RenderObjectENSF_ISK_EEEE",
+        "size": 5146
+      },
+      {
+        "address": "0x71b4f0",
+        "binding": "weak",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4CoreD2Ev",
+        "size": 465
+      },
+      {
+        "address": "0x738040",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core25setRelativeToPivotEnabledEb",
+        "size": 31
+      },
+      {
+        "address": "0x737f60",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core18rotationLineLengthEv",
+        "size": 12
+      },
+      {
+        "address": "0x735060",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core13getPointIndexERKNS1_15PointTrajectoryEm",
+        "size": 74
+      },
+      {
+        "address": "0x734fc0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core14actualIntervalEv",
+        "size": 145
+      },
+      {
+        "address": "0x72a8a0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN4view4tool10trajectory10Visualizer21synchronizeVelocitiesERKNS_18SynchronizeContextEPKN6domain4tool10trajectory4CoreERNSt3__16vectorINS_12RenderObjectENSC_9allocatorISE_EEEE",
+        "size": 2595
+      },
+      {
+        "address": "0x7350b0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core22onPriorityObjectSelectENSt3__17variantIJN6common9GenericIdINS_5scene5model11ModelObjectEEENS6_INS7_17Tool_inner_objectEEEEEE",
+        "size": 413
+      },
+      {
+        "address": "0x7366a0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core22onLayerSelectionChangeEv",
+        "size": 43
+      },
+      {
+        "address": "0x736580",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core24isRelativeToPivotEnabledEv",
+        "size": 8
+      },
+      {
+        "address": "0x7347b0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4CoreC2ERNS_5scene5SceneERKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEE",
+        "size": 1394
+      },
+      {
+        "address": "0x736510",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core17onSelectionChangeEb",
+        "size": 98
+      },
+      {
+        "address": "0x735e60",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core30makeFixIntervalChangedFunctionERKNS_5scene6layers5index14FramesIntervalE",
+        "size": 29
+      },
+      {
+        "address": "0x72a410",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN4view4tool10trajectory10Visualizer17synchronizeEditorERKNS_18SynchronizeContextEPKN6domain4tool10trajectory4CoreERNSt3__16vectorINS_12RenderObjectENSC_9allocatorISE_EEEE",
+        "size": 38
+      },
+      {
+        "address": "0x735360",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core11resetViewerEv",
+        "size": 279
+      },
+      {
+        "address": "0x7357e0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core14addFixedObjectERKNSt3__17variantIJN6common9GenericIdINS_5scene5model11ModelObjectEEENS6_INS7_17Tool_inner_objectEEEEEE",
+        "size": 542
+      },
+      {
+        "address": "0x7280e0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN4view4tool10trajectory10VisualizerC1ENSt3__18weak_ptrIN6domain4tool10trajectory4CoreEEE",
+        "size": 792
+      },
+      {
+        "address": "0x7270b0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN9presenter4tool10trajectory18TimelineVisualizerC1ENSt3__18weak_ptrIKN6domain4tool10trajectory4CoreEEE",
+        "size": 570
+      },
+      {
+        "address": "0x7366d0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core20onCurrentFrameChangeEv",
+        "size": 259
+      },
+      {
+        "address": "0x738990",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core23resetSelectedVelocitiesEv",
+        "size": 150
+      },
+      {
+        "address": "0x7347b0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4CoreC1ERNS_5scene5SceneERKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEE",
+        "size": 1394
+      },
+      {
+        "address": "0x736260",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core12onModifyDataEv",
+        "size": 307
+      },
+      {
+        "address": "0x129ed90",
+        "binding": "weak",
+        "kind": "object",
+        "name": "_ZTIN6domain4tool10trajectory4Core8ToolDataE",
+        "size": 24
+      },
+      {
+        "address": "0x7388e0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core25setDirectionVelocityScaleEf",
+        "size": 150
+      },
+      {
+        "address": "0x735250",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core13createCommandERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEERKNS3_8functionIFvvEEE",
+        "size": 257
+      },
+      {
+        "address": "0x71c090",
+        "binding": "weak",
+        "kind": "function",
+        "name": "_ZNSt3__112__hash_tableINS_17__hash_value_typeIN6domain4tool10trajectory4Core5EventEN5boost8signals26signalIFvvENS8_19optional_last_valueIvEEiNS_4lessIiEENS7_8functionISA_EENSF_IFvRKNS8_10connectionEEEENS8_5mutexEEEEENS_22__unordered_map_hasherIS6_NS_4pairIKS6_SN_EENS_4hashIS6_EENS_8equal_toIS6_EELb1EEENS_21__unordered_map_equalIS6_SS_SW_SU_Lb1EEENS_9allocatorISS_EEE25__emplace_unique_key_argsIS6_JRKNS_21piecewise_construct_tENS_5tupleIJRSR_EEENS17_IJEEEEEENSQ_INS_15__hash_iteratorIPNS_11__hash_nodeISO_PvEEEEbEERKT_DpOT0_",
+        "size": 1042
+      },
+      {
+        "address": "0x71d700",
+        "binding": "weak",
+        "kind": "function",
+        "name": "_ZNSt3__112__hash_tableINS_17__hash_value_typeIN6domain4tool10trajectory4Core5EventEN5boost8signals26signalIFvvENS8_19optional_last_valueIvEEiNS_4lessIiEENS7_8functionISA_EENSF_IFvRKNS8_10connectionEEEENS8_5mutexEEEEENS_22__unordered_map_hasherIS6_NS_4pairIKS6_SN_EENS_4hashIS6_EENS_8equal_toIS6_EELb1EEENS_21__unordered_map_equalIS6_SS_SW_SU_Lb1EEENS_9allocatorISS_EEE11__do_rehashILb1EEEvm",
+        "size": 425
+      },
+      {
+        "address": "0x738a30",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core10isSelectedERKNSt3__17variantIJN6common9GenericIdINS_5scene5model11ModelObjectEEENS6_INS7_17Tool_inner_objectEEEEEE",
+        "size": 29
+      },
+      {
+        "address": "0x129ed70",
+        "binding": "weak",
+        "kind": "object",
+        "name": "_ZTVN6domain4tool10trajectory4Core8ToolDataE",
+        "size": 32
+      },
+      {
+        "address": "0x737200",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core8intervalEv",
+        "size": 35
+      },
+      {
+        "address": "0x7367e0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core23makeFixIntervalFunctionENS1_4mode8IntervalE",
+        "size": 65
+      },
+      {
+        "address": "0x736a20",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core15pushDataForSaveEv",
+        "size": 22
+      },
+      {
+        "address": "0x737f90",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core15pullDataForSaveEv",
+        "size": 174
+      },
+      {
+        "address": "0x735540",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core26onPriorityEditObjectSelectEN6common9GenericIdINS_5scene17Tool_inner_objectEEE",
+        "size": 467
+      },
+      {
+        "address": "0x729590",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN4view4tool10trajectory10Visualizer17synchronizeViewerERKNS_18SynchronizeContextEPKN6domain4tool10trajectory4CoreERNSt3__16vectorINS_12RenderObjectENSC_9allocatorISE_EEEE",
+        "size": 3709
+      },
+      {
+        "address": "0x736590",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core15recalcSelectionEv",
+        "size": 272
+      },
+      {
+        "address": "0x7280e0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN4view4tool10trajectory10VisualizerC2ENSt3__18weak_ptrIN6domain4tool10trajectory4CoreEEE",
+        "size": 792
+      },
+      {
+        "address": "0x735a00",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core13isFixedObjectERKNSt3__17variantIJN6common9GenericIdINS_5scene5model11ModelObjectEEENS6_INS7_17Tool_inner_objectEEEEEE",
+        "size": 161
+      },
+      {
+        "address": "0x71b4a0",
+        "binding": "weak",
+        "kind": "function",
+        "name": "_ZNSt3__120__shared_ptr_emplaceIN6domain4tool10trajectory4CoreENS_9allocatorIS4_EEED0Ev",
+        "size": 37
+      },
+      {
+        "address": "0x736830",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core14changeToolDataERNS_5scene7session5tools7ChangerERKNSt3__18functionIFvvEEE",
+        "size": 484
+      },
+      {
+        "address": "0x7372f0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core13activeObjectsEv",
+        "size": 157
+      },
+      {
+        "address": "0x7361a0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core19refreshEditorPointsEv",
+        "size": 181
+      },
+      {
+        "address": "0x737390",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core14getOnlyParentsERKNSt3__16vectorINS3_7variantIJN6common9GenericIdINS_5scene5model11ModelObjectEEENS7_INS8_17Tool_inner_objectEEEEEENS3_9allocatorISE_EEEE",
+        "size": 2230
+      },
+      {
+        "address": "0x726080",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN9presenter4tool10trajectory13DtoSerializerC2ENSt3__110shared_ptrIN6domain4tool10trajectory4CoreEEE",
+        "size": 36
+      },
+      {
+        "address": "0x73a980",
+        "binding": "weak",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core8ToolDataD0Ev",
+        "size": 58
+      },
+      {
+        "address": "0x738160",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core24onCoordinateStateChangedEv",
+        "size": 14
+      },
+      {
+        "address": "0x738170",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core17setShowVelocitiesEb",
+        "size": 143
+      },
+      {
+        "address": "0x71b480",
+        "binding": "weak",
+        "kind": "function",
+        "name": "_ZNSt3__120__shared_ptr_emplaceIN6domain4tool10trajectory4CoreENS_9allocatorIS4_EEED2Ev",
+        "size": 19
+      },
+      {
+        "address": "0x737d70",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core14getFramePointsEj",
+        "size": 486
+      },
+      {
+        "address": "0x735f80",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core16onTopologyChangeERKNS_5scene6events15Modify_topologyE",
+        "size": 531
+      },
+      {
+        "address": "0x738200",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core17setLinkVelocitiesEb",
+        "size": 1586
+      },
+      {
+        "address": "0x738840",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core24setPositionVelocityScaleEf",
+        "size": 150
+      },
+      {
+        "address": "0x737230",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core21getValidFixedIntervalEv",
+        "size": 93
+      },
+      {
+        "address": "0x737290",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core16getValidIntervalENS_5scene6layers5index14FramesIntervalE",
+        "size": 85
+      },
+      {
+        "address": "0x737f70",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core7setDataERKNS2_11DataForSaveE",
+        "size": 19
+      },
+      {
+        "address": "0xfd8aa7",
+        "binding": "weak",
+        "kind": "object",
+        "name": "_ZTSN6domain4tool10trajectory4Core8ToolDataE",
+        "size": 41
+      },
+      {
+        "address": "0x7363a0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core22onFramesIntervalChangeEv",
+        "size": 359
+      },
+      {
+        "address": "0x736a40",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core7setModeENS1_4mode4ModeE",
+        "size": 1623
+      },
+      {
+        "address": "0xfd3588",
+        "binding": "weak",
+        "kind": "object",
+        "name": "_ZTSNSt3__120__shared_ptr_emplaceIN6domain4tool10trajectory4CoreENS_9allocatorIS4_EEEE",
+        "size": 83
+      },
+      {
+        "address": "0x735e80",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core21setRotationLineLengthEm",
+        "size": 255
+      },
+      {
+        "address": "0x738140",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core23setRelativeToPivotFixedEb",
+        "size": 31
+      },
+      {
+        "address": "0x735ab0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core16setFixedIntervalERKNS_5scene6layers5index14FramesIntervalEb",
+        "size": 943
+      },
+      {
+        "address": "0x738980",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core26setLinkLenghtsOfVelocitiesEb",
+        "size": 9
+      },
+      {
+        "address": "0x129c890",
+        "binding": "weak",
+        "kind": "object",
+        "name": "_ZTVNSt3__120__shared_ptr_emplaceIN6domain4tool10trajectory4CoreENS_9allocatorIS4_EEEE",
+        "size": 56
+      },
+      {
+        "address": "0x72a440",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN4view4tool10trajectory10Visualizer23synchronizeCurrentFrameERKNS_18SynchronizeContextEPKN6domain4tool10trajectory4CoreERNSt3__16vectorINS_12RenderObjectENSC_9allocatorISE_EEEE",
+        "size": 1118
+      },
+      {
+        "address": "0x72db90",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN4view4tool10trajectory10Visualizer27synchronizeTrajectoryEditorERKNS_18SynchronizeContextEPKN6domain4tool10trajectory4CoreERKNSt3__16vectorINS8_21EditorPointTrajectoryENSC_9allocatorISE_EEEEffRNSD_INS_12RenderObjectENSF_ISK_EEEE",
+        "size": 9060
+      },
+      {
+        "address": "0x735480",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core24getValidSelectedIntervalEv",
+        "size": 189
+      },
+      {
+        "address": "0x7270b0",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN9presenter4tool10trajectory18TimelineVisualizerC2ENSt3__18weak_ptrIKN6domain4tool10trajectory4CoreEEE",
+        "size": 570
+      },
+      {
+        "address": "0x73af70",
+        "binding": "weak",
+        "kind": "function",
+        "name": "_ZNSt3__112__hash_tableINS_17__hash_value_typeIN6domain4tool10trajectory4Core5EventEN5boost8signals26signalIFvvENS8_19optional_last_valueIvEEiNS_4lessIiEENS7_8functionISA_EENSF_IFvRKNS8_10connectionEEEENS8_5mutexEEEEENS_22__unordered_map_hasherIS6_NS_4pairIKS6_SN_EENS_4hashIS6_EENS_8equal_toIS6_EELb1EEENS_21__unordered_map_equalIS6_SS_SW_SU_Lb1EEENS_9allocatorISS_EEE25__emplace_unique_key_argsIS6_JRKNS_21piecewise_construct_tENS_5tupleIJOS6_EEENS17_IJEEEEEENSQ_INS_15__hash_iteratorIPNS_11__hash_nodeISO_PvEEEEbEERKT_DpOT0_",
+        "size": 1042
+      },
+      {
+        "address": "0x738060",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core21recalcRelativeToPivotEv",
+        "size": 219
+      },
+      {
+        "address": "0x726080",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN9presenter4tool10trajectory13DtoSerializerC1ENSt3__110shared_ptrIN6domain4tool10trajectory4CoreEEE",
+        "size": 36
+      },
+      {
+        "address": "0x735720",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZN6domain4tool10trajectory4Core11resetEditorERKNSt3__17variantIJN6common9GenericIdINS_5scene5model11ModelObjectEEENS6_INS7_17Tool_inner_objectEEEEEE",
+        "size": 181
+      },
+      {
+        "address": "0x129c8c8",
+        "binding": "weak",
+        "kind": "object",
+        "name": "_ZTINSt3__120__shared_ptr_emplaceIN6domain4tool10trajectory4CoreENS_9allocatorIS4_EEEE",
+        "size": 24
+      },
+      {
+        "address": "0x734d30",
+        "binding": "global",
+        "kind": "function",
+        "name": "_ZNK6domain4tool10trajectory4Core16objectsToPreviewEv",
+        "size": 646
+      }
+    ],
+    "format": "elf",
+    "forwarded": 0,
+    "matching": 74,
+    "ordinal_only": 0,
+    "path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so",
+    "total": 21961
+  },
+  "subject": {
+    "kind": "elf",
+    "name": "libtools.so",
+    "sha256": "56ad7cd20ad902a658dffc9ab51bc8d55f46921474bf49abc6487d3ce0e99bea"
+  },
+  "summary": "21961 export(s)."
+}

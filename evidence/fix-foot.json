@@ -1,0 +1,270 @@
+{
+  "evidence_id": "ev_95690c8d3aaea05abbd029843f5fa4bb6a8f0b9f6d713317e697d4db57892f6a",
+  "subject": {
+    "name": "libtool_fix_foot.so",
+    "digest": {
+      "sha256": "f83ad70a68850e04fdc886bc40bd6bdc76e4d971faefa90d8c8dd406bc771f21"
+    },
+    "format": "elf",
+    "architecture": "x86_64",
+    "local_path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtool_fix_foot.so"
+  },
+  "provider": {
+    "id": "rea-workflow",
+    "name": "REA composed investigation workflow",
+    "version": "1"
+  },
+  "analysis_profile": {
+    "provider": {
+      "id": "rea-workflow",
+      "name": "REA composed investigation workflow",
+      "version": "1"
+    },
+    "parameters": {
+      "upstream_analysis_profile": {
+        "provider": {
+          "id": "ghidra",
+          "name": "Ghidra",
+          "version": "12.1.2"
+        },
+        "parameters": {
+          "target_kind": "executable",
+          "target_format": "elf",
+          "architecture": "x86_64",
+          "available_architectures": [
+            "x86_64"
+          ],
+          "import_mode": "ephemeral-source-immutable",
+          "annotation_policy": "atomic-function-entry-metadata-v1",
+          "load_image_observations": "source-mappings-entry-context-v2",
+          "function_body_evidence": "complete-inclusive-ranges-v1",
+          "function_references": "complete-body-and-entry-reference-manager-v2",
+          "location_resolution": "explicit-address-exact-entry-symbol-first-v3",
+          "instruction_flow_evidence": "decoded-return-pcode-v1",
+          "process_launch": "inspected-jvm-launch-support-v1",
+          "jump_table_evidence": "typed-case-default-blocks-v1",
+          "decompiler_jump_loads": true,
+          "loader": "auto-from-header",
+          "language_id": "auto-from-header",
+          "compiler_spec_id": "auto-default",
+          "analyzer_preset": "ghidra-default"
+        },
+        "digest": "c72c3afd0b066cd106ffb6301c45f08a1331e479789e04efc4743e0f8b33aaeb"
+      },
+      "workflow_revision": 2
+    },
+    "digest": "3cca6cc95ccf3960a818da2b8d3ce446873768fc79511ae49b675fdf485f78b2"
+  },
+  "predicate_type": "rea.analysis",
+  "operation": "binary_overview",
+  "parameters": {},
+  "raw_result": null,
+  "normalized_result": {
+    "document": "target-f83ad70a6885.so",
+    "segments": [
+      {
+        "name": "segment_0.1",
+        "start": "0x100000",
+        "end": "0x100238",
+        "length": 568
+      },
+      {
+        "name": ".note.gnu.build-id",
+        "start": "0x100238",
+        "end": "0x10025c",
+        "length": 36
+      },
+      {
+        "name": ".gnu.hash",
+        "start": "0x100260",
+        "end": "0x100524",
+        "length": 708
+      },
+      {
+        "name": ".dynsym",
+        "start": "0x100528",
+        "end": "0x101398",
+        "length": 3696
+      },
+      {
+        "name": ".dynstr",
+        "start": "0x101398",
+        "end": "0x103293",
+        "length": 7931
+      },
+      {
+        "name": ".gnu.version",
+        "start": "0x103294",
+        "end": "0x1033c8",
+        "length": 308
+      },
+      {
+        "name": ".gnu.version_r",
+        "start": "0x1033c8",
+        "end": "0x103468",
+        "length": 160
+      },
+      {
+        "name": ".rela.dyn",
+        "start": "0x103468",
+        "end": "0x103c60",
+        "length": 2040
+      },
+      {
+        "name": ".rela.plt",
+        "start": "0x103c60",
+        "end": "0x104380",
+        "length": 1824
+      },
+      {
+        "name": ".init",
+        "start": "0x105000",
+        "end": "0x10501b",
+        "length": 27
+      },
+      {
+        "name": ".plt",
+        "start": "0x105020",
+        "end": "0x1054f0",
+        "length": 1232
+      },
+      {
+        "name": ".plt.got",
+        "start": "0x1054f0",
+        "end": "0x1054f8",
+        "length": 8
+      },
+      {
+        "name": ".text",
+        "start": "0x105500",
+        "end": "0x114b2a",
+        "length": 63018
+      },
+      {
+        "name": ".fini",
+        "start": "0x114b2c",
+        "end": "0x114b39",
+        "length": 13
+      },
+      {
+        "name": ".rodata",
+        "start": "0x115000",
+        "end": "0x11ccfc",
+        "length": 31996
+      },
+      {
+        "name": ".eh_frame_hdr",
+        "start": "0x11ccfc",
+        "end": "0x11d338",
+        "length": 1596
+      },
+      {
+        "name": ".eh_frame",
+        "start": "0x11d338",
+        "end": "0x11f4d4",
+        "length": 8604
+      },
+      {
+        "name": ".gcc_except_table",
+        "start": "0x11f4d4",
+        "end": "0x11f5b8",
+        "length": 228
+      },
+      {
+        "name": ".init_array",
+        "start": "0x120448",
+        "end": "0x120498",
+        "length": 80
+      },
+      {
+        "name": ".fini_array",
+        "start": "0x120498",
+        "end": "0x1204a0",
+        "length": 8
+      },
+      {
+        "name": ".data.rel.ro",
+        "start": "0x1204a0",
+        "end": "0x120718",
+        "length": 632
+      },
+      {
+        "name": ".dynamic",
+        "start": "0x120718",
+        "end": "0x120f88",
+        "length": 2160
+      },
+      {
+        "name": ".got",
+        "start": "0x120f88",
+        "end": "0x120fe8",
+        "length": 96
+      },
+      {
+        "name": ".got.plt",
+        "start": "0x120fe8",
+        "end": "0x121260",
+        "length": 632
+      },
+      {
+        "name": ".data",
+        "start": "0x121260",
+        "end": "0x1212e0",
+        "length": 128
+      },
+      {
+        "name": ".qtversion",
+        "start": "0x1212e0",
+        "end": "0x1212f0",
+        "length": 16
+      },
+      {
+        "name": ".bss",
+        "start": "0x1212f0",
+        "end": "0x121348",
+        "length": 88
+      },
+      {
+        "name": "EXTERNAL",
+        "start": "0x122000",
+        "end": "0x1221f8",
+        "length": 504
+      },
+      {
+        "name": ".comment",
+        "start": ".comment:0x0",
+        "end": ".comment:0x4d",
+        "length": 77
+      },
+      {
+        "name": ".gnu_debuglink",
+        "start": ".gnu_debuglink:0x0",
+        "end": ".gnu_debuglink:0x20",
+        "length": 32
+      },
+      {
+        "name": ".shstrtab",
+        "start": ".shstrtab:0x0",
+        "end": ".shstrtab:0x11a",
+        "length": 282
+      },
+      {
+        "name": "_elfSectionHeaders",
+        "start": "_elfSectionHeaders:0x0",
+        "end": "_elfSectionHeaders:0x780",
+        "length": 1920
+      }
+    ],
+    "segment_count": 32,
+    "procedure_count": 398,
+    "string_count": 305
+  },
+  "confidence": "derived",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Derived by an REA composed workflow."
+  ],
+  "locations": [],
+  "evidence_links": []
+}

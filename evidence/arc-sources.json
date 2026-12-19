@@ -1,0 +1,86 @@
+{
+  "01_01": {
+    "sha": "305cc58cba2314e2686b7207ffb433946d7bbfd0a396ac8110df8f57b54f8481",
+    "frames": 678
+  },
+  "02_05": {
+    "sha": "19e935a336e06981c1680b79c7db7cd9b2c95ff404696f6742181b9e4da39057",
+    "frames": 454
+  },
+  "02_06": {
+    "sha": "8aa5a8a583aeb20f0e66d4985f04b93becfb9af7eac534b20e62934911bf68bc",
+    "frames": 549
+  },
+  "02_07": {
+    "sha": "40999e80d85823b2a10f0d1175065d86543d22cd115bad759d3c10ddf712c6de",
+    "frames": 553
+  },
+  "05_02": {
+    "sha": "e0ed825644ba91538e1931673e24e0b7095c6caffe03cd647bf2df7de6a5e5fc",
+    "frames": 271
+  },
+  "06_13": {
+    "sha": "84da9e6e6f3094984b65214a8c5aa5143402365779a09401fcb6d8aae93fa33d",
+    "frames": 1217
+  },
+  "13_10": {
+    "sha": "0cae88c2ae622232040f4ea7a8251ea9b2c02f4c9e0d88610f6f5e05368a838d",
+    "frames": 589
+  },
+  "13_17": {
+    "sha": "5eba9811c5031d661f013e7269233c21878a9b70be0a1a4bed49baaec0161634",
+    "frames": 1200
+  },
+  "13_20": {
+    "sha": "c8f11a62cba1d24b17a49e2a26f617a81e3a9a8c659dd97810c72f4131317609",
+    "frames": 1420
+  },
+  "13_26": {
+    "sha": "73ac49cfdb65ac0c85a4a931c2c408720ec7e125f2753a68d64e5f0322c3cab4",
+    "frames": 747
+  },
+  "13_29": {
+    "sha": "bdfcb61b78f4cc0c03c88f275de1e109fe94581a124dae604f1113dbb66691b7",
+    "frames": 1138
+  },
+  "14_01": {
+    "sha": "8eb8626892235ec66f815e7950cbba9e3d9a01a8556dd36c56a336fcab81952e",
+    "frames": 1389
+  },
+  "14_06": {
+    "sha": "e75bcdec4d6fdeac91571020d0b75d45cd4b2532113e699f465b5b297373ac05",
+    "frames": 1330
+  },
+  "14_07": {
+    "sha": "031d088d502663eb82dec1fde19599837b43675b078b64bd90cf7e9d2d2dafe5",
+    "frames": 545
+  },
+  "14_24": {
+    "sha": "91017c6f937735510f3460897bb660e85e4ef3891da89f7e0c654fc9c93f1278",
+    "frames": 916
+  },
+  "15_01": {
+    "sha": "f34bc2257df72cda1e5b68408ece524d5c12aa83d4694a648c3bdbfeb1e7daaa",
+    "frames": 1371
+  },
+  "15_06": {
+    "sha": "171b1c9dabe0d044f1da669f1e00c7aeac17493b4a3eda1f89ebc1bf8b4f07cc",
+    "frames": 891
+  },
+  "15_07": {
+    "sha": "e2ca5c7c2e21c2a0109ed4ab7c2c8627e0a7f1007345e8f13d915ceb73f83bc6",
+    "frames": 1365
+  },
+  "26_09": {
+    "sha": "9e37004de67649b0f00a2ca92703ffd67fd325f1d9acf3d34633c30ed2ceb578",
+    "frames": 176
+  },
+  "56_03": {
+    "sha": "6b8347ad311834d62a798f13c232459dc339aa71dc355caa87be783ae61be7a7",
+    "frames": 1545
+  },
+  "56_04": {
+    "sha": "673aa7bbc67d0a99d2f58f2d2a43167883dab15c2357ddedff56e6bbc3e0e121",
+    "frames": 1682
+  }
+}

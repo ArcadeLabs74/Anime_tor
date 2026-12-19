@@ -1,0 +1,222 @@
+{
+  "train_mt02_05": {
+    "frames": 464,
+    "trim": 10,
+    "rejected": {
+      "overlap": 149,
+      "pair": 4024
+    },
+    "pairs": 4124,
+    "sha256": "19e935a336e06981c1680b79c7db7cd9b2c95ff404696f6742181b9e4da39057",
+    "mapping": {
+      "hips": "Hips",
+      "CTRL_arm_ik_l": [
+        "LeftArm",
+        "LeftForeArm",
+        "LeftHand"
+      ],
+      "CTRL_arm_ik_r": [
+        "RightArm",
+        "RightForeArm",
+        "RightHand"
+      ],
+      "CTRL_leg_ik_l": [
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot"
+      ],
+      "CTRL_leg_ik_r": [
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot"
+      ]
+    },
+    "saved": 8248
+  },
+  "train_mt13_10": {
+    "frames": 599,
+    "trim": 10,
+    "rejected": {
+      "overlap": 350,
+      "pair": 2234
+    },
+    "pairs": 2962,
+    "sha256": "0cae88c2ae622232040f4ea7a8251ea9b2c02f4c9e0d88610f6f5e05368a838d",
+    "mapping": {
+      "hips": "Hips",
+      "CTRL_arm_ik_l": [
+        "LeftArm",
+        "LeftForeArm",
+        "LeftHand"
+      ],
+      "CTRL_arm_ik_r": [
+        "RightArm",
+        "RightForeArm",
+        "RightHand"
+      ],
+      "CTRL_leg_ik_l": [
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot"
+      ],
+      "CTRL_leg_ik_r": [
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot"
+      ]
+    },
+    "saved": 5924
+  },
+  "train_mt26_09": {
+    "frames": 186,
+    "trim": 10,
+    "rejected": {
+      "overlap": 126,
+      "bend": 13,
+      "pair": 344
+    },
+    "pairs": 552,
+    "sha256": "9e37004de67649b0f00a2ca92703ffd67fd325f1d9acf3d34633c30ed2ceb578",
+    "mapping": {
+      "hips": "Hips",
+      "CTRL_arm_ik_l": [
+        "LeftArm",
+        "LeftForeArm",
+        "LeftHand"
+      ],
+      "CTRL_arm_ik_r": [
+        "RightArm",
+        "RightForeArm",
+        "RightHand"
+      ],
+      "CTRL_leg_ik_l": [
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot"
+      ],
+      "CTRL_leg_ik_r": [
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot"
+      ]
+    },
+    "saved": 1104
+  },
+  "train_mt01_01": {
+    "frames": 688,
+    "trim": 10,
+    "rejected": {
+      "overlap": 101,
+      "pair": 10550
+    },
+    "pairs": 6910,
+    "sha256": "305cc58cba2314e2686b7207ffb433946d7bbfd0a396ac8110df8f57b54f8481",
+    "mapping": {
+      "hips": "Hips",
+      "CTRL_arm_ik_l": [
+        "LeftArm",
+        "LeftForeArm",
+        "LeftHand"
+      ],
+      "CTRL_arm_ik_r": [
+        "RightArm",
+        "RightForeArm",
+        "RightHand"
+      ],
+      "CTRL_leg_ik_l": [
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot"
+      ],
+      "CTRL_leg_ik_r": [
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot"
+      ]
+    },
+    "saved": 13820
+  },
+  "test_mt15_06": {
+    "frames": 901,
+    "trim": 10,
+    "rejected": {
+      "overlap": 96,
+      "pair": 10926
+    },
+    "pairs": 13514,
+    "sha256": "171b1c9dabe0d044f1da669f1e00c7aeac17493b4a3eda1f89ebc1bf8b4f07cc",
+    "mapping": {
+      "hips": "Hips",
+      "CTRL_arm_ik_l": [
+        "LeftArm",
+        "LeftForeArm",
+        "LeftHand"
+      ],
+      "CTRL_arm_ik_r": [
+        "RightArm",
+        "RightForeArm",
+        "RightHand"
+      ],
+      "CTRL_leg_ik_l": [
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot"
+      ],
+      "CTRL_leg_ik_r": [
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot"
+      ]
+    },
+    "saved": 13514
+  },
+  "test_mt15_07": {
+    "frames": 1375,
+    "trim": 10,
+    "rejected": {
+      "overlap": 261,
+      "pair": 17484
+    },
+    "pairs": 16564,
+    "sha256": "e2ca5c7c2e21c2a0109ed4ab7c2c8627e0a7f1007345e8f13d915ceb73f83bc6",
+    "mapping": {
+      "hips": "Hips",
+      "CTRL_arm_ik_l": [
+        "LeftArm",
+        "LeftForeArm",
+        "LeftHand"
+      ],
+      "CTRL_arm_ik_r": [
+        "RightArm",
+        "RightForeArm",
+        "RightHand"
+      ],
+      "CTRL_leg_ik_l": [
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot"
+      ],
+      "CTRL_leg_ik_r": [
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot"
+      ]
+    },
+    "saved": 16564
+  },
+  "test_Vault": {
+    "frames": 21,
+    "trim": 0,
+    "rejected": {
+      "overlap": 15,
+      "bend": 2,
+      "unreachable": 3
+    },
+    "pairs": 0
+  },
+  "train_solver": {
+    "attempts": 512,
+    "pairs": 511,
+    "saved": 1022
+  }
+}
