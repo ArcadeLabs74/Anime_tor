@@ -1,6 +1,6 @@
 # Motion Tools 0.11.1 · Local training and motion transfer
 
-Install [the Blender extension](../motion_tools-0.18.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Training](../Zero-Point-Training.blend) and pause at frame 13. In the Action Editor compare **Compare | Geometry**, **Compare | Learned** and **Compare | Expanded CMU**. All three reach the same left wrist target. **Compare | Stance** is the source.
+Install [the Blender extension](../motion_tools-0.19.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Training](../Zero-Point-Training.blend) and pause at frame 13. In the Action Editor compare **Compare | Geometry**, **Compare | Learned** and **Compare | Expanded CMU**. All three reach the same left wrist target. **Compare | Stance** is the source.
 
 ![Expanded reach controls and local recording](training.png)
 
@@ -70,7 +70,7 @@ The [pipeline](../tests/train_pipeline.py) produces examples.npz, sources.json a
 
 ```bash
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.18.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
 blender -b --factory-startup -Y Zero-Point-Terrain.blend --python-exit-code 1 -P tests/vault_benchmark.py -- --expanded
 blender -b --factory-startup -Y Zero-Point-Terrain.blend --python-exit-code 1 -P tests/training_package.py -- clips/26_09.bvh
 blender -b --factory-startup -Y Zero-Point-Training.blend --python-exit-code 1 -P tests/expanded_package.py

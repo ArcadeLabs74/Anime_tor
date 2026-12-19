@@ -5,7 +5,7 @@ from zipfile import ZipFile
 import math,sys,json,bpy,numpy as np
 root=Path(__file__).resolve().parents[1]
 tmp=TemporaryDirectory()
-with ZipFile(root/'motion_tools-0.18.0.zip') as z:
+with ZipFile(root/'motion_tools-0.19.0.zip') as z:
     z.extractall(Path(tmp.name)/'motion_tools')
 sys.path.insert(0,tmp.name)
 import motion_tools as addon

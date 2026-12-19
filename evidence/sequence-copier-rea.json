@@ -1,0 +1,86 @@
+{
+  "evidence_id": "ev_d005ecaf10f1b52775518e604bf9b340e37d3cc97a457a372ec2d44f815940d2",
+  "subject": {
+    "name": "libtool_copiers.so",
+    "digest": {
+      "sha256": "c1f2c480de1599bdbdf7108a8e2adb76a36a804a04c5155fe333177e52b6ee0c"
+    },
+    "format": "elf",
+    "architecture": "x86_64",
+    "local_path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtool_copiers.so"
+  },
+  "provider": {
+    "id": "rea-workflow",
+    "name": "REA composed investigation workflow",
+    "version": "1"
+  },
+  "analysis_profile": {
+    "provider": {
+      "id": "rea-workflow",
+      "name": "REA composed investigation workflow",
+      "version": "1"
+    },
+    "parameters": {
+      "upstream_analysis_profile": {
+        "provider": {
+          "id": "ghidra",
+          "name": "Ghidra",
+          "version": "12.1.2"
+        },
+        "parameters": {
+          "target_kind": "executable",
+          "target_format": "elf",
+          "architecture": "x86_64",
+          "available_architectures": [
+            "x86_64"
+          ],
+          "import_mode": "ephemeral-source-immutable",
+          "annotation_policy": "atomic-function-entry-metadata-v1",
+          "load_image_observations": "source-mappings-entry-context-v2",
+          "function_body_evidence": "complete-inclusive-ranges-v1",
+          "function_references": "complete-body-and-entry-reference-manager-v2",
+          "location_resolution": "explicit-address-exact-entry-symbol-first-v3",
+          "instruction_flow_evidence": "decoded-return-pcode-v1",
+          "process_launch": "inspected-jvm-launch-support-v1",
+          "jump_table_evidence": "typed-case-default-blocks-v1",
+          "decompiler_jump_loads": true,
+          "loader": "auto-from-header",
+          "language_id": "auto-from-header",
+          "compiler_spec_id": "auto-default",
+          "analyzer_preset": "ghidra-default"
+        },
+        "digest": "c72c3afd0b066cd106ffb6301c45f08a1331e479789e04efc4743e0f8b33aaeb"
+      }
+    },
+    "digest": "bf42dedd6dfbd5db73ffc65dbdedfb30e76e4bccd8a4b60726c8176c705665ea"
+  },
+  "predicate_type": "rea.analysis",
+  "operation": "trace_feature",
+  "parameters": {
+    "query": "Copier",
+    "case_sensitive": false
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "query": "Copier",
+    "search_mode": "literal",
+    "matches": [
+      {
+        "type": "string",
+        "address": "0x10171a",
+        "value": "libtool_copiers.so"
+      }
+    ],
+    "references": [],
+    "truncated": false,
+    "residual_unknowns": []
+  },
+  "confidence": "derived",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [
+    "Derived by an REA composed workflow."
+  ],
+  "locations": [],
+  "evidence_links": []
+}

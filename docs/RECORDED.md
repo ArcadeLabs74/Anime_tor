@@ -1,6 +1,6 @@
 # Recorded motion · 0.17.0
 
-In Blender 5.2 choose Preferences → Add-ons → Install from Disk and select [the extension](../motion_tools-0.18.0.zip). Both example options are off by default. The saved step demo enables recorded inbetweens.
+In Blender 5.2 choose Preferences → Add-ons → Install from Disk and select [the extension](../motion_tools-0.19.0.zip). Both example options are off by default. The saved step demo enables recorded inbetweens.
 
 ## Try the controls
 
@@ -42,7 +42,7 @@ export ALSOFT_DRIVERS=null
 blender -b --factory-startup -Y --python-exit-code 1 -P motion-library/build.py
 blender -b --factory-startup -Y Zero-Point-CMU-Library-017.blend --python-exit-code 1 -P motion-library/examples.py
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.18.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
 bash motion-library/verify.sh
 blender -b --factory-startup -Y Zero-Point-CMU-Library-017.blend --python-exit-code 1 -P motion-library/measure.py
 blender -b --factory-startup -Y --python-exit-code 1 -P tests/recorded_package.py

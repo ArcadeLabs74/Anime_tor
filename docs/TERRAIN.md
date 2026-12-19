@@ -3,7 +3,7 @@
 The legacy walk has fixed knee poles and sideways wrists. Open the [repaired walk](../Zero-Point-Locomotion.blend) or apply [Locomotion](LOCOMOTION.md) after fitting the feet.
 
 
-Install [the extension](../motion_tools-0.18.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Terrain](../Zero-Point-Terrain.blend). The file contains a new walk on the 79-bone Zero Point rig, two 0.055 BU steps and a 10% incline. BU means Blender units.
+Install [the extension](../motion_tools-0.19.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Terrain](../Zero-Point-Terrain.blend). The file contains a new walk on the 79-bone Zero Point rig, two 0.055 BU steps and a 10% incline. BU means Blender units.
 
 ![Zero Point moving up the stairs](terrain.png)
 
@@ -45,7 +45,7 @@ Run from the extracted kit. The final two optional commands regenerate the demo 
 
 ```bash
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.18.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
 blender -b --factory-startup -Y Zero-Point-Terrain.blend --python-exit-code 1 -P tests/terrain_package.py
 blender -b --factory-startup -Y Zero-Point-Balance.blend --python-exit-code 1 -P tests/balance_package.py
 blender -b --factory-startup -Y Zero-Point-Terrain.blend --python-exit-code 1 -P tests/proposal_package.py

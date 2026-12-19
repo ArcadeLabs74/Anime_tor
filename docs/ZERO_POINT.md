@@ -1,6 +1,6 @@
 # Zero Point · Ghost poses in Motion Tools 0.6.0
 
-[Installable extension](../motion_tools-0.18.0.zip) · [Review file](../Zero-Point-Review.blend) · [Source](../motion_tools/ghost.py)
+[Installable extension](../motion_tools-0.19.0.zip) · [Review file](../Zero-Point-Review.blend) · [Source](../motion_tools/ghost.py)
 
 ![Past, present and future in the Vault action](zero-point.png)
 

@@ -4,3 +4,6 @@ __pycache__/
 .env
 .env.*
 .DS_Store
+.venv-autopose/
+overnight-runs/
+training-data/overnight/

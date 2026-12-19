@@ -1,0 +1,36 @@
+Success parsing TOML in "/home/gopik/Projects/Animations Expert/reach-candidate/motion_tools-0.19.1.zip"
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-22 17:10:25)
+
+00:01.100  blend            | Read blend: "/home/gopik/Projects/Animations Expert/Zero-Point-Coordinated.blend"
+00:01.558  image.write      | ERROR OpenImageIO write failed: Could not open file "/home/gopik/.cache/thumbnails/large/blender_23_795f1e59ef5b115142f83891cebec711.png.png"
+Info: Keyed Compare | Stance | Auto Pose · Learned · NumPy · pose match 100%
+Info: Saved as "Zero-Point-Bridge.blend"
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-22 17:10:25)
+
+Blender quit
+
+00:00.924  blend            | Read blend: "/home/gopik/Projects/Animations Expert/reach-candidate/Zero-Point-Bridge.blend"
+Median ms 3.4438980001141317 max pin error 5.112394971327093e-05 max joint step 0.005254290008212913
+Info: Keyed Compare | Stance | Auto Pose · Learned · NumPy · pose match 100%
+PASS coordinated torso, pole controls, pinning, fallback, repeatability and saved action
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-22 17:10:25)
+
+Blender quit
+
+00:00.781  blend            | Read blend: "/home/gopik/Projects/Animations Expert/Zero-Point-Terrain.blend"
+Peak sole drift 1.6300801104376536e-06
+PASS planted feet, both hands
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-22 17:10:25)
+
+Blender quit
+
+00:01.034  blend            | Read blend: "/home/gopik/Projects/Animations Expert/Zero-Point-Terrain.blend"
+Modes {'geometric': 234, 'suggested': 366, 'fallback: Bend limit exceeded': 28, 'fallback: Outside reference poses': 74}
+Vault total 234 comparable 234 failures [0, 0, 0]
+Mean COG error BU 0.079939 0.08164 0.08516
+Full mix closer 86
+PASS Vault benchmark
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-22 17:10:25)
+
+Blender quit
+

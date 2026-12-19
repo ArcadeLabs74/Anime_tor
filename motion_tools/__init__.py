@@ -1,5 +1,5 @@
 import bpy
-from . import contacts, trajectory, character, ghost, posing, physics, dynamics, terrain, training, between, advanced, locomotion, natural, library
+from . import contacts, trajectory, character, ghost, posing, physics, dynamics, terrain, training, between, advanced, locomotion, natural, library, sequence, blending
 from .lock import MOTION_OT_lock
 
 
@@ -123,6 +123,8 @@ def register():
     advanced.register()
     locomotion.register()
     natural.register()
+    sequence.register()
+    blending.register()
     bpy.utils.register_class(library.MT_OT_take)
     bpy.utils.register_class(library.MT_PT_library)
     for cls in character.classes:
@@ -146,6 +148,8 @@ def unregister():
     trajectory.unregister()
     bpy.utils.unregister_class(library.MT_PT_library)
     bpy.utils.unregister_class(library.MT_OT_take)
+    blending.unregister()
+    sequence.unregister()
     natural.unregister()
     locomotion.unregister()
     advanced.unregister()

@@ -1,6 +1,6 @@
 # Coordinated hand reach · 0.11.2
 
-[Install the extension](../motion_tools-0.18.0.zip) from Preferences → Add-ons → Install from Disk. Open [the Zero Point comparison](../Zero-Point-Coordinated.blend). This file already has coordinated reach enabled. New scenes start with geometry.
+[Install the extension](../motion_tools-0.19.0.zip) from Preferences → Add-ons → Install from Disk. Open [the Zero Point comparison](../Zero-Point-Coordinated.blend). This file already has coordinated reach enabled. New scenes start with geometry.
 
 ## Compare the same reach
 
@@ -48,7 +48,7 @@ Run these commands from the extracted kit. The first command retrains from the s
 
 ```bash
 uv run --no-project --with numpy==2.5.3 --with onnx==1.24.0 --with onnxruntime==1.32.0 python tests/train_body.py training-data/body-pairs.npz body-candidate
-blender -b --factory-startup --command extension validate motion_tools-0.18.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
 blender -b --factory-startup -Y Zero-Point-Coordinated.blend --python-exit-code 1 -P tests/body_package.py
 blender -b --factory-startup -Y Zero-Point-Terrain.blend --python-exit-code 1 -P tests/body_stance.py
 blender -b --factory-startup -Y Zero-Point-Terrain.blend --python-exit-code 1 -P tests/vault_benchmark.py -- --body

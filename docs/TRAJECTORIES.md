@@ -8,7 +8,7 @@ A trajectory shows where a point travels over time. Close dots indicate slower m
 
 ## Compare the sliding step in about a minute
 
-1. Install [the extension ZIP](../motion_tools-0.18.0.zip) using Blender Preferences → Add-ons → menu → Install from Disk. Enable Motion Tools. If replacing an older version, restart Blender before testing.
+1. Install [the extension ZIP](../motion_tools-0.19.0.zip) using Blender Preferences → Add-ons → menu → Install from Disk. Enable Motion Tools. If replacing an older version, restart Blender before testing.
 2. Open [Footwork.blend](../Footwork.blend). The shoe has one selected control called Foot IK. Stop playback. In the 3D View press **N**, select **Motion Tools**, and open **Motion Trajectory**.
 3. Choose **Head and tail**, leave **Custom range** off, then click **Show Path**. For the screenshot above, set **Marker spacing** to 6. Choose **Pin as Reference** before editing. Amber may be hidden where the paths coincide.
 4. In **Foot Contact**, choose **Find Foot Contacts**. Keep the heel at frames 8–24 and toe at 36–52 checked. Leave key protection off and choose **Lock Selected Plants on Copy**.

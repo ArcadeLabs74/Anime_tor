@@ -6,7 +6,7 @@ import sys
 import bpy
 root = Path(__file__).resolve().parents[1]
 with TemporaryDirectory() as folder:
-    with ZipFile(root/'motion_tools-0.18.0.zip') as package:
+    with ZipFile(root/'motion_tools-0.19.0.zip') as package:
         package.extractall(Path(folder)/'motion_tools')
     sys.path.insert(0,folder)
     import motion_tools

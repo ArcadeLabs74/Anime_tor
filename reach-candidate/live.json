@@ -1,0 +1,394 @@
+{
+  "training_seconds": 1.448,
+  "live_train": 1014,
+  "live_test": 189,
+  "cmu_train": 155332,
+  "seed": 61219,
+  "live_metrics": {
+    "shipped": {
+      "cog": 0.035710979253053665,
+      "torso": 0.04124096408486366,
+      "shoulder": 0.10629270225763321,
+      "swivel": 0.0894903689622879
+    },
+    "candidate": {
+      "cog": 0.025632625445723534,
+      "torso": 0.03145447000861168,
+      "shoulder": 0.05509842932224274,
+      "swivel": 0.054833993315696716
+    }
+  },
+  "batches": [
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 2.435085403522366e-05,
+      "seconds": 3.142,
+      "seed": 61220,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 0.00012829571526451236,
+      "seconds": 3.282,
+      "seed": 61221,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 1.4685168626496634e-05,
+      "seconds": 2.723,
+      "seed": 61222,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 3.501806317867642e-05,
+      "seconds": 2.677,
+      "seed": 61223,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 2.2301014762088174e-05,
+      "seconds": 2.733,
+      "seed": 61224,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 0.00012475831917233677,
+      "seconds": 2.893,
+      "seed": 61225,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 1.964827860941902e-05,
+      "seconds": 3.15,
+      "seed": 61226,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 5.1302357272061807e-05,
+      "seconds": 2.985,
+      "seed": 61227,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 0.00016132740648006012,
+      "seconds": 2.649,
+      "seed": 61228,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "range": 1
+      },
+      "max_pin_drift": 0.00015744651446928523,
+      "seconds": 2.746,
+      "seed": 61229,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 0.000179683770843675,
+      "seconds": 2.819,
+      "seed": 61230,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 0.00024203222074781124,
+      "seconds": 3.092,
+      "seed": 61231,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 3.6755843682348345e-05,
+      "seconds": 3.038,
+      "seed": 61232,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 0.00028372659113929673,
+      "seconds": 3.911,
+      "seed": 61233,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 2.3205616420029782e-05,
+      "seconds": 2.854,
+      "seed": 61234,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 6.127059384663055e-05,
+      "seconds": 2.802,
+      "seed": 61235,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 6.970365126790738e-05,
+      "seconds": 2.662,
+      "seed": 61236,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 6.148110378603092e-05,
+      "seconds": 3.082,
+      "seed": 61237,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 2.0100429424849267e-05,
+      "seconds": 2.788,
+      "seed": 61238,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 3.38168800797894e-05,
+      "seconds": 2.891,
+      "seed": 61239,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 9.795987366240219e-05,
+      "seconds": 2.828,
+      "seed": 61240,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 0.0002518595865879904,
+      "seconds": 2.62,
+      "seed": 61241,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 4.691710626710721e-05,
+      "seconds": 2.605,
+      "seed": 61242,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 3.107784829837411e-05,
+      "seconds": 2.65,
+      "seed": 61243,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 6.243044658613652e-05,
+      "seconds": 2.922,
+      "seed": 61244,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 0.00019183969785745644,
+      "seconds": 2.62,
+      "seed": 61245,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 1.1493300633884777e-05,
+      "seconds": 3.092,
+      "seed": 61246,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 1.979967912350418e-05,
+      "seconds": 3.288,
+      "seed": 61247,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 5.481763122952059e-05,
+      "seconds": 2.742,
+      "seed": 61248,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 0.0003771888760944762,
+      "seconds": 3.215,
+      "seed": 61249,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 0.00013086777913544155,
+      "seconds": 3.118,
+      "seed": 61250,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 2.862500064700098e-05,
+      "seconds": 3.751,
+      "seed": 61251,
+      "split": "train"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 0.0002630042892476451,
+      "seconds": 3.867,
+      "seed": 61252,
+      "split": "test"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 0.0004988828355308771,
+      "seconds": 3.542,
+      "seed": 61253,
+      "split": "test"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 0.0002067799228816831,
+      "seconds": 3.617,
+      "seed": 61254,
+      "split": "test"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 3.33258209389659e-05,
+      "seconds": 3.572,
+      "seed": 61255,
+      "split": "test"
+    },
+    {
+      "attempted": 32,
+      "accepted": 32,
+      "rejected": {},
+      "max_pin_drift": 7.514787139206784e-05,
+      "seconds": 3.799,
+      "seed": 61256,
+      "split": "test"
+    },
+    {
+      "attempted": 32,
+      "accepted": 31,
+      "rejected": {
+        "large turn": 1
+      },
+      "max_pin_drift": 3.051709595252531e-05,
+      "seconds": 3.741,
+      "seed": 61257,
+      "split": "test"
+    }
+  ],
+  "cascadeur_version": "2026.3.2",
+  "rig": "UE5_Manny.casc",
+  "live_seconds": 143.004
+}

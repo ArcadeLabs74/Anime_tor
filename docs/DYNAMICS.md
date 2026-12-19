@@ -1,6 +1,6 @@
 # Zero Point · Balance and collisions
 
-Install [Motion Tools 0.9.0](../motion_tools-0.18.0.zip) through Blender Preferences → Add-ons → Install from Disk. Open [Zero-Point-Balance.blend](../Zero-Point-Balance.blend). Select the Zero Point armature, press **N** in the 3D View and open **Motion Tools → Balance and Collisions**. The tools use the Zero Point control names and full IK. The practice mannequin uses a different rig.
+Install [Motion Tools 0.9.0](../motion_tools-0.19.0.zip) through Blender Preferences → Add-ons → Install from Disk. Open [Zero-Point-Balance.blend](../Zero-Point-Balance.blend). Select the Zero Point armature, press **N** in the 3D View and open **Motion Tools → Balance and Collisions**. The tools use the Zero Point control names and full IK. The practice mannequin uses a different rig.
 
 ## Compare the three saved actions
 
@@ -54,7 +54,7 @@ Run from the extracted kit directory. The demo builder replaces the generated ba
 
 ```bash
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.18.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
 blender -b --factory-startup -Y Zero-Point-Jump.blend --python-exit-code 1 -P tests/balance_demo.py
 blender -b --factory-startup -Y Zero-Point-Balance.blend --python-exit-code 1 -P tests/balance_package.py
 blender --factory-startup -Y -p 50 50 1400 940 "$PWD/Zero-Point-Balance.blend" -P "$PWD/tests/balance_view.py"

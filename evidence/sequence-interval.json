@@ -1,0 +1,147 @@
+{
+    "authority": "original-files",
+    "carries_target_content": true,
+    "confidence": "observed",
+    "coverage": {
+        "examined": 14,
+        "status": "complete",
+        "total": 14
+    },
+    "environment": {
+        "clean_room": false,
+        "engine": "builtin",
+        "engine_version": "0.7.0",
+        "host": "linux-x86_64"
+    },
+    "id": "ev_e695df866a2f61b5d715a480d481de11228ef50660289a7d4ba0566c1c1ff9d7",
+    "limitations": [],
+    "links": [],
+    "locations": [
+        {
+            "kind": "path",
+            "value": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so"
+        }
+    ],
+    "operation": "native_offered_symbols_list",
+    "params": {
+        "contains": "25AnimationWithLayersCopier",
+        "limit": 50,
+        "offset": 0,
+        "path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so"
+    },
+    "result": {
+        "details": {},
+        "exports": [
+            {
+                "address": "0xd3c3f0",
+                "binding": "weak",
+                "kind": "function",
+                "name": "_ZN9presenter25AnimationWithLayersCopierD0Ev",
+                "size": 49
+            },
+            {
+                "address": "0xd3b720",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN9presenter25AnimationWithLayersCopierC1EPN9cascadeur12SceneManagerEPNS_15SettingsManagerE",
+                "size": 256
+            },
+            {
+                "address": "0xd3b860",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN9presenter25AnimationWithLayersCopier7actionsEv",
+                "size": 873
+            },
+            {
+                "address": "0xd3c3c0",
+                "binding": "weak",
+                "kind": "function",
+                "name": "_ZN9presenter25AnimationWithLayersCopierD2Ev",
+                "size": 36
+            },
+            {
+                "address": "0xd3bed0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN9presenter25AnimationWithLayersCopier13pasteIntervalEPN9cascadeur5SceneE",
+                "size": 731
+            },
+            {
+                "address": "0xd4a630",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool25AnimationWithLayersCopier5pasteERNS_7utility9SceneInfoERKNS2_15GeneralSettingsERKNSt3__16vectorINS8_7variantIJN6common9GenericIdINS_5scene5model11ModelObjectEEENSC_INSD_17Tool_inner_objectEEEEEENS8_9allocatorISJ_EEEE",
+                "size": 2582
+            },
+            {
+                "address": "0xd4a570",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool25AnimationWithLayersCopier4copyERKNS_7utility9SceneInfoERKNS2_15GeneralSettingsERKNSt3__16vectorINS9_7variantIJN6common9GenericIdINS_5scene5model11ModelObjectEEENSD_INSE_17Tool_inner_objectEEEEEENS9_9allocatorISK_EEEE",
+                "size": 191
+            },
+            {
+                "address": "0x12e0d78",
+                "binding": "global",
+                "kind": "object",
+                "name": "_ZTIN9presenter25AnimationWithLayersCopierE",
+                "size": 24
+            },
+            {
+                "address": "0x1092ca2",
+                "binding": "global",
+                "kind": "object",
+                "name": "_ZTSN9presenter25AnimationWithLayersCopierE",
+                "size": 40
+            },
+            {
+                "address": "0xd4b050",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool25AnimationWithLayersCopier11removeSceneEv",
+                "size": 12
+            },
+            {
+                "address": "0xd3bbd0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN9presenter25AnimationWithLayersCopier12copyIntervalEPN9cascadeur5SceneE",
+                "size": 548
+            },
+            {
+                "address": "0xd3b720",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN9presenter25AnimationWithLayersCopierC2EPN9cascadeur12SceneManagerEPNS_15SettingsManagerE",
+                "size": 256
+            },
+            {
+                "address": "0xd3b820",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN9presenter25AnimationWithLayersCopier4nameEv",
+                "size": 63
+            },
+            {
+                "address": "0x12e0cb0",
+                "binding": "global",
+                "kind": "object",
+                "name": "_ZTVN9presenter25AnimationWithLayersCopierE",
+                "size": 200
+            }
+        ],
+        "format": "elf",
+        "forwarded": 0,
+        "matching": 14,
+        "ordinal_only": 0,
+        "path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so",
+        "total": 21961
+    },
+    "subject": {
+        "kind": "elf",
+        "name": "libtools.so",
+        "sha256": "56ad7cd20ad902a658dffc9ab51bc8d55f46921474bf49abc6487d3ce0e99bea"
+    },
+    "summary": "21961 export(s)."
+}

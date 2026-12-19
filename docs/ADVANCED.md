@@ -2,7 +2,7 @@
 
 For 0.14.0 see [terrain and adaptive response](RAMP.md). The saved flat demo and results below describe 0.13.0. Regenerating the demo uses the current solver.
 
-[Extension](../motion_tools-0.18.0.zip) · [Double jump](../Zero-Point-Auto-Physics.blend) · [Half-speed comparison](jump-comparison.mp4)
+[Extension](../motion_tools-0.19.0.zip) · [Double jump](../Zero-Point-Auto-Physics.blend) · [Half-speed comparison](jump-comparison.mp4)
 
 ## Try the two jumps
 
@@ -49,7 +49,7 @@ Run from the project root. The first command regenerates and replaces the demo. 
 export ALSOFT_DRIVERS=null
 blender -b --factory-startup -Y Zero-Point-Jump.blend --python-exit-code 1 -P tests/advanced_demo.py
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.18.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
 blender -b --factory-startup -Y Zero-Point-Auto-Physics.blend --python-exit-code 1 -P tests/advanced_package.py
 mkdir -p /tmp/mt13view
 blender --factory-startup -Y -p 50 50 1400 940 "$PWD/Zero-Point-Auto-Physics.blend" -P "$PWD/tests/advanced_view.py" -- /tmp/mt13view

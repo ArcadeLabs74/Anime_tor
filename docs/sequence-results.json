@@ -1,0 +1,89 @@
+{
+  "fps": 30,
+  "frames": 191,
+  "markers": {
+    "Walk": 1,
+    "Run": 74,
+    "Jump": 121,
+    "Land": 151,
+    "Stop": 174
+  },
+  "jump_air_frames": [
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150
+  ],
+  "root_travel_BU": 4.5322266,
+  "min_sole_z_BU": -0.0002568678464740515,
+  "max_contact_half_step_BU": 0.00035953522006430187,
+  "stress": [
+    {
+      "recipe": "Walk Walk Run Run Walk Stop Walk",
+      "transition": 6,
+      "frames": 369,
+      "max_contact_step_BU": 2.4795801155691317e-05
+    },
+    {
+      "recipe": "Jump Jump Run Jump Stop Run Stop Jump",
+      "transition": 6,
+      "frames": 307,
+      "max_contact_step_BU": 3.433228832565832e-05
+    },
+    {
+      "recipe": "Walk Jump Walk Stop Stop",
+      "transition": 6,
+      "frames": 205,
+      "max_contact_step_BU": 2.336503975852855e-05
+    },
+    {
+      "recipe": "Walk Walk Run Run Walk Stop Walk",
+      "transition": 9,
+      "frames": 387,
+      "max_contact_step_BU": 2.4318768113157487e-05
+    },
+    {
+      "recipe": "Jump Jump Run Jump Stop Run Stop Jump",
+      "transition": 9,
+      "frames": 328,
+      "max_contact_step_BU": 2.3842025547630332e-05
+    },
+    {
+      "recipe": "Walk Jump Walk Stop Stop",
+      "transition": 9,
+      "frames": 217,
+      "max_contact_step_BU": 2.0504019461387463e-05
+    },
+    {
+      "recipe": "Walk Walk Run Run Walk Stop Walk",
+      "transition": 15,
+      "frames": 423,
+      "max_contact_step_BU": 2.4318768113157487e-05
+    },
+    {
+      "recipe": "Jump Jump Run Jump Stop Run Stop Jump",
+      "transition": 15,
+      "frames": 370,
+      "max_contact_step_BU": 2.3842025547630332e-05
+    },
+    {
+      "recipe": "Walk Jump Walk Stop Stop",
+      "transition": 15,
+      "frames": 241,
+      "max_contact_step_BU": 1.8253630519011517e-05
+    }
+  ]
+}

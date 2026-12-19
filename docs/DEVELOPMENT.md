@@ -1,5 +1,9 @@
 # Motion Tools · implementation and verification
 
+## 0.19.0 · Motion Sequence
+
+[Guide and reproduction](SEQUENCE.md) · [Measured results](sequence-results.json) · [REA comparison plan](../evidence/SEQUENCE.md)
+
 ## 0.18.0 · Coordinated motion
 
 [Guide, tests and reproduction](RHYTHM.md) · [Measured results](rhythm-results.json)
@@ -95,7 +99,7 @@ From the project root in Bash, with Blender on PATH and the practice scene prese
 ```bash
 set -e
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.18.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
 for test in smoke contact ik plants trajectory package full_package
 do
     blender -b --factory-startup --python-exit-code 1 -P "tests/$test.py"

@@ -1,8 +1,16 @@
 # Motion Tools for Blender 5.2
 
+## Motion Tools 0.19.0 · Motion Sequence
+
+[Play the preview](docs/sequence.mp4) · [Open the Blender demo](Zero-Point-Sequence.blend) · [Install Motion Tools](motion_tools-0.19.0.zip)
+
+Walk → Run → Jump → Land → Stop in one editable action. Press Space in the demo. To change the order, select Zero Point and open **N → Motion Tools → Motion Sequence**. Choose up to eight motions and click **Build Sequence on New Action**. Jump includes landing. Use the original rig at 30 fps on level ground.
+
+[Controls and results](docs/SEQUENCE.md) · [Cascadeur reference investigation](evidence/SEQUENCE.md)
+
 ## Motion Tools 0.18.0 · Coordinated motion
 
-Install [Motion Tools](motion_tools-0.18.0.zip) from disk in Blender 5.2. Open a scene, select the Zero Point rig and press Space. The results are editable actions. For a new pass use **N → Motion Tools → Natural Motion → Coordinate full body** on the original action.
+Install [Motion Tools](motion_tools-0.19.0.zip) from disk in Blender 5.2. Open a scene, select the Zero Point rig and press Space. The results are editable actions. For a new pass use **N → Motion Tools → Natural Motion → Coordinate full body** on the original action.
 
 | Demo | Three-angle comparison |
 |---|---|
@@ -14,25 +22,25 @@ Install [Motion Tools](motion_tools-0.18.0.zip) from disk in Blender 5.2. Open a
 
 ## Motion Tools 0.17.0 · Recorded motion
 
-[Install the extension](motion_tools-0.18.0.zip) and open the [step demo](Zero-Point-Recorded.blend). Press Space to play. In the [updated motion library](Zero-Point-CMU-Library-017.blend), select the armature and use **N → Motion Tools → Motion Library** to switch takes. [Compare the step](docs/recorded-comparison.mp4) · [Try Auto Pose and inbetweens](docs/RECORDED.md)
+[Install the extension](motion_tools-0.19.0.zip) and open the [step demo](Zero-Point-Recorded.blend). Press Space to play. In the [updated motion library](Zero-Point-CMU-Library-017.blend), select the armature and use **N → Motion Tools → Motion Library** to switch takes. [Compare the step](docs/recorded-comparison.mp4) · [Try Auto Pose and inbetweens](docs/RECORDED.md)
 
 [Implementation tasks](TASKS.md) · [655 action checks](ACTIONS.md) · [Inventory](coverage.csv)
 
 ## Motion Tools 0.16.1 · CMU motion library
 
-[Install the extension](motion_tools-0.18.0.zip) and open [Zero Point CMU Library](Zero-Point-CMU-Library.blend). With the armature selected choose **N → Motion Tools → Motion Library**. [Preview walk and run](motion-library/preview.mp4) · [Guide and limitations](motion-library/README.md)
+[Install the extension](motion_tools-0.19.0.zip) and open [Zero Point CMU Library](Zero-Point-CMU-Library.blend). With the armature selected choose **N → Motion Tools → Motion Library**. [Preview walk and run](motion-library/preview.mp4) · [Guide and limitations](motion-library/README.md)
 
 ## Motion Tools 0.15.0 · Locomotion
 
 Open the [corrected step walk](Zero-Point-Locomotion.blend) or [flat run](Zero-Point-Run.blend) and press Space. The walk opens on **Walk | Locomotion**. The previous **Walk | Grounded** action is retained for comparison and has backward knees.
 
-[Installable extension](motion_tools-0.18.0.zip) · [Walk comparison](docs/gait-comparison.mp4) · [Locomotion and continuous posing guide](docs/LOCOMOTION.md)
+[Installable extension](motion_tools-0.19.0.zip) · [Walk comparison](docs/gait-comparison.mp4) · [Locomotion and continuous posing guide](docs/LOCOMOTION.md)
 
 ![Frame 41 before and after the posture fix](docs/frame-41.png)
 
 ## Motion Tools 0.14.0 · Terrain and landing response
 
-[Install the extension](motion_tools-0.18.0.zip) with **Preferences → Add-ons → Install from Disk**. Open [Zero Point Ramp](Zero-Point-Ramp.blend) and press Space. To try it yourself, select **Double jump | Draft** in the Action Editor and choose **N → Motion Tools → Advanced Auto Physics → Preview Range Correction**. Use **Show Draft** and **Show Correction** while playing.
+[Install the extension](motion_tools-0.19.0.zip) with **Preferences → Add-ons → Install from Disk**. Open [Zero Point Ramp](Zero-Point-Ramp.blend) and press Space. To try it yourself, select **Double jump | Draft** in the Action Editor and choose **N → Motion Tools → Advanced Auto Physics → Preview Range Correction**. Use **Show Draft** and **Show Correction** while playing.
 
 [Watch the ramp comparison](docs/ramp-comparison.mp4) · [Guide, checks and limitations](docs/RAMP.md)
 
@@ -40,7 +48,7 @@ Open the [corrected step walk](Zero-Point-Locomotion.blend) or [flat run](Zero-P
 
 ## Motion Tools 0.13.0 · Advanced Auto Physics
 
-[Install the extension](motion_tools-0.18.0.zip) through Preferences → Add-ons → Install from Disk. Open [Zero Point Auto Physics](Zero-Point-Auto-Physics.blend) and press Space to watch two corrected jumps. Choose **Double jump | Draft** in the Action Editor to try **N → Motion Tools → Advanced Auto Physics → Preview Range Correction**.
+[Install the extension](motion_tools-0.19.0.zip) through Preferences → Add-ons → Install from Disk. Open [Zero Point Auto Physics](Zero-Point-Auto-Physics.blend) and press Space to watch two corrected jumps. Choose **Double jump | Draft** in the Action Editor to try **N → Motion Tools → Advanced Auto Physics → Preview Range Correction**.
 
 [Watch the jump comparison](docs/jump-comparison.mp4) · [Illustrated guide and test results](docs/ADVANCED.md)
 
@@ -48,7 +56,7 @@ Open the [corrected step walk](Zero-Point-Locomotion.blend) or [flat run](Zero-P
 
 ## Motion Tools 0.12.0 · Inbetween Poses
 
-[Install the extension](motion_tools-0.18.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Inbetweens](Zero-Point-Inbetweens.blend) and play the step. To generate your own version choose **Step | Two keys** in the Action Editor, then **N → Motion Tools → Inbetween Poses → Preview Inbetweens**.
+[Install the extension](motion_tools-0.19.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Inbetweens](Zero-Point-Inbetweens.blend) and play the step. To generate your own version choose **Step | Two keys** in the Action Editor, then **N → Motion Tools → Inbetween Poses → Preview Inbetweens**.
 
 [Watch the three-way comparison](docs/step-comparison.mp4) · [Controls, tests and limitations](docs/INBETWEENS.md)
 
@@ -56,7 +64,7 @@ Open the [corrected step walk](Zero-Point-Locomotion.blend) or [flat run](Zero-P
 
 ## Motion Tools 0.11.2 · Coordinated hand reach
 
-Install [Motion Tools](motion_tools-0.18.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Coordinated](Zero-Point-Coordinated.blend). Pause at frame 13 and switch between **Compare | Geometry** and **Compare | Coordinated** in the Action Editor. Watch the shoulders and hips as the wrist holds its target.
+Install [Motion Tools](motion_tools-0.19.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Coordinated](Zero-Point-Coordinated.blend). Pause at frame 13 and switch between **Compare | Geometry** and **Compare | Coordinated** in the Action Editor. Watch the shoulders and hips as the wrist holds its target.
 
 [Illustrated guide and measured limits](docs/COORDINATED.md) · [Evaluation](evidence/body-comparison.json) · [Clip inventory](evidence/body-sources.json)
 
@@ -64,7 +72,7 @@ Install [Motion Tools](motion_tools-0.18.0.zip) via Preferences → Add-ons → 
 
 ## Motion Tools 0.11.1 · Local training and motion transfer
 
-Install [the extension](motion_tools-0.18.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Training](Zero-Point-Training.blend) and compare the three hand reaches at frame 13. In the 3D View press **N → Motion Tools**. Auto Pose selects the model and Training Data transfers an animated rig or records one approved edit.
+Install [the extension](motion_tools-0.19.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Training](Zero-Point-Training.blend) and compare the three hand reaches at frame 13. In the 3D View press **N → Motion Tools**. Auto Pose selects the model and Training Data transfers an animated rig or records one approved edit.
 
 [Training guide and results](docs/TRAINING.md) · [Model metrics](evidence/training-metrics.json) · [Data provenance](evidence/training-sources.json)
 
@@ -72,7 +80,7 @@ Install [the extension](motion_tools-0.18.0.zip) via Preferences → Add-ons →
 
 ## Motion Tools 0.11.0 · Experimental learned hand reach
 
-Install [Motion Tools](motion_tools-0.18.0.zip) from Preferences → Add-ons → Install from Disk. Open [Zero Point Learned](Zero-Point-Learned.blend). Switch between **Compare | Geometry** and **Compare | Learned** at frame 13. Both use the same wrist target.
+Install [Motion Tools](motion_tools-0.19.0.zip) from Preferences → Add-ons → Install from Disk. Open [Zero Point Learned](Zero-Point-Learned.blend). Switch between **Compare | Geometry** and **Compare | Learned** at frame 13. Both use the same wrist target.
 
 [Controls, model and held-out comparison](docs/LEARNED.md) · [Provider interface](docs/PROPOSALS.md)
 
@@ -80,7 +88,7 @@ Geometry remains the default in new scenes. The demo turns learned reach on for 
 
 ## Motion Tools 0.10.0 · Ground-aware walking
 
-Install [Motion Tools](motion_tools-0.18.0.zip) through Preferences → Add-ons → Install from Disk. The [original terrain test](Zero-Point-Terrain.blend) exercises foot placement alone. Use [Locomotion](Zero-Point-Locomotion.blend) for the corrected full-body walk. To try the correction, select **Walk | Flat** in the Action Editor and open **N → Motion Tools → Terrain and Foot Placement**.
+Install [Motion Tools](motion_tools-0.19.0.zip) through Preferences → Add-ons → Install from Disk. The [original terrain test](Zero-Point-Terrain.blend) exercises foot placement alone. Use [Locomotion](Zero-Point-Locomotion.blend) for the corrected full-body walk. To try the correction, select **Walk | Flat** in the Action Editor and open **N → Motion Tools → Terrain and Foot Placement**.
 
 [Walkthrough, tests and limits](docs/TERRAIN.md) · [Pose provider interface](docs/PROPOSALS.md)
 
@@ -88,7 +96,7 @@ Install [Motion Tools](motion_tools-0.18.0.zip) through Preferences → Add-ons 
 
 ## Motion Tools 0.9.0 · Balance and collisions
 
-Install [the Blender extension](motion_tools-0.18.0.zip) using Preferences → Add-ons → Install from Disk. Open [Zero Point Balance](Zero-Point-Balance.blend) and press N in the 3D View. In **Motion Tools → Balance and Collisions**, choose **Clear left hand** and click **Preview Hand Clearance**. At frame 23, compare the wrist paths, then apply on a copy to play the result.
+Install [the Blender extension](motion_tools-0.19.0.zip) using Preferences → Add-ons → Install from Disk. Open [Zero Point Balance](Zero-Point-Balance.blend) and press N in the 3D View. In **Motion Tools → Balance and Collisions**, choose **Clear left hand** and click **Preview Hand Clearance**. At frame 23, compare the wrist paths, then apply on a copy to play the result.
 
 [Illustrated walkthrough, measurements and REA evidence](docs/DYNAMICS.md)
 
@@ -96,7 +104,7 @@ Install [the Blender extension](motion_tools-0.18.0.zip) using Preferences → A
 
 ## Motion Tools 0.8.0 · Auto Physics
 
-[Install the extension ZIP](motion_tools-0.18.0.zip) and open [Zero-Point-Jump.blend](Zero-Point-Jump.blend). Press Space to see the corrected jump. For the comparison, switch to **Jump | Draft**, then open **N → Motion Tools → Auto Physics** and preview frames **13–31**. Use **Scan Support** for the full clip.
+[Install the extension ZIP](motion_tools-0.19.0.zip) and open [Zero-Point-Jump.blend](Zero-Point-Jump.blend). Press Space to see the corrected jump. For the comparison, switch to **Jump | Draft**, then open **N → Motion Tools → Auto Physics** and preview frames **13–31**. Use **Scan Support** for the full clip.
 
 [Illustrated controls](docs/PHYSICS.md) · [Calculations and tests](docs/PHYSICS_ENGINE.md) · [REA findings](evidence/PHYSICS.md)
 
@@ -104,11 +112,11 @@ Install [the Blender extension](motion_tools-0.18.0.zip) using Preferences → A
 
 ## Zero Point · Auto Pose
 
-[Install the extension](motion_tools-0.18.0.zip) and open [the animated Zero Point reach](Zero-Point-Auto-Pose.blend). Press N in the 3D View → Motion Tools → Auto Pose. Choose a hand or foot, click Drag to Pose, then move the pointer. Click to key an action copy or press Escape to cancel. [Guide, requirements and tests](docs/AUTO_POSE.md).
+[Install the extension](motion_tools-0.19.0.zip) and open [the animated Zero Point reach](Zero-Point-Auto-Pose.blend). Press N in the 3D View → Motion Tools → Auto Pose. Choose a hand or foot, click Drag to Pose, then move the pointer. Click to key an action copy or press Escape to cancel. [Guide, requirements and tests](docs/AUTO_POSE.md).
 
 ## Zero Point · Ghost poses
 
-[Install Motion Tools](motion_tools-0.18.0.zip) and open [Zero-Point-Review.blend](Zero-Point-Review.blend). In the 3D View press N → Motion Tools → Ghost Poses → Capture Ghosts. See the [guide, screenshot and test results](docs/ZERO_POINT.md).
+[Install Motion Tools](motion_tools-0.19.0.zip) and open [Zero-Point-Review.blend](Zero-Point-Review.blend). In the 3D View press N → Motion Tools → Ghost Poses → Capture Ghosts. See the [guide, screenshot and test results](docs/ZERO_POINT.md).
 
 ## Optional mannequin practice scene
 
@@ -118,7 +126,7 @@ Install [the Blender extension](motion_tools-0.18.0.zip) using Preferences → A
 
 ## Motion paths and foot contacts
 
-[Installable ZIP](motion_tools-0.18.0.zip) · [Illustrated trajectory guide](docs/TRAJECTORIES.md) · [Implementation, release history and tests](docs/DEVELOPMENT.md) · [Trajectory evidence](evidence/TRAJECTORY.md)
+[Installable ZIP](motion_tools-0.19.0.zip) · [Illustrated trajectory guide](docs/TRAJECTORIES.md) · [Implementation, release history and tests](docs/DEVELOPMENT.md) · [Trajectory evidence](evidence/TRAJECTORY.md)
 
 **Try a before-and-after comparison.** Open the practice file after installation. In Motion Tools → Motion Trajectory choose Head and tail → Show Path → Pin as Reference. Follow the foot cleanup steps below, then click Refresh Path and the Peak button to inspect the largest change. Refresh after external edits. To change a pose, choose a whole frame and use Offset Current Pose on Copy.
 
@@ -126,7 +134,7 @@ Install [the Blender extension](motion_tools-0.18.0.zip) using Preferences → A
 
 ## Install and try a sliding step
 
-1. Install [motion_tools-0.18.0.zip](motion_tools-0.18.0.zip) through Preferences → Add-ons → menu → Install from Disk. Enable Motion Tools.
+1. Install [motion_tools-0.19.0.zip](motion_tools-0.19.0.zip) through Preferences → Add-ons → menu → Install from Disk. Enable Motion Tools.
 2. Open [Footwork.blend](Footwork.blend). Play the step and watch the shoe slide along the floor marks. The Foot IK bone is already active in Pose Mode.
 3. Stop playback. Open the 3D View sidebar with N if hidden. Choose Motion Tools → Find Foot Contacts. The heel should register at 8–24 and the toe at 36–52. Click a triangle to jump to a plant. Uncheck any deliberate slide.
 4. Choose **Lock Selected Plants on Copy** and replay the step. The original action stays available with a fake user. Use Undo immediately to revert.

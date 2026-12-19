@@ -5,7 +5,7 @@ from zipfile import ZipFile
 import sys,bpy,numpy as np
 root=Path(__file__).resolve().parents[1]
 with TemporaryDirectory() as tmp:
-    with ZipFile(root/'motion_tools-0.18.0.zip') as archive:
+    with ZipFile(root/'motion_tools-0.19.0.zip') as archive:
         archive.extractall(Path(tmp)/'motion_tools')
     sys.path.insert(0,tmp)
     if '--' in sys.argv:

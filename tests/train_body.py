@@ -2,8 +2,6 @@
 import sys,json,hashlib
 from pathlib import Path
 import numpy as np
-import onnx,onnxruntime as ort
-from onnx import helper as h,numpy_helper as nh,TensorProto as T
 
 def mirror(x):
     y=x.copy()
@@ -56,10 +54,16 @@ def inputs(x):
     return u,norm
 
 
-def train(data):
+def train(data, *, seed=112, live=None, full_epochs=0):
+    # Keep the reference bank restricted to the original motion capture data.
+    reference_count=len(data)
+    if live is not None:
+        if not len(live):
+            raise ValueError('No accepted AutoPosing examples')
+        data=np.concatenate([data,live])
     u,d=inputs(data[:,:34])
     target=data[:,34:]
-    rng=np.random.default_rng(112)
+    rng=np.random.default_rng(seed)
     w=rng.normal(0,.16,(34,48)).astype('f')
     b=np.zeros(48,'f')
     v=rng.normal(0,.06,(48,13)).astype('f')
@@ -67,8 +71,18 @@ def train(data):
     params=(w,b,v,c)
     m=[np.zeros_like(p) for p in params]
     s=[np.zeros_like(p) for p in params]
-    for step in range(1,1801):
-        idx=rng.integers(0,len(u),256)
+    batches=(len(u)+255)//256
+    steps=batches*full_epochs if full_epochs else 1800
+    for step in range(1,steps+1):
+        if full_epochs:
+            offset=((step-1)%batches)*256
+            if offset==0:
+                order=rng.permutation(len(u))
+            idx=order[offset:offset+256]
+        elif live is None:
+            idx=rng.integers(0,len(u),256)
+        else:
+            idx=np.r_[rng.integers(0,reference_count,192),rng.integers(reference_count,len(u),64)]
         x=u[idx]
         hidden=np.tanh(x@w+b)
         diff=(hidden@v+c)*d[idx]-target[idx]
@@ -78,12 +92,14 @@ def train(data):
             grad+=.00008*p
             m[i]=.9*m[i]+.1*grad
             s[i]=.999*s[i]+.001*grad*grad
-            p-=(.004 if step<1400 else .001)*m[i]/(1-.9**step)/(np.sqrt(s[i]/(1-.999**step))+1e-8)
-    anchors=u[rng.choice(len(u),min(512,len(u)),replace=False),6:30]
+            p-=(.004 if step*1800<1400*steps else .001)*m[i]/(1-.9**step)/(np.sqrt(s[i]/(1-.999**step))+1e-8)
+    anchors=u[rng.choice(reference_count,min(512,reference_count),replace=False),6:30]
     return dict(w=w,b=b,v=v,c=c,anchors=anchors)
 
 
 def export(folder,weights):
+    import onnx,onnxruntime as ort
+    from onnx import helper as h,numpy_helper as nh,TensorProto as T
     np.savez_compressed(folder/'body.npz',**weights)
     params={k:a for k,a in weights.items() if k!='anchors'}
     nodes=[h.make_node('Gemm',['pose','w','b'],['h']),

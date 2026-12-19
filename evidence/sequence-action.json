@@ -1,0 +1,154 @@
+{
+    "authority": "original-files",
+    "carries_target_content": true,
+    "confidence": "observed",
+    "coverage": {
+        "examined": 15,
+        "status": "complete",
+        "total": 15
+    },
+    "environment": {
+        "clean_room": false,
+        "engine": "builtin",
+        "engine_version": "0.7.0",
+        "host": "linux-x86_64"
+    },
+    "id": "ev_609a3f6182d3b14d1a99260e4ca6d97fae539b21be0c451f2863ba1dc48daec6",
+    "limitations": [],
+    "links": [],
+    "locations": [
+        {
+            "kind": "path",
+            "value": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so"
+        }
+    ],
+    "operation": "native_offered_symbols_list",
+    "params": {
+        "contains": "12inbetweening16SingleActionBase",
+        "limit": 50,
+        "offset": 0,
+        "path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so"
+    },
+    "result": {
+        "details": {},
+        "exports": [
+            {
+                "address": "0xd093e0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool12inbetweening16SingleActionBase11callFixFootERN5boost9container13stable_vectorINSt3__15tupleIJNS4_6vectorIbvvEENS6_6vectorIiNS6_9allocatorIiEEEENSA_IfNSB_IfEEEENSA_IN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENSB_ISI_EEEENSA_INSH_IfLi4ELi1ELi0ELi4ELi1EEENSB_ISL_EEEENSA_IN4math8RotationENSB_ISP_EEEENSA_INSH_IfLi3ELi3ELi0ELi3ELi3EEENSB_ISS_EEEENSA_INSH_IfLi4ELi4ELi0ELi4ELi4EEENSB_ISV_EEEENSA_INSG_10QuaternionIfLi0EEENSB_ISZ_EEEENSA_INS6_12basic_stringIcNS6_11char_traitsIcEENSB_IcEEEENSB_IS16_EEEENSA_IN6common8Vector3bENSB_IS1A_EEEEEEEvEEii",
+                "size": 522
+            },
+            {
+                "address": "0xd090d0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool12inbetweening16SingleActionBase17applyNewPositionsERKNSt3__16vectorINS4_IN5Eigen6MatrixIfLi3ELi1ELi0ELi3ELi1EEENS3_9allocatorIS7_EEEENS8_ISA_EEEEm",
+                "size": 427
+            },
+            {
+                "address": "0xd09310",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZNK6domain4tool12inbetweening16SingleActionBase25getJointRotationsOnFramesERKNSt3__16vectorIiNS3_9allocatorIiEEEE",
+                "size": 72
+            },
+            {
+                "address": "0xd08ac0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool12inbetweening16SingleActionBase12initLayerIdsEv",
+                "size": 540
+            },
+            {
+                "address": "0xd09360",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZNK6domain4tool12inbetweening16SingleActionBase17getTPosePositionsEv",
+                "size": 36
+            },
+            {
+                "address": "0x12de0a8",
+                "binding": "weak",
+                "kind": "object",
+                "name": "_ZTIN6domain4tool12inbetweening16SingleActionBaseE",
+                "size": 16
+            },
+            {
+                "address": "0xd085f0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool12inbetweening16SingleActionBase3runEv",
+                "size": 200
+            },
+            {
+                "address": "0xd085a0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool12inbetweening16SingleActionBaseC2ERNS_5scene5SceneERKNSt3__16vectorINS6_12basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEENSB_ISD_EEEESH_ibmPNS0_8fix_foot17ExternalInterfaceENS6_17basic_string_viewIcSA_EE",
+                "size": 79
+            },
+            {
+                "address": "0xd092c0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZNK6domain4tool12inbetweening16SingleActionBase25getPointPositionsOnFramesERKNSt3__16vectorIiNS3_9allocatorIiEEEE",
+                "size": 69
+            },
+            {
+                "address": "0x108c21b",
+                "binding": "weak",
+                "kind": "object",
+                "name": "_ZTSN6domain4tool12inbetweening16SingleActionBaseE",
+                "size": 47
+            },
+            {
+                "address": "0xd09390",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZNK6domain4tool12inbetweening16SingleActionBase13getMaxHeightsERKNSt3__16vectorIiNS3_9allocatorIiEEEE",
+                "size": 78
+            },
+            {
+                "address": "0x12de090",
+                "binding": "weak",
+                "kind": "object",
+                "name": "_ZTVN6domain4tool12inbetweening16SingleActionBaseE",
+                "size": 24
+            },
+            {
+                "address": "0xd086c0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool12inbetweening16SingleActionBase20initPointAndJointIdsEv",
+                "size": 1010
+            },
+            {
+                "address": "0xd08ce0",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZNK6domain4tool12inbetweening16SingleActionBase17checkFrameIndicesEv",
+                "size": 997
+            },
+            {
+                "address": "0xd09280",
+                "binding": "global",
+                "kind": "function",
+                "name": "_ZN6domain4tool12inbetweening16SingleActionBase12applyRigInfoERKNS_5scene5model9behaviour7RigInfoE",
+                "size": 59
+            }
+        ],
+        "format": "elf",
+        "forwarded": 0,
+        "matching": 15,
+        "ordinal_only": 0,
+        "path": "/home/gopik/.local/opt/cascadeur/cascadeur-linux/csc-lib/libtools.so",
+        "total": 21961
+    },
+    "subject": {
+        "kind": "elf",
+        "name": "libtools.so",
+        "sha256": "56ad7cd20ad902a658dffc9ab51bc8d55f46921474bf49abc6487d3ce0e99bea"
+    },
+    "summary": "21961 export(s)."
+}

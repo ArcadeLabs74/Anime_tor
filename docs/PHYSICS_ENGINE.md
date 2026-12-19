@@ -69,7 +69,7 @@ Apply duplicates the action, keeps the matching slot, then checks every evaluate
 Run from the project directory after building the extension. Embedded scripts are disabled with -Y. The package test extracts the ZIP into a temporary directory and edits only in memory.
 
 ```bash
-blender -b --factory-startup --command extension validate motion_tools-0.18.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
 blender -b --factory-startup -Y Zero-Point-Jump.blend --python-exit-code 1 -P tests/physics_package.py
 ```
 

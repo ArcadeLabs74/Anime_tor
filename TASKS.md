@@ -1,5 +1,12 @@
 # Motion Tools · Blender feature parity backlog
 
+## 0.19.0 · Motion Sequence
+
+- [x] Assemble forward motions into an editable Zero Point action with root travel, heel alignment, toe clearance and timing controls. [Guide and checks](docs/SEQUENCE.md)
+- [x] Capture a [Blender baseline](evidence/sequence-blender.csv) and [static reference evidence](evidence/SEQUENCE.md) for a controlled comparison.
+- [ ] Measure a matching walk-to-run join in Cascadeur with fixed and moving pivots. Compare clean-up options, key timings, landing and stop. Keep interval paste and AI inbetweening parity open.
+- [ ] Extend the fixed clip set to validated user actions with contact detection, leading-foot selection and turning. Test interactive undo, different frame rates and terrain.
+
 ## 0.18.0 · Coordinated motion
 
 - [x] Coordinate pelvis, shoulders, elbow guides, hands and foot roll with support and flight.

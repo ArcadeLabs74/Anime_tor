@@ -2,7 +2,7 @@
 
 ## Play or edit
 
-Install [the extension](../motion_tools-0.18.0.zip) in Blender 5.2 through Preferences → Add-ons → Install from Disk. Open [Walk](../Zero-Point-Rhythm-Walk.blend), [Run](../Zero-Point-Rhythm-Run.blend) or [Jump and landing](../Zero-Point-Rhythm-Jump.blend). Press Space to play the coordinated action.
+Install [the extension](../motion_tools-0.19.0.zip) in Blender 5.2 through Preferences → Add-ons → Install from Disk. Open [Walk](../Zero-Point-Rhythm-Walk.blend), [Run](../Zero-Point-Rhythm-Run.blend) or [Jump and landing](../Zero-Point-Rhythm-Jump.blend). Press Space to play the coordinated action.
 
 To reproduce the pass, select the original in the Action Editor. Choose **Walk | Locomotion**, **Run | Corrected** or **Jump | Gravity corrected**. Use **N → Motion Tools → Natural Motion**, set the timeline range, enable **Coordinate full body** and click **Natural Motion on Copy**. Enable terrain only for the walk. Select the original again before trying different settings to avoid stacking corrections.
 
@@ -40,7 +40,7 @@ Run from the project root with Blender 5.2 and FFmpeg. The demo script replaces 
 ```bash
 export ALSOFT_DRIVERS=null
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.18.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
 blender -b --factory-startup -Y --python-exit-code 1 -P tests/rhythm_demo.py
 blender -b --factory-startup -Y --python-exit-code 1 -P tests/rhythm_package.py
 for kind in Walk Run Jump; do
