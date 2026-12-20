@@ -1,0 +1,37 @@
+{
+  "total": 732443,
+  "cmu_clips": 497,
+  "cmu_subjects": 96,
+  "cmu_start_frames": 135268,
+  "counts": {
+    "mirrored_manny": {
+      "hands": 18951,
+      "feet": 19003,
+      "pelvis": 14256,
+      "head": 9532,
+      "spine": 9491,
+      "elbows_knees": 9542,
+      "multiple": 14217
+    },
+    "cmu": {
+      "hands": 69578,
+      "feet": 52869,
+      "pelvis": 39286,
+      "head": 31720,
+      "spine": 31233,
+      "elbows_knees": 42893,
+      "multiple": 74549
+    },
+    "cmu_long": {
+      "hands": 88497,
+      "feet": 20508,
+      "pelvis": 17153,
+      "head": 13496,
+      "spine": 13334,
+      "elbows_knees": 19700,
+      "multiple": 122635
+    }
+  },
+  "bytes": 209756992,
+  "sha256": "5dc4958dfc099f52fcfcaa378403b9624aa7fc4a3f72cf1077a9e8c06207d638"
+}

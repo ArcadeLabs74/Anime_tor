@@ -1,0 +1,18 @@
+{
+  "total": 1800,
+  "clips": 3,
+  "subjects": 3,
+  "starting_frames": 671,
+  "groups": {
+    "hands": 360,
+    "feet": 360,
+    "pelvis": 270,
+    "head": 180,
+    "spine": 180,
+    "elbows_knees": 180,
+    "multiple": 270
+  },
+  "source": "CMU additional training only",
+  "sha256": "822dd0f627789907c5985f53cf72f5ef906352633c2b44595fae3cd12aea132e",
+  "bytes": 533098
+}

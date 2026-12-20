@@ -34,3 +34,18 @@ python colab/notebook.py --test
 ```
 
 The test uses small temporary runs, stops after one epoch, resumes into the second epoch and verifies export. No model is installed. Data packs stay local and are ignored by Git.
+
+## Expand the CMU training set
+
+Run these from the project root. The first command estimates the remaining download. The second downloads and processes 500 clips using curl, NumPy and background Blender.
+
+```bash
+.venv-autopose/bin/python colab/more_data.py
+.venv-autopose/bin/python colab/more_data.py --run
+```
+
+Use --clips 100 for a smaller pilot. The first 100 files are also part of the 500-file selection. Repeat the command after an interruption to reuse verified downloads and extracted tracks. Add --offline to require all BVH files to be cached. The default cap is 600 tasks per clip. Lower --per-clip to reduce task counts without changing the download. A motion may yield fewer usable tasks. A starting frame counts once per clip even if it produces several tasks. Similar frames can occur across clips.
+
+The index records file paths, sizes and Git blob IDs from [CMU BVH conversions](https://github.com/una-dinosauria/cmu-mocap/tree/09a07f54f3bbb58797325f009282d0b2048a2871). Motion data comes from the [Carnegie Mellon Motion Capture Database](https://mocap.cs.cmu.edu/). The script skips existing CMU clips and held-out subjects 06, 14 and 15, spreads selection across performers, and removes duplicate exact inputs against the main pack. It leaves the original notebook, main pack and test sets alone.
+
+Each successful build replaces the local CMU_extra.npz, CMU_extra.json and AutoPose12-expanded.ipynb. Keep matching pairs together. Upload the latest CMU_extra.npz alongside AutoPose12.npz in My Drive / AutoPose12. Open the latest AutoPose12-expanded.ipynb in Colab. It selects a separate checkpoint folder based on the new data hash. Compare validation errors against the main-only run before scaling further.
