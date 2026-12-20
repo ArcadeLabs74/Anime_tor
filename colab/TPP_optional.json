@@ -1,0 +1,56 @@
+{
+  "joints": [
+    "pelvis",
+    "spine_02",
+    "spine_04",
+    "neck_01",
+    "head",
+    "upperarm_l",
+    "lowerarm_l",
+    "hand_l",
+    "upperarm_r",
+    "lowerarm_r",
+    "hand_r",
+    "thigh_l",
+    "calf_l",
+    "foot_l",
+    "thigh_r",
+    "calf_r",
+    "foot_r"
+  ],
+  "groups": [
+    "hands",
+    "feet",
+    "pelvis",
+    "head",
+    "spine",
+    "elbows_knees",
+    "multiple"
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "sources": [
+    "cascadeur",
+    "cmu",
+    "cmu_long",
+    "tpp"
+  ],
+  "axes": "X left, Y back, Z up",
+  "units": "left arm lengths",
+  "format_version": 1,
+  "counts": {
+    "tpp": {
+      "train": 27948,
+      "val": 0,
+      "test": 0
+    }
+  },
+  "total": 27948,
+  "clips": 199,
+  "provenance": "Optional training only. Normalized movement from user-supplied retargeted third-person FBX files. Includes adapted takes. No independent test claims.",
+  "sha256": "cbf59d3f257f5eeee614ef861278df64846ed9247cb6b79d4c7ed06ecc8eda75",
+  "bytes": 10251637
+}

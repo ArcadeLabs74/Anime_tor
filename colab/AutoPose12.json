@@ -1,0 +1,66 @@
+{
+  "joints": [
+    "pelvis",
+    "spine_02",
+    "spine_04",
+    "neck_01",
+    "head",
+    "upperarm_l",
+    "lowerarm_l",
+    "hand_l",
+    "upperarm_r",
+    "lowerarm_r",
+    "hand_r",
+    "thigh_l",
+    "calf_l",
+    "foot_l",
+    "thigh_r",
+    "calf_r",
+    "foot_r"
+  ],
+  "groups": [
+    "hands",
+    "feet",
+    "pelvis",
+    "head",
+    "spine",
+    "elbows_knees",
+    "multiple"
+  ],
+  "splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "sources": [
+    "cascadeur",
+    "cmu",
+    "cmu_long",
+    "tpp"
+  ],
+  "axes": "X left, Y back, Z up",
+  "units": "left arm lengths",
+  "format_version": 1,
+  "counts": {
+    "cascadeur": {
+      "train": 94992,
+      "val": 5008,
+      "test": 5000
+    },
+    "cmu": {
+      "train": 92996,
+      "val": 7004,
+      "test": 5000
+    },
+    "cmu_long": {
+      "train": 49281,
+      "val": 719,
+      "test": 2500
+    }
+  },
+  "total": 262500,
+  "clips": 4057,
+  "provenance": "Manny controller responses and normalized CMU motion. Subject 06 reserved for validation, 14 and 15 for testing. Long intervals are additional tasks from the same clips.",
+  "sha256": "67f08c7b24be2e9fa4bc6f88216d801ba00dbd3f45a86e4ee43875528653d240",
+  "bytes": 91920557
+}
