@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "AutoPose12": {
+      "train": {
+        "short": 46113,
+        "long": 24481
+      },
+      "val": {
+        "short": 3439,
+        "long": 346
+      },
+      "test": {
+        "short": 2456,
+        "long": 1229
+      }
+    },
+    "AutoPose12-v3-data": {
+      "train": {
+        "short": 168091,
+        "long": 144749
+      },
+      "val": {
+        "short": 0,
+        "long": 0
+      },
+      "test": {
+        "short": 0,
+        "long": 0
+      }
+    }
+  },
+  "bytes": 24798608,
+  "sha256": "bce7ca3df50ec9a1d01f86d09f7aa7a183ecc7cc7639eca92609c73099a1dd51"
+}
