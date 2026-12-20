@@ -18,6 +18,7 @@ UP = V((0, 0, 1))
 FEET = (LEFT, RIGHT)
 BODY = (COG, LOC)
 PRESET = ('02_01', '02_03', '16_08')
+TURN = ('02_01', '16_17', '16_33')
 CONTROLS = [COG, *LIMBS, *(k.replace('_ik_', '_pole_') for k in LIMBS)]
 
 
@@ -46,7 +47,7 @@ def sample(rig, spec, rest):
     paths = curves(action)
     first, last = action.frame_range
     if spec.trim:
-        first, last = max(first, spec.start), min(last, spec.end)
+        first, last = max(first, float(spec.start)), min(last, float(spec.end))
     if not (first.is_integer() and last.is_integer() and 3 <= last-first <= 1499):
         raise ValueError(f'{action.name} needs 4–1500 whole frames')
     frames = range(int(first), int(last)+1)
@@ -211,7 +212,8 @@ def roll_handles(rig, action, rows):
             for fc, d in zip(axes, delta):
                 u, v = fc.keyframe_points[i], fc.keyframe_points[i+1]
                 u.interpolation = 'BEZIER'
-                u.handle_right_type = v.handle_left_type = 'FREE'
+                u.handle_left_type = u.handle_right_type = 'FREE'
+                v.handle_right_type = v.handle_left_type = 'FREE'
                 u.handle_right = u.co.lerp(v.co, 1/3) + V((0, d))
                 v.handle_left = u.co.lerp(v.co, 2/3) + V((0, d))
         for fc in axes:
@@ -354,18 +356,23 @@ def compose(rig, settings):
                           rotation_deg=round((yaw*180/pi+180)%360-180, 2)))
     if settings.stabilize:
         lock_plants(rig, rows, rest)
+    else:
+        # Unlocked takes still need vertical clearance during the crossfade.
+        for row in rows:
+            for foot in FEET:
+                row[foot, LOC].z -= min(0., *(v.z for v in sites(rig, row, foot)))
     fit_height(rig, rows, rest)
     return rows, markers, joins
 
 
 def verify(ctx, rig, joins):
-    previous = None
     peak = 0.
     warnings = []
     for join in joins:
         state = previous = None
-        for f in range(join['start'], join['end']+1):
-            ctx.scene.frame_set(f)
+        for tick in range(2*join['start'], 2*join['end']+1):
+            f = tick / 2
+            ctx.scene.frame_set(int(f), subframe=f%1)
             ev = rig.evaluated_get(ctx.evaluated_depsgraph_get())
             try:
                 state = joints.check(ev, state, wrists=True, follow_heading=True)
@@ -395,8 +402,7 @@ def build(ctx, rig):
         ad.action = trial
         ad.action_slot = trial.slots.new('OBJECT', rig.name)
         sequence.bake(rig, trial, rows, markers, planar=True)
-        if s.mt_blend.stabilize:
-            roll_handles(rig, trial, rows)
+        roll_handles(rig, trial, rows)
         peak, warnings = verify(ctx, rig, joins)
         trial['mt_joins'] = json.dumps(joins)
         trial['mt_drift'] = peak
@@ -408,6 +414,9 @@ def build(ctx, rig):
         s.frame_set(time, subframe=sub)
         raise
     old.use_fake_user = True
+    for spec in s.mt_blend.clips:
+        if not spec.action.library:
+            spec.action.use_fake_user = True
     s.use_preview_range = False
     s.frame_start = s.mt_physics.start = 1
     s.frame_end = s.mt_physics.end = len(rows)
@@ -432,7 +441,8 @@ class MT_BlendClip(bpy.types.PropertyGroup):
 
 class MT_BlendSettings(bpy.types.PropertyGroup):
     clips: CollectionProperty(type=MT_BlendClip)
-    stabilize: BoolProperty(name='Stabilize flat-floor contacts', default=True)
+    stabilize: BoolProperty(name='Lock flat-floor contacts', default=True,
+                            description='Reduce sliding and foot spin across the whole take. Floor clearance stays active')
     search: IntProperty(name='Search frames', min=0, max=30, default=14,
                         description='Maximum frames trimmed at each side of a join to match foot phase')
 
@@ -447,19 +457,20 @@ class MT_OT_blend_edit(bpy.types.Operator):
     bl_idname = 'motion_tools.blend_edit'
     bl_label = 'Edit Action List'
     bl_options = {'UNDO'}
-    edit: EnumProperty(items=[(k, k.title(), '') for k in ('PRESET', 'ADD', 'UP', 'DOWN', 'REMOVE')])
+    edit: EnumProperty(items=[(k, k.title(), '') for k in ('PRESET', 'TURN', 'ADD', 'UP', 'DOWN', 'REMOVE')])
     index: IntProperty()
 
     def execute(self, ctx):
         clips = ctx.scene.mt_blend.clips
         i = self.index
-        if self.edit == 'PRESET':
+        if self.edit in ('PRESET', 'TURN'):
+            recipe = TURN if self.edit == 'TURN' else PRESET
             by_id = {a.get('cmu_id'): a for a in bpy.data.actions if a.get('cmu_id')}
-            if not all(k in by_id for k in PRESET):
-                self.report({'ERROR'}, 'Open the Motion Blend demo or append CMU 02_01, 02_03 and 16_08')
+            if not all(k in by_id for k in recipe):
+                self.report({'ERROR'}, 'Open the Motion Blend demo or append CMU ' + ', '.join(recipe))
                 return {'CANCELLED'}
             clips.clear()
-            for k in PRESET:
+            for k in recipe:
                 assign(clips.add(), by_id[k])
         elif self.edit == 'ADD' and len(clips) < 8:
             rig = rig_for(ctx)
@@ -492,7 +503,7 @@ class MT_OT_blend_actions(bpy.types.Operator):
         count = len(json.loads(action['mt_warnings']))
         drift = action['mt_drift']
         self.report({'WARNING' if count or drift > .003 else 'INFO'},
-                    f'{ctx.scene.frame_end} frames · {count} joint warnings · contact step {drift:.5f} BU')
+                    f'{ctx.scene.frame_end} frames · {count} joint warnings · half-frame step {drift:.5f} BU')
         return {'FINISHED'}
 
 
@@ -515,6 +526,8 @@ class MT_PT_blending(bpy.types.Panel):
         ui.label(text='Zero Point actions · 30 fps')
         if all(any(a.get('cmu_id') == k for a in bpy.data.actions) for k in PRESET):
             ui.operator('motion_tools.blend_edit', text='Load Walk → Run → Stop', icon='PRESET').edit = 'PRESET'
+        if all(any(a.get('cmu_id') == k for a in bpy.data.actions) for k in TURN):
+            ui.operator('motion_tools.blend_edit', text='Load Walk → Left turn → Stop', icon='PRESET').edit = 'TURN'
         for i, item in enumerate(clips):
             box = ui.box()
             row = box.row(align=True)
@@ -554,7 +567,7 @@ class MT_PT_blending(bpy.types.Panel):
             for j in json.loads(result['mt_joins']):
                 title = f"{j['start']}–{j['end']}   ·   {j['support'].upper()}   ·   {j['rotation_deg']:.1f}°"
                 ui.operator('motion_tools.support_frame', text=title).frame = j['start']
-            ui.label(text=f"Peak contact step {result['mt_drift']:.5f} BU")
+            ui.label(text=f"Peak half-frame step {result['mt_drift']:.5f} BU")
             for msg in json.loads(result['mt_warnings'])[:3]:
                 ui.label(text=msg, icon='ERROR')
 

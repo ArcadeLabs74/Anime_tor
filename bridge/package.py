@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 trainer = runpy.run_path(str(ROOT/'tests/train_body.py'))
 
 
-def validate(folder, start, version='0.19.1'):
+def validate(folder, start, version='0.19.1', base_version='0.19.0'):
     report = json.loads((folder/'live.json').read_text())
     weights = dict(np.load(folder/'body.npz', allow_pickle=False))
     expected = dict(w=(34,48),b=(48,),v=(48,13),c=(13,),anchors=(512,24))
@@ -43,13 +43,16 @@ def validate(folder, start, version='0.19.1'):
     report.update(cmu_test=len(rows),cmu_metrics=dict(shipped=measure(shipped)[1],candidate=candidate,
                   geometry_cog=mean(.35*rows[:,3:6]-y[:,:3])),max_onnx_difference=error)
     package = folder/f'motion_tools-{version}.zip'
-    with ZipFile(ROOT/'motion_tools-0.19.0.zip') as original, ZipFile(package,'w',ZIP_DEFLATED) as archive:
+    with ZipFile(ROOT/f'motion_tools-{base_version}.zip') as original, ZipFile(package,'w',ZIP_DEFLATED) as archive:
         for name in original.namelist():
             content = original.read(name)
             if name in ('body.npz','body.onnx'):
                 content = (folder/name).read_bytes()
             if name=='blender_manifest.toml':
-                content = content.replace(b'version = "0.19.0"',f'version = "{version}"'.encode())
+                marker = f'\nversion = "{base_version}"'.encode()
+                if content.count(marker)!=1:
+                    raise ValueError('Unexpected Blender manifest version')
+                content = content.replace(marker,f'\nversion = "{version}"'.encode())
             archive.writestr(name,content)
     report['package_sha256'] = sha256(package.read_bytes()).hexdigest()
     if start is not None:

@@ -1,5 +1,13 @@
 # Motion Tools · implementation and verification
 
+## 0.21.0 · Advanced Auto Pose
+
+[Guide and reproduction](MULTI_POSE.md) · [Measured results](pose21-results.json) · [Live Cascadeur comparison](../evidence/POSE21.md)
+
+## 0.20.0 · Motion Blend
+
+[Guide and reproduction](BLENDING.md) · [Measured results](blend-results.json) · [Live Cascadeur test](../evidence/BLENDING.md)
+
 ## 0.19.0 · Motion Sequence
 
 [Guide and reproduction](SEQUENCE.md) · [Measured results](sequence-results.json) · [REA comparison plan](../evidence/SEQUENCE.md)
@@ -99,7 +107,7 @@ From the project root in Bash, with Blender on PATH and the practice scene prese
 ```bash
 set -e
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.21.0.zip
 for test in smoke contact ik plants trajectory package full_package
 do
     blender -b --factory-startup --python-exit-code 1 -P "tests/$test.py"

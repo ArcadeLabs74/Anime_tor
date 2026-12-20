@@ -1,0 +1,286 @@
+{
+  "PRESET": {
+    "frames": 134,
+    "joins": [
+      {
+        "start": 69,
+        "end": 77,
+        "support": "l",
+        "outgoing_trim": 6,
+        "incoming_start": 9,
+        "rotation_deg": 0.83
+      },
+      {
+        "start": 81,
+        "end": 89,
+        "support": "r",
+        "outgoing_trim": 12,
+        "incoming_start": 4,
+        "rotation_deg": -3.49
+      }
+    ],
+    "join_half_step_BU": 9.30079155358449e-06,
+    "warnings": [],
+    "all_half_step_BU": 3.842053691130667e-05,
+    "min_sole_z_BU": -0.00033611792605370283,
+    "net_xy_BU": [
+      0.0006453651003539562,
+      -5.65751838684082
+    ],
+    "unlocked_join_half_step_BU": 0.012616990437365751
+  },
+  "live_root_max_component_error_cm": 1.621246337890625e-05,
+  "TURN": {
+    "frames": 220,
+    "joins": [
+      {
+        "start": 64,
+        "end": 72,
+        "support": "l",
+        "outgoing_trim": 11,
+        "incoming_start": 14,
+        "rotation_deg": -2.2
+      },
+      {
+        "start": 159,
+        "end": 167,
+        "support": "r",
+        "outgoing_trim": 10,
+        "incoming_start": 8,
+        "rotation_deg": 94.42
+      }
+    ],
+    "join_half_step_BU": 1.7405718794077234e-05,
+    "warnings": [],
+    "all_half_step_BU": 3.842053691130667e-05,
+    "min_sole_z_BU": -5.813458119519055e-05,
+    "net_xy_BU": [
+      2.149477481842041,
+      -4.389639377593994
+    ],
+    "unlocked_join_half_step_BU": 0.06427482361060047
+  },
+  "inputs": {
+    "02_01": {
+      "frames": 149,
+      "joins": [
+        {
+          "start": 75,
+          "end": 83,
+          "support": "l",
+          "outgoing_trim": 0,
+          "incoming_start": 9,
+          "rotation_deg": 1.75
+        }
+      ],
+      "join_half_step_BU": 8.822343981696071e-06,
+      "warnings": []
+    },
+    "02_03": {
+      "frames": 101,
+      "joins": [
+        {
+          "start": 69,
+          "end": 77,
+          "support": "l",
+          "outgoing_trim": 6,
+          "incoming_start": 9,
+          "rotation_deg": 0.83
+        }
+      ],
+      "join_half_step_BU": 9.30079155358449e-06,
+      "warnings": []
+    },
+    "02_04": {
+      "frames": 190,
+      "joins": [
+        {
+          "start": 73,
+          "end": 81,
+          "support": "l",
+          "outgoing_trim": 2,
+          "incoming_start": 1,
+          "rotation_deg": 1.58
+        }
+      ],
+      "join_half_step_BU": 3.7047823037434605e-05,
+      "warnings": []
+    },
+    "136_09": {
+      "frames": 351,
+      "joins": [
+        {
+          "start": 72,
+          "end": 80,
+          "support": "l",
+          "outgoing_trim": 3,
+          "incoming_start": 1,
+          "rotation_deg": -0.01
+        }
+      ],
+      "join_half_step_BU": 7.1040612037159346e-06,
+      "warnings": []
+    },
+    "13_10": {
+      "frames": 667,
+      "joins": [
+        {
+          "start": 72,
+          "end": 80,
+          "support": "l",
+          "outgoing_trim": 3,
+          "incoming_start": 1,
+          "rotation_deg": 0.07
+        }
+      ],
+      "join_half_step_BU": 6.045451599205862e-05,
+      "warnings": []
+    },
+    "13_33": {
+      "frames": 438,
+      "joins": [
+        {
+          "start": 75,
+          "end": 83,
+          "support": "l",
+          "outgoing_trim": 0,
+          "incoming_start": 9,
+          "rotation_deg": 8.07
+        }
+      ],
+      "join_half_step_BU": 1.5030022462515827e-05,
+      "warnings": []
+    },
+    "13_35": {
+      "frames": 344,
+      "joins": [
+        {
+          "start": 61,
+          "end": 69,
+          "support": "r",
+          "outgoing_trim": 14,
+          "incoming_start": 15,
+          "rotation_deg": 52.88
+        }
+      ],
+      "join_half_step_BU": 7.668262642641791e-05,
+      "warnings": []
+    },
+    "15_06": {
+      "frames": 969,
+      "joins": [
+        {
+          "start": 72,
+          "end": 80,
+          "support": "l",
+          "outgoing_trim": 3,
+          "incoming_start": 1,
+          "rotation_deg": -0.22
+        }
+      ],
+      "join_half_step_BU": 2.6015986148180572e-05,
+      "warnings": []
+    },
+    "16_08": {
+      "frames": 114,
+      "joins": [
+        {
+          "start": 70,
+          "end": 78,
+          "support": "l",
+          "outgoing_trim": 5,
+          "incoming_start": 13,
+          "rotation_deg": -7.46
+        }
+      ],
+      "join_half_step_BU": 1.58074352623226e-05,
+      "warnings": []
+    },
+    "16_17": {
+      "frames": 177,
+      "joins": [
+        {
+          "start": 64,
+          "end": 72,
+          "support": "l",
+          "outgoing_trim": 11,
+          "incoming_start": 14,
+          "rotation_deg": -2.2
+        }
+      ],
+      "join_half_step_BU": 1.7405718794077234e-05,
+      "warnings": []
+    },
+    "16_33": {
+      "frames": 117,
+      "joins": [
+        {
+          "start": 62,
+          "end": 70,
+          "support": "l",
+          "outgoing_trim": 13,
+          "incoming_start": 14,
+          "rotation_deg": -4.07
+        }
+      ],
+      "join_half_step_BU": 6.940103846464108e-06,
+      "warnings": []
+    },
+    "49_18": {
+      "frames": 341,
+      "joins": [
+        {
+          "start": 69,
+          "end": 77,
+          "support": "l",
+          "outgoing_trim": 6,
+          "incoming_start": 1,
+          "rotation_deg": -4.59
+        }
+      ],
+      "join_half_step_BU": 5.483632380869333e-06,
+      "warnings": []
+    }
+  },
+  "edited": {
+    "frames": 139,
+    "joins": [
+      {
+        "start": 71,
+        "end": 79,
+        "support": "l",
+        "outgoing_trim": 4,
+        "incoming_start": 4,
+        "rotation_deg": 33.76
+      }
+    ],
+    "join_half_step_BU": 8.744023735184253e-06,
+    "warnings": []
+  },
+  "interval_fixture": {
+    "start": 12,
+    "end": 20,
+    "source": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ],
+    "copied": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ]
+  }
+}

@@ -38,10 +38,12 @@ def forward(x,p):
     return raw*(1-mask)+target*mask,(values,activations,mask)
 
 
-def gradients(rows,p):
+def gradients(rows,p,joint_weights=None):
     pred,(values,acts,mask) = forward(rows[:,:X],p)
     err = (pred-rows[:,X:])*(1-mask)
     grad = err/np.sqrt(err**2+.02**2)/len(rows)
+    if joint_weights is not None:
+        grad *= joint_weights
     out = {}
     for i in range(HIDDEN,-1,-1):
         delta = grad if i==HIDDEN else grad*(1-acts[i]**2)
@@ -52,7 +54,7 @@ def gradients(rows,p):
     return out
 
 
-def fit(folder,rows,epochs=EPOCHS,seed=SEED):
+def fit(folder,rows,epochs=EPOCHS,seed=SEED,stop_at=None,focus=None):
     key = folder/'checkpoint.npz'
     params = initialize(seed)
     avg = {k:np.zeros_like(v) for k,v in params.items()}
@@ -64,13 +66,25 @@ def fit(folder,rows,epochs=EPOCHS,seed=SEED):
             for d,prefix in [(params,''),(avg,'m'),(var,'v')]:
                 for k in d:
                     d[k][:] = f[prefix+k]
+            if focus is not None:
+                focus.restore(f,first)
         print('Restored epoch',first,flush=True)
+    elapsed = 0
     for epoch in range(first,epochs):
         start = time.monotonic()
-        order = np.random.default_rng(seed+epoch).permutation(len(rows))
+        if stop_at is not None and start+max(2,1.4*elapsed)>=stop_at:
+            if epoch==0:
+                raise RuntimeError('No time for the first epoch. Resume from the saved examples.')
+            print('Stopped after epoch',epoch,'to allow time for validation and export.',flush=True)
+            break
+        epoch_rows = rows
+        if focus is not None and epoch:
+            epoch_rows = focus.augment(rows,params,seed+epoch)
+        order = np.random.default_rng(seed+epoch).permutation(len(epoch_rows))
         rate = .0007*(.1+.9*(1+np.cos(np.pi*epoch/epochs))*.5)
         for offset in range(0,len(order),BATCH):
-            grad = gradients(rows[order[offset:offset+BATCH]],params)
+            grad = gradients(epoch_rows[order[offset:offset+BATCH]],params,
+                             focus.weights if focus is not None else None)
             step += 1
             for k,v in params.items():
                 g = grad[k]
@@ -81,12 +95,14 @@ def fit(folder,rows,epochs=EPOCHS,seed=SEED):
                 v -= rate*(avg[k]/(1-.9**step))/(np.sqrt(var[k]/(1-.999**step))+1e-8)
         if not all(np.isfinite(v).all() for v in params.values()):
             raise ArithmeticError('Nonfinite weights. Previous checkpoint retained.')
-        save(key,epoch=epoch+1,step=step,**params,**{'m'+k:v for k,v in avg.items()},
+        selected = {} if focus is None else focus.select(params,epoch+1,len(epoch_rows)-len(rows))
+        save(key,epoch=epoch+1,step=step,**params,**selected,**{'m'+k:v for k,v in avg.items()},
              **{'v'+k:v for k,v in var.items()})
         elapsed = time.monotonic()-start
-        print(f'Epoch {epoch+1}/{epochs} · {len(rows):,} rows · {elapsed:.1f}s · '
+        print(f'Epoch {epoch+1}/{epochs} · {len(epoch_rows):,} rows · {elapsed:.1f}s · '
               f'about {(epochs-epoch-1)*elapsed/60:.1f} min left',flush=True)
-    return params
+        del epoch_rows
+    return params if focus is None else focus.finish(folder)
 
 
 def export(folder,p):

@@ -1,5 +1,18 @@
 # Motion Tools · Blender feature parity backlog
 
+## 0.21.0 · Advanced Auto Pose
+
+- [x] Solve six independent position targets with world capture, object goals, bend limits and a reversible action preview. [Guide](docs/MULTI_POSE.md)
+- [x] Check five [live Cascadeur cases](evidence/POSE21.md), saved Blender frames and half frames, failed edits and preview discard.
+- [ ] Match starting stance and mirror the step to isolate head and support-leg response. Compare more crouch depths before changing body follow.
+- [ ] Check interactive undo and redo. Extend world pins across a frame range with contact and transition checks.
+
+## 0.20.0 · Action blending
+
+- [x] Match foot phase and align heading for compatible Zero Point actions. Check each library take as an incoming clip and both demos at half frames. [Guide](docs/BLENDING.md)
+- [x] Run a [live Cascadeur copy comparison](evidence/BLENDING.md) using a transform ramp and the Blender walk-to-run root track.
+- [ ] Measure equivalent full-body joins with fixed and moving pivots, rotation transfer and foot cleanup. Test more action pairs, non-level contacts, other frame rates and interactive undo.
+
 ## 0.19.0 · Motion Sequence
 
 - [x] Assemble forward motions into an editable Zero Point action with root travel, heel alignment, toe clearance and timing controls. [Guide and checks](docs/SEQUENCE.md)

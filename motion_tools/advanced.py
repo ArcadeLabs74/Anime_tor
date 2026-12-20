@@ -8,7 +8,7 @@ from . import dynamics as dyn,physics as ph
 from .posing import COG,SPINE
 from mathutils import Quaternion
 from math import degrees
-from .ghost import rig_for
+from .ghost import rig_for, has_preview
 from .lock import validate,bake,location_curves
 
 
@@ -455,7 +455,7 @@ class MT_OT_advanced(bpy.types.Operator):
         rig=rig_for(ctx)
         try:
             if self.mode=='PREVIEW':
-                if rig.mt_advanced.trial or rig.mt_between.trial:
+                if has_preview(rig):
                     raise ValueError('Finish the active preview first')
                 preview(ctx,rig)
                 self.report({'INFO'},rig.mt_advanced.summary.splitlines()[0])

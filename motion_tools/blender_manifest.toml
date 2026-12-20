@@ -1,8 +1,8 @@
 schema_version = "1.0.0"
 id = "motion_tools"
-version = "0.20.0"
+version = "0.21.0"
 name = "Motion Tools"
-tagline = "Correct jumps, stabilize foot contacts and inbetween poses"
+tagline = "Pose multiple targets, blend actions and stabilize contacts"
 maintainer = "Animations Expert"
 type = "add-on"
 tags = ["Animation", "Rigging"]

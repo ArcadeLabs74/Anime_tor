@@ -5,7 +5,7 @@ base=Path(__file__).resolve().parent
 report=json.loads((base/'report.json').read_text())
 sources=json.loads((base/'sources.json').read_text())
 with tempfile.TemporaryDirectory() as temp:
-    with zipfile.ZipFile(base.parent/'motion_tools-0.19.0.zip') as z:
+    with zipfile.ZipFile(base.parent/'motion_tools-0.21.0.zip') as z:
         z.extractall(Path(temp)/'motion_tools')
     sys.path.insert(0,temp)
     import motion_tools as addon

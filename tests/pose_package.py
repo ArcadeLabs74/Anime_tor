@@ -6,7 +6,7 @@ import bpy,sys
 from mathutils import Vector as V
 root=Path(__file__).resolve().parents[1]
 with TemporaryDirectory() as temp:
-    with ZipFile(root/'motion_tools-0.19.0.zip') as z:
+    with ZipFile(root/'motion_tools-0.21.0.zip') as z:
         z.extractall(Path(temp)/'motion_tools')
     sys.path.insert(0,temp)
     import motion_tools as addon

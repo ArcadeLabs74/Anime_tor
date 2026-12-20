@@ -1,6 +1,6 @@
 # Locomotion and continuous posing · 0.15.0
 
-[Installable extension](../motion_tools-0.19.0.zip) · [Step walk](../Zero-Point-Locomotion.blend) · [Run](../Zero-Point-Run.blend) · [Half-speed comparison](gait-comparison.mp4)
+[Installable extension](../motion_tools-0.21.0.zip) · [Step walk](../Zero-Point-Locomotion.blend) · [Run](../Zero-Point-Run.blend) · [Half-speed comparison](gait-comparison.mp4)
 
 ## Frame 41
 
@@ -52,7 +52,7 @@ Run from the project root. The demo generator replaces the two generated scenes.
 ```bash
 export ALSOFT_DRIVERS=null
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.21.0.zip
 blender -b --factory-startup -Y Zero-Point-Terrain.blend --python-exit-code 1 -P tests/gait_demo.py
 blender -b --factory-startup -Y Zero-Point-Locomotion.blend --python-exit-code 1 -P tests/gait_package.py
 blender --factory-startup --enable-event-simulate -Y -p 50 50 1200 900 "$PWD/Zero-Point-Auto-Pose.blend" -P "$PWD/tests/pose_sequence_view.py"

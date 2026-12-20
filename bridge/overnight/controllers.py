@@ -12,7 +12,7 @@ axes = base['sample']['AXES']
 begin,finish = base['begin'],base['finish']
 
 
-def batch(app,state,groups,seed):
+def batch(app,state,groups,seed,varied=False,targeted=False):
     view = state['scratch']
     if app.get_scene_manager().current_scene()!=view:
         raise RuntimeError('Keep the temporary training tab active')
@@ -42,8 +42,13 @@ def batch(app,state,groups,seed):
     rng = np.random.default_rng(seed)
     trials,labels = [],[]
     for group in groups:
+        # Keep the previous distribution on half of the new trials.
+        wide = varied and rng.random() < .5
         pool = list(schema['GROUPS'].values())[group]
         active = list(rng.choice(pool,2 if group==6 else 1,replace=False))
+        if targeted and group==6 and rng.random()<.65:
+            hand = int(rng.choice([7,10]))
+            active = [hand,int(rng.choice([j for j in pool if j!=hand]))]
         # Feet start planted. Free the wrist or ankle downstream of a moved elbow or knee.
         fixed = {13,16}
         if group in (0,1,6):
@@ -54,10 +59,11 @@ def batch(app,state,groups,seed):
         fixed.difference_update(active)
         targets = ref.copy()
         for hand,sign in [(7,1),(10,-1)]:
-            targets[hand] += length*np.array([sign*rng.uniform(-.45,-.05),
-                                              rng.uniform(-.45,.04),rng.uniform(-.08,.42)])
+            targets[hand] += length*np.array([sign*rng.uniform(-.55 if wide else -.45,-.05),
+                                              rng.uniform(-.6 if wide else -.45,.04),
+                                              rng.uniform(-.08,.68 if wide else .42)])
         for foot in (13,16):
-            targets[foot] += length*np.r_[rng.uniform(-.09,.09),rng.uniform(-.23,.23),0.]
+            targets[foot] += length*np.r_[rng.uniform(-.09,.09),rng.uniform(-.23,.23),0.]*(1.5 if wide else 1.)
         solver = csc.domain.Strategy(scene,'Temporary controller trial')
         def update(*args):
             session = solver.find_session()
@@ -76,7 +82,8 @@ def batch(app,state,groups,seed):
                 direction = rng.normal(size=3)
                 if joint in (13,16):
                     direction[2] = abs(direction[2])
-                targets[joint] += length*direction/np.linalg.norm(direction)*rng.uniform(.04,.28)
+                low = .17 if targeted and wide and group in (0,6) else .04
+                targets[joint] += length*direction/np.linalg.norm(direction)*rng.uniform(low,.4 if wide else .28)
             solver.update(update,[0],ids[active[0]])
             end = read()
         finally:

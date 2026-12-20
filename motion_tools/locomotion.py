@@ -7,7 +7,7 @@ from bpy.props import FloatProperty, BoolProperty, StringProperty, PointerProper
 from . import stride_pose, advanced as adv, physics as ph, dynamics as dyn
 from .posing import COG, LIMBS
 from .lock import validate, location_curves, bake
-from .ghost import rig_for
+from .ghost import rig_for, has_preview
 
 CHEST='spine_03'
 
@@ -162,7 +162,7 @@ def preview(ctx,rig):
     cfg=s.mt_physics
     opt=rig.mt_gait
     state=rig.mt_advanced
-    if state.trial or rig.mt_between.trial:
+    if has_preview(rig):
         raise ValueError('Finish the active preview first')
     if not 3<=cfg.end-cfg.start<=600:
         raise ValueError('Choose 4–601 frames')

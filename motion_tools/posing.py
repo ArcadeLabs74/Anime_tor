@@ -3,7 +3,7 @@ from math import radians
 import bpy
 from bpy.props import IntProperty, BoolProperty, FloatProperty, FloatVectorProperty
 from mathutils import Matrix, Quaternion, Vector
-from .ghost import is_zero
+from .ghost import is_zero, has_preview
 from .learned import Assist,backend
 from . import body as body_model
 from .proposals import Reach, ORDER, suggest
@@ -365,7 +365,7 @@ class MOTION_OT_auto_pose(bpy.types.Operator):
     @classmethod
     def poll(cls,ctx):
         return (ctx.mode=='POSE' and is_zero(ctx.object) and ctx.active_pose_bone is not None
-                and ctx.active_pose_bone.name in NAMES)
+                and ctx.active_pose_bone.name in NAMES and not has_preview(ctx.object))
 
     def check(self,ctx):
         cfg=ctx.scene.mt_pose
@@ -378,7 +378,7 @@ class MOTION_OT_auto_pose(bpy.types.Operator):
         return True
 
     def invoke(self,ctx,event):
-        if ctx.object.mt_advanced.trial or ctx.object.mt_between.trial or ctx.screen.is_animation_playing:
+        if has_preview(ctx.object) or ctx.screen.is_animation_playing:
             self.report({'ERROR'},'Stop playback and finish previews before posing')
             return {'CANCELLED'}
         try:

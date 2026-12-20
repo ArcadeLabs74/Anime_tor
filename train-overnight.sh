@@ -6,11 +6,18 @@ export UV_OFFLINE=1 PIP_NO_INDEX=1 PYTHONNOUSERSITE=1
 unset PYTHONPATH PYTHONHOME
 mode="${1:-cmu}"
 case "$mode" in
-    check|probe|cmu|full) ;;
-    *) echo "Usage: $0 [check|probe|cmu|full]" >&2; exit 2 ;;
+    check|probe|cmu|full|six|six-check|six-finish) ;;
+    *) echo "Usage: $0 [check|probe|cmu|full|six|six-check|six-finish]" >&2; exit 2 ;;
 esac
 if [[ $# -gt 0 ]]; then shift; fi
 cmd=(.venv-autopose/bin/python -u bridge/overnight/run.py "$mode" "$@")
+if [[ "$mode" == six* ]]; then
+    cmd=(.venv-autopose/bin/python -u bridge/six_hour.py "$mode" "$@")
+    if [[ "$mode" == six-check ]]; then exec "${cmd[@]}"; fi
+    # Backstop for a hung RPC or native operation, including graceful shutdown time.
+    cmd=(timeout --signal=INT --kill-after=15s 21585s "${cmd[@]}")
+    mode=six
+fi
 if [[ "$mode" == check || "$mode" == probe ]]; then
     exec "${cmd[@]}"
 fi

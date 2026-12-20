@@ -2,7 +2,7 @@
 
 For the updated scene and checks see [Recorded motion 0.17.0](../docs/RECORDED.md). The table and playback links below describe the original 0.16.1 scene. Rebuilding generates the 0.17.0 scene.
 
-Install [Motion Tools](../motion_tools-0.19.0.zip) from Blender 5.2 Preferences → Add-ons → Install from Disk. Open [Zero Point CMU Library](../Zero-Point-CMU-Library.blend), select the armature and press **N → Motion Tools → Motion Library**. Choose a recording and press Space. The selector changes the active action and timeline range. The scene opens on the walk. All 12 actions are editable and saved with the scene. Duplicate one before editing.
+Install [Motion Tools](../motion_tools-0.21.0.zip) from Blender 5.2 Preferences → Add-ons → Install from Disk. Open [Zero Point CMU Library](../Zero-Point-CMU-Library.blend), select the armature and press **N → Motion Tools → Motion Library**. Choose a recording and press Space. The selector changes the active action and timeline range. The scene opens on the walk. All 12 actions are editable and saved with the scene. Duplicate one before editing.
 
 [Real-time walk and run preview](preview.mp4) · [Walk angles](walk.png) · [Run angles](run.png)
 

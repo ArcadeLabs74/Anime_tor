@@ -23,6 +23,10 @@ def is_zero(rig):
                        ('CTRL_COG','CTRL_pelvis','CTRL_arm_ik_l','CTRL_leg_ik_r','CTRL_weapon'))
 
 
+def has_preview(rig):
+    return bool(rig.mt_advanced.trial or rig.mt_between.trial or rig.mt_multi.trial)
+
+
 def action_keys(rig):
     ad = rig.animation_data
     frames = set()

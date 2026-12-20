@@ -1,6 +1,6 @@
 # Full body · Motion Tools 0.5.0
 
-[Animated Blender scene](../Full-Body.blend) · [Installable ZIP](../motion_tools-0.19.0.zip) · [All guides](../README.md)
+[Animated Blender scene](../Full-Body.blend) · [Installable ZIP](../motion_tools-0.21.0.zip) · [All guides](../README.md)
 
 ![Full-body mannequin in Pose Mode](full-body.png)
 

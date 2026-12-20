@@ -4,7 +4,7 @@ import numpy as np
 from bpy.props import EnumProperty,BoolProperty,FloatProperty,IntProperty,PointerProperty,StringProperty
 from mathutils import Vector as V
 from . import arc,physics
-from .ghost import rig_for
+from .ghost import rig_for, has_preview
 from .posing import LIMBS,COG
 from .proposals import ORDER
 
@@ -308,7 +308,7 @@ class MT_OT_between(bpy.types.Operator):
                 if self.mode=='CANCEL' and not trial.users:
                     bpy.data.actions.remove(trial)
                 ctx.view_layer.update()
-            elif opt.trial or rig.mt_advanced.trial:
+            elif has_preview(rig):
                 raise ValueError('Keep or discard the existing preview first')
             elif self.mode=='RANGE':
                 f=ctx.scene.frame_current

@@ -4,7 +4,7 @@ The experimental option predicts how far the body should follow a dragged hand. 
 
 ## Try it in Blender
 
-1. Install [the extension](../motion_tools-0.19.0.zip) through Preferences → Add-ons → Install from Disk. Open [Zero Point Learned](../Zero-Point-Learned.blend). Play the 25-frame clip and pause at frame 13.
+1. Install [the extension](../motion_tools-0.21.0.zip) through Preferences → Add-ons → Install from Disk. Open [Zero Point Learned](../Zero-Point-Learned.blend). Play the 25-frame clip and pause at frame 13.
 2. In the Action Editor, switch between **Compare | Geometry** and **Compare | Learned**. Watch the hips and torso. Both actions reach the same wrist target. **Compare | Stance** is the unedited starting pose.
 3. For your own edit select the Zero Point armature in Pose Mode. Press **N → Motion Tools → Auto Pose**, then choose **Left hand** or **Right hand**. Enable **Learned reach (experimental)**. The demo opens with full mix. New scenes default to geometry with a 50% mix available.
 4. Click **Drag to Pose**. Move the pointer and use X, Y or Z to constrain the drag. The viewport header identifies the active method. Escape restores the pose. Click to key an action copy. **Enter Offset** accepts an exact displacement. The demo uses (0.04, −0.12, 0.19) BU.
@@ -43,7 +43,7 @@ The [packaged test](../tests/learned_package.py) ran 60 increments per hand per 
 Use the extracted kit. Run the first three commands to test without retraining. To test ONNX in Blender, append `-- /absolute/path/to/compatible/site-packages` to the learned package command. The path must contain packages compatible with Blender's Python. The training commands now write a separate candidate folder next to the dataset. See [expanded training](TRAINING.md) for the current workflow.
 
 ```bash
-blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.21.0.zip
 blender -b --factory-startup -Y Zero-Point-Learned.blend --python-exit-code 1 -P tests/learned_package.py
 blender -b --factory-startup -Y Zero-Point-Terrain.blend --python-exit-code 1 -P tests/vault_benchmark.py
 blender -b --factory-startup -Y Zero-Point-Terrain.blend --python-exit-code 1 -P tests/reach_data.py -- /tmp/mt11data.npz

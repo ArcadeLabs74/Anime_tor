@@ -10,7 +10,7 @@ version=tomllib.loads((root/'motion_tools/blender_manifest.toml').read_text())['
 plugin=f'motion_tools-{version}.zip'
 kit=root/f'Motion-Tools-{version}-kit.zip'
 members=['README.md','TASKS.md','ACTIONS.md','coverage.csv','inventory.py','Footwork.blend',
-         'Zero-Point-Sequence.blend','Full-Body.blend','Zero-Point-Review.blend','Zero-Point-Auto-Pose.blend',
+         'Zero-Point-Multi-Pose.blend','Zero-Point-Blend.blend','Zero-Point-Sequence.blend','Full-Body.blend','Zero-Point-Review.blend','Zero-Point-Auto-Pose.blend',
          'Zero-Point-Jump.blend','Zero-Point-Balance.blend','Zero-Point-Terrain.blend','Zero-Point-Learned.blend','Zero-Point-Training.blend','Zero-Point-Coordinated.blend','Zero-Point-Inbetweens.blend','Zero-Point-Auto-Physics.blend','Zero-Point-Ramp.blend','Zero-Point-Locomotion.blend','Zero-Point-Run.blend','Zero-Point-Natural-Walk.blend','Zero-Point-Natural-Run.blend','Zero-Point-Natural-Jump.blend','Zero-Point-CMU-Library.blend','Zero-Point-CMU-Library-017.blend','Zero-Point-Recorded.blend','Zero-Point-Rhythm-Walk.blend','Zero-Point-Rhythm-Run.blend','Zero-Point-Rhythm-Jump.blend','motion-library',plugin,'motion_tools','tests','docs','evidence','training-data']
 include=set()
 for member in members:

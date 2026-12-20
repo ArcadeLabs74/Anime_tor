@@ -11,10 +11,10 @@ ARCHIVE = ROOT/'training-data/body-pairs.npz'
 VERSION = '0.19.2'
 
 
-def verify():
+def verify(base_version='0.19.0'):
     if digest(ARCHIVE)!='1d3f2ffe484217dd8490ae6f1f6984d40138c1e7a790ee94bcb610e103b8c1b1':
         raise ValueError('Unexpected coordinated reach archive')
-    with ZipFile(ROOT/'motion_tools-0.19.0.zip') as z:
+    with ZipFile(ROOT/f'motion_tools-{base_version}.zip') as z:
         if z.testzip() or not {'body.npz','body.onnx','blender_manifest.toml'}<=set(z.namelist()):
             raise ValueError('Invalid base package')
     with np.load(ARCHIVE,allow_pickle=False) as f:
@@ -44,7 +44,7 @@ def hands(live):
     return np.array(result,dtype='f')
 
 
-def train(folder, live=None):
+def train(folder, live=None, version=VERSION, base_version='0.19.0'):
     folder.mkdir(exist_ok=True)
     with np.load(ARCHIVE,allow_pickle=False) as f:
         cmu = np.concatenate([f[k] for k in f.files if k.startswith('train_')])
@@ -56,8 +56,8 @@ def train(folder, live=None):
     params = trainer['train'](cmu,seed=SEED,live=extra,full_epochs=6)
     np.savez_compressed(folder/'body.npz',**params)
     write(folder/'live.json',dict(cmu_train=len(cmu),live_train=count,epochs=6,seed=SEED))
-    package['validate'](folder,None,version=VERSION)
-    path = folder/f'motion_tools-{VERSION}.zip'
+    package['validate'](folder,None,version=version,base_version=base_version)
+    path = folder/f'motion_tools-{version}.zip'
     with ZipFile(path) as z:
         if z.testzip() or any(z.read(k)!=(folder/k).read_bytes() for k in ('body.onnx','body.npz')):
             raise RuntimeError('ZIP validation failed')

@@ -1,6 +1,6 @@
 # Motion Sequence · 0.19.0
 
-[Watch the 6.37 second preview](sequence.mp4) · [Open the editable scene](../Zero-Point-Sequence.blend) · [Install the extension](../motion_tools-0.19.0.zip)
+[Watch the 6.37 second preview](sequence.mp4) · [Open the editable scene](../Zero-Point-Sequence.blend) · [Install the extension](../motion_tools-0.21.0.zip)
 
 ## Build a take
 
@@ -51,7 +51,7 @@ Run from the project root. The commands rebuild the bundled samples, ZIP, demo, 
 export ALSOFT_DRIVERS=null
 blender -b --factory-startup -Y --python-exit-code 1 -P tests/sequence_clips.py
 blender -b --factory-startup --command extension build --source-dir motion_tools --output-dir .
-blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.21.0.zip
 blender -b --factory-startup -Y --python-exit-code 1 -P tests/sequence_demo.py -- /tmp/sequence19
 bash tests/sequence_video.sh /tmp/sequence19
 blender -b --factory-startup -Y --python-exit-code 1 -P tests/sequence_package.py

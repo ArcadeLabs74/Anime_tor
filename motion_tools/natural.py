@@ -7,7 +7,7 @@ from . import physics as ph, joints, rhythm
 from .advanced import runs
 from .terrain import Ground, UP
 from .lock import validate,location_curves,bake
-from .ghost import rig_for
+from .ghost import rig_for, has_preview
 from .posing import COG, LIMBS
 
 def ground_at(ctx,ev,settings):
@@ -72,7 +72,7 @@ def polish(ctx,rig):
     s=ctx.scene
     cfg=s.mt_physics
     opt=rig.mt_natural
-    if rig.mt_advanced.trial or rig.mt_between.trial:
+    if has_preview(rig):
         raise ValueError('Finish the active preview first')
     if not 3<=cfg.end-cfg.start<=600:
         raise ValueError('Use 4–601 frames')

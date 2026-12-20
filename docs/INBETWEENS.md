@@ -4,7 +4,7 @@
 
 ## Try the step
 
-Install [Motion Tools](../motion_tools-0.19.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Inbetweens](../Zero-Point-Inbetweens.blend). Space plays **Step | Learned**. Choose **Step | Two keys** in the Action Editor to regenerate it.
+Install [Motion Tools](../motion_tools-0.21.0.zip) via Preferences → Add-ons → Install from Disk. Open [Zero Point Inbetweens](../Zero-Point-Inbetweens.blend). Space plays **Step | Learned**. Choose **Step | Two keys** in the Action Editor to regenerate it.
 
 1. Select the Zero Point armature. Move to frame 9. In the 3D View press **N → Motion Tools → Inbetween Poses**.
 2. Click **Find Surrounding Keys**. Check start 1 and end 17. The button finds the nearest supported key at or before the playhead and the next key after it.
@@ -59,7 +59,7 @@ The first command trains a separate candidate from the [normalized tracks](../tr
 
 ```bash
 uv run --no-project --with numpy==2.5.3 --with onnx==1.24.0 --with onnxruntime==1.32.0 python tests/train_arc.py training-data/arc-tracks.npz arc-candidate
-blender -b --factory-startup --command extension validate motion_tools-0.19.0.zip
+blender -b --factory-startup --command extension validate motion_tools-0.21.0.zip
 blender -b --factory-startup -Y Zero-Point-Inbetweens.blend --python-exit-code 1 -P tests/between_package.py
 blender --factory-startup -Y -p 50 50 1400 940 "$PWD/Zero-Point-Inbetweens.blend" -P "$PWD/tests/between_view.py" -- /tmp/step-frames
 bash tests/step_video.sh /tmp/step-frames

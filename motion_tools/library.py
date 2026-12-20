@@ -1,6 +1,6 @@
 """Switch verified locally loaded CMU actions without importing network data."""
 import bpy
-from .ghost import rig_for,is_zero
+from .ghost import rig_for,is_zero, has_preview
 
 
 class MT_OT_take(bpy.types.Operator):
@@ -16,7 +16,7 @@ class MT_OT_take(bpy.types.Operator):
             return {'CANCELLED'}
         ad=rig.animation_data
         if (not ad or not ad.action or ad.use_tweak_mode or any(not x.mute for x in ad.nla_tracks)
-            or rig.mt_between.trial or rig.mt_advanced.trial or len(action.slots)!=1):
+            or has_preview(rig) or len(action.slots)!=1):
             self.report({'ERROR'},'Finish previews and use a single active action first')
             return {'CANCELLED'}
         ad.action.use_fake_user=True

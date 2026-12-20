@@ -1,6 +1,6 @@
 # Auto Pose · Zero Point · 0.7.0
 
-[Extension ZIP](../motion_tools-0.19.0.zip) · [Reach demo](../Zero-Point-Auto-Pose.blend) · [Solver](../motion_tools/posing.py)
+[Extension ZIP](../motion_tools-0.21.0.zip) · [Reach demo](../Zero-Point-Auto-Pose.blend) · [Solver](../motion_tools/posing.py)
 
 ![Zero Point left hand reaching with the Auto Pose controls open](auto-pose.png)
 

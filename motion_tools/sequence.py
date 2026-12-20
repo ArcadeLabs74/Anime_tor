@@ -8,7 +8,7 @@ from mathutils import Vector, Quaternion
 from bpy.props import CollectionProperty, EnumProperty, IntProperty, PointerProperty
 
 from . import joints, physics
-from .ghost import is_zero, rig_for
+from .ghost import is_zero, rig_for, has_preview
 from .posing import COG, LIMBS
 
 PRESET = ('Walk', 'Run', 'Jump', 'Stop')
@@ -33,7 +33,7 @@ def validate(ctx, rig):
     if (not ad or not ad.action or not ad.action_slot or ad.action.library or
             ad.use_tweak_mode or any(not t.mute for t in ad.nla_tracks) or
             ad.action_blend_type != 'REPLACE' or ad.action_influence != 1 or
-            rig.mt_advanced.trial or rig.mt_between.trial):
+            has_preview(rig)):
         raise ValueError('Finish previews and use one full-strength local action without active NLA')
     pb = rig.pose.bones
     for name, (_, lower) in LIMBS.items():

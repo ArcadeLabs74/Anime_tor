@@ -1,6 +1,6 @@
 # Auto Physics · Motion Tools 0.8.0
 
-[Blender extension](../motion_tools-0.19.0.zip) · [Jump practice file](../Zero-Point-Jump.blend) · [Math, source and verification](PHYSICS_ENGINE.md) · [Other tools](../README.md)
+[Blender extension](../motion_tools-0.21.0.zip) · [Jump practice file](../Zero-Point-Jump.blend) · [Math, source and verification](PHYSICS_ENGINE.md) · [Other tools](../README.md)
 
 **Use the support display to inspect a pose. Use the jump tool only between takeoff and landing.** The first tool measures the pose. The second moves the whole character through the air while keeping the limb animation.
 
