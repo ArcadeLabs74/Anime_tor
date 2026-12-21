@@ -1,5 +1,5 @@
 import bpy
-from . import contacts, trajectory, character, ghost, posing, physics, dynamics, terrain, training, between, advanced, locomotion, natural, library, sequence, blending, multipose
+from . import contacts, trajectory, character, ghost, posing, physics, dynamics, terrain, training, between, advanced, locomotion, natural, library, sequence, blending, multipose, detail_pose
 from .lock import MOTION_OT_lock
 
 
@@ -117,6 +117,7 @@ class MOTION_PT_panel(bpy.types.Panel):
 
 def register():
     multipose.register()
+    detail_pose.register()
     dynamics.register()
     physics.register()
     terrain.register()
@@ -172,4 +173,5 @@ def unregister():
     del bpy.types.PoseBone.motion_contact
     for cls in reversed(contacts.classes):
         bpy.utils.unregister_class(cls)
+    detail_pose.unregister()
     multipose.unregister()

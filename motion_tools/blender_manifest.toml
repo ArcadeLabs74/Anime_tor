@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "motion_tools"
-version = "0.21.0"
+version = "0.24.0"
 name = "Motion Tools"
 tagline = "Pose multiple targets, blend actions and stabilize contacts"
 maintainer = "Animations Expert"
@@ -8,3 +8,6 @@ type = "add-on"
 tags = ["Animation", "Rigging"]
 blender_version_min = "5.2.0"
 license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+network = "Send explicit pose previews to the local Cascadeur script server"

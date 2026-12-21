@@ -9,6 +9,7 @@ from . import joints, physics
 from .ghost import rig_for, is_zero, has_preview
 from .posing import LIMBS, COG, SPINE, NAMES
 from .lock import location_curves
+from .cascadeur_drag import MT_OT_cascadeur_drag, MT_GGT_cascadeur
 
 HEAD, NECK = 'head', 'neck_01'
 LABELS = {**NAMES, HEAD: 'Head'}
@@ -62,7 +63,7 @@ def targets(rig, cfg):
     return goals
 
 
-def solve(rig, cfg, goals):
+def solve(rig, cfg, goals, suggestion=None):
     """Damped least squares on pelvis translation and spine and neck rotation vectors.
 
     Elbow and knee limits give inner radii via the law of cosines. World endpoints
@@ -126,7 +127,7 @@ def solve(rig, cfg, goals):
             errors.append(distance-min(max(distance, lo), hi))
         return np.array(errors)
 
-    preferred = bounds(preferred)
+    preferred = bounds(preferred if suggestion is None else suggestion)
     if fixed and np.linalg.norm(preferred[:3]) > .4:
         raise ValueError('Body move exceeds 0.40 rig units')
     x = preferred.copy()
@@ -190,11 +191,21 @@ def check(ctx, rig, cfg, goals, floor_before):
     return max(errors.values(), default=0.)
 
 
-def build(ctx, rig, *, preview=False):
+def build(ctx, rig, *, preview=False, live=False, drag=None):
     validate(ctx, rig)
     cfg = rig.mt_multi
-    goals = targets(rig, cfg)
-    shift, twist, nod = solve(rig, cfg, goals)
+    if drag:
+        key, delta = drag
+        tips = endpoints(rig)
+        goals = {name: tips[name] for name in LIMBS}
+        goals[key] = tips[key] + rig.matrix_world.to_3x3().inverted() @ delta
+    else:
+        goals = targets(rig, cfg)
+    suggestion, free, job = None, {}, ''
+    if live:
+        from . import cascadeur_bridge
+        suggestion, free, job = cascadeur_bridge.suggest(rig, endpoints(rig), goals, KEYS, LIMBS)
+    shift, twist, nod = solve(rig, cfg, goals, suggestion)
     pb, ad = rig.pose.bones, rig.animation_data
     frame = ctx.scene.frame_current
     old, slot = ad.action, ad.action_slot
@@ -211,11 +222,13 @@ def build(ctx, rig, *, preview=False):
     for key in [COG, *LIMBS]:
         b = pb[key]
         dest = start[key]+shift
-        if key in HANDS:
+        if key in free:
+            dest = start[key]+free[key]
+        elif key in HANDS:
             dest = pivot+shift+twist@(start[key]-pivot)
-        elif key in FEET and key not in goals:
+        if key in FEET and key not in goals:
             world = rig.matrix_world.to_3x3()
-            lift = max(0., ctx.scene.mt_physics.floor-low[key[-1]]-(world @ shift).z)
+            lift = max(0., ctx.scene.mt_physics.floor-low[key[-1]]-(world @ (dest-start[key])).z)
             dest += world.inverted() @ V((0, 0, lift))
         mat = b.matrix.copy()
         mat.translation = goals.get(key, dest)
@@ -255,7 +268,7 @@ def build(ctx, rig, *, preview=False):
             keyframe(name, prop, value)
         ctx.scene.frame_set(frame)
         for name in HANDS:
-            if getattr(cfg, KEYS[name]).mode in ('PIN', 'WORLD'):
+            if (name != drag[0] if drag else getattr(cfg, KEYS[name]).mode in ('PIN', 'WORLD')):
                 continue
             b = pb[name]
             arc = before[name].rotation_difference(pb[LIMBS[name][1]].vector)
@@ -264,6 +277,7 @@ def build(ctx, rig, *, preview=False):
         ctx.scene.frame_set(frame)
         error = check(ctx, rig, cfg, goals, low)
         if preview:
+            cfg.bridge_job = job
             # Re-selecting the source cannot restore channels without source curves.
             cfg.backup = json.dumps([(name, prop, list(value))
                                      for (name, prop), value in changed.items()])
@@ -311,6 +325,7 @@ class MT_MultiPose(bpy.types.PropertyGroup):
     backup: bpy.props.StringProperty()
     frame: bpy.props.IntProperty()
     error: FloatProperty()
+    bridge_job: bpy.props.StringProperty()
 
 
 def preset(cfg, kind):
@@ -352,16 +367,35 @@ def finish(ctx, rig, keep):
     ctx.scene.frame_set(cfg.frame)
 
 
+def run_pose(ctx, rig, *, preview, live, drag=None):
+    cfg, ad = rig.mt_multi, rig.animation_data
+    source = ad.action if ad else None
+    slot = ad.action_slot.identifier if ad and ad.action_slot else ''
+    trial, error = build(ctx, rig, preview=preview, live=live, drag=drag)
+    if preview:
+        cfg.source, cfg.trial, cfg.slot = source, trial, slot
+        cfg.frame, cfg.error = ctx.scene.frame_current, error
+    return trial, error
+
+
+def drag_preview(ctx, rig, key, delta):
+    return run_pose(ctx, rig, preview=True, live=True, drag=(key, delta))
+
+
 class MT_OT_multipose(bpy.types.Operator):
     bl_idname = 'motion_tools.multi_pose'
     bl_label = 'Advanced Auto Pose'
     bl_options = {'UNDO'}
     operation: EnumProperty(items=[(k, k.title(), '') for k in
-        ('PREVIEW','KEEP','DISCARD','CAPTURE','RESET','REACH','STEP','APPLY')])
+        ('PREVIEW','KEEP','DISCARD','CAPTURE','RESET','REACH','STEP','APPLY','STATUS','LIVE')])
     point: EnumProperty(items=[(k, LABELS[k], '') for k in KEYS])
 
     @classmethod
     def description(cls, ctx, props):
+        if props.operation == 'LIVE':
+            return 'Send limb vectors and goals to local Cascadeur AutoPosing on a temporary Manny tab. Preview on a copy'
+        if props.operation == 'STATUS':
+            return 'Check the local Cascadeur script server without opening a scene'
         if props.operation == 'CAPTURE':
             return 'Capture the current world position and reuse it on other frames'
         if props.operation == 'RESET':
@@ -377,7 +411,11 @@ class MT_OT_multipose(bpy.types.Operator):
         cfg = rig.mt_multi
         op = self.operation
         try:
-            if op in ('KEEP', 'DISCARD'):
+            if op == 'STATUS':
+                from .cascadeur_bridge import health
+                version, _ = health()
+                self.report({'INFO'}, f'Cascadeur {version} ready on localhost:8765')
+            elif op in ('KEEP', 'DISCARD'):
                 finish(ctx, rig, op == 'KEEP')
             elif cfg.trial:
                 raise ValueError('Keep or discard your previous pose first')
@@ -388,13 +426,7 @@ class MT_OT_multipose(bpy.types.Operator):
             elif op in ('RESET', 'STEP', 'REACH'):
                 preset(cfg, op)
             else:
-                ad = rig.animation_data
-                source = ad.action if ad else None
-                slot = ad.action_slot.identifier if ad and ad.action_slot else ''
-                trial, error = build(ctx, rig, preview=op == 'PREVIEW')
-                if op == 'PREVIEW':
-                    cfg.source, cfg.trial, cfg.slot = source, trial, slot
-                    cfg.frame, cfg.error = ctx.scene.frame_current, error
+                trial, error = run_pose(ctx, rig, preview=op in ('PREVIEW', 'LIVE'), live=op == 'LIVE')
                 self.report({'INFO'}, f'{trial.name} · maximum error {error:.6f} BU')
         except (KeyError, ValueError, RuntimeError, np.linalg.LinAlgError) as exc:
             self.report({'ERROR'}, str(exc))
@@ -421,6 +453,8 @@ class MT_PT_multipose(bpy.types.Panel):
         def button(row, op, text):
             row.operator('motion_tools.multi_pose', text=text).operation = op
         if cfg.trial:
+            if cfg.bridge_job:
+                ui.label(text=cfg.bridge_job)
             ui.label(text=f'Frame {cfg.frame} · error {cfg.error:.6f} BU')
             if not rig.animation_data or rig.animation_data.action != cfg.trial:
                 ui.label(text='Return to '+cfg.trial.name, icon='INFO')
@@ -428,6 +462,18 @@ class MT_PT_multipose(bpy.types.Panel):
             button(row, 'KEEP', 'Keep pose')
             button(row, 'DISCARD', 'Discard')
             return
+        if ctx.mode == 'POSE':
+            if any(rig.pose.bones.get(k) and rig.pose.bones[k].hide for k in NAMES):
+                ui.operator('motion_tools.pose_view', text='Restore full body for drag').focus = 'BODY'
+            else:
+                ui.prop(ctx.window_manager, 'mt_drag_handles', toggle=True)
+            if ctx.window_manager.mt_drag_handles:
+                ui.label(text='Drag a ring · other limbs pinned')
+                ui.label(text='Release to solve in Cascadeur')
+                if not ctx.space_data.show_gizmo:
+                    ui.prop(ctx.space_data, 'show_gizmo', text='Show gizmos')
+        else:
+            ui.label(text='Enter Pose Mode for Cascadeur drag')
         row = ui.row(align=True)
         button(row, 'REACH', 'Both hands')
         button(row, 'STEP', 'Step + reach')
@@ -446,18 +492,25 @@ class MT_PT_multipose(bpy.types.Panel):
             ui.prop(cfg, a)
             ui.prop(cfg, b)
         button(ui, 'PREVIEW', 'Preview pose on copy')
+        box = ui.box()
+        box.label(text='Cascadeur · localhost:8765')
+        button(box, 'STATUS', 'Check connection')
+        button(box, 'LIVE', 'Preview with Cascadeur')
 
 
-classes = (MT_PoseTarget, MT_MultiPose, MT_OT_multipose, MT_PT_multipose)
+classes = (MT_PoseTarget, MT_MultiPose, MT_OT_multipose, MT_OT_cascadeur_drag, MT_GGT_cascadeur, MT_PT_multipose)
 
 
 def register():
+    bpy.types.WindowManager.mt_drag_handles = bpy.props.BoolProperty(
+        name='Cascadeur · Select & Drag', options={'SKIP_SAVE'})
     for cls in classes:
         bpy.utils.register_class(cls)
     bpy.types.Object.mt_multi = PointerProperty(type=MT_MultiPose)
 
 
 def unregister():
+    del bpy.types.WindowManager.mt_drag_handles
     del bpy.types.Object.mt_multi
     for cls in reversed(classes):
         bpy.utils.unregister_class(cls)

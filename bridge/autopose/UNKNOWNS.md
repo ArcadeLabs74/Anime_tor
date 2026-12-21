@@ -1,0 +1,1 @@
+Only the bundled Manny sample and the Zero Point IK hierarchy are targeted. Test new releases by rerunning the background integration test before use. Differences from the original skeleton are expected. A limb vector does not encode twist, fingers, or a full starting spine shape. No physics, timeline or arbitrary rig transfer is implied.
